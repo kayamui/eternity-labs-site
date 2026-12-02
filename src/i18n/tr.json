@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Sağlık, veri ve dayanıklılığın buluştuğu yer",
+    "description": "Eternity Labs, sağlığın her ölçeğinde, tek bir hücreden bütün bir şehre kadar yazılım geliştirir: biyomedikal veri ve yapay zekâ, sağlık sistemi operasyonları, afet ve kentsel dayanıklılık, öğrenme platformları."
+  },
+  "nav": {
+    "skip": "İçeriğe geç",
+    "work": "Neler geliştiriyoruz",
+    "flow": "Eternity Flow",
+    "team": "Ekip",
+    "contact": "İletişim",
+    "language": "Dil",
+    "themeToLight": "Açık temaya geç",
+    "themeToDark": "Koyu temaya geç"
+  },
+  "hero": {
+    "title": "Sağlık, veri ve dayanıklılığın buluştuğu yer",
+    "lede": "Sağlığın her ölçeğinde, tek bir hücreden bütün bir şehre kadar yazılım geliştiriyoruz.",
+    "ctaPrimary": "Neler geliştirdiğimizi görün",
+    "ctaSecondary": "Bize ulaşın",
+    "hint": "Uzaklaşmak için kaydırın"
+  },
+  "scale": {
+    "cell": "Hücre",
+    "patient": "Hasta",
+    "system": "Sağlık sistemi",
+    "city": "Şehir",
+    "label": "Ölçek"
+  },
+  "cell": {
+    "title": "Bağışıklık sistemini hücre hücre okumak",
+    "body": "Biyomedikal çalışmalarımız tek hücre dizilemesini, akım sitometrisini ve cerrahi görüntülemeyi tekrarlanabilir ölçümlere dönüştürür.",
+    "fact1Value": "2–4×",
+    "fact1Label": "çoklama protokolümüzle daha düşük tek hücre dizileme maliyeti",
+    "fact2Value": "3",
+    "fact2Label": "hakemli dergi: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Taramalı elektron mikroskobu altında bir doğal öldürücü hücre",
+    "figcaption": "Enflamatuvar hastalıklarda incelediğimiz türden bir doğal öldürücü (NK) hücre. Kaynak: NIAID, CC BY 2.0.",
+    "caption": "Bu metnin arkasındaki noktalar, tarayıcınızda canlı çizilen temsilî bir tek hücre haritası oluşturur."
+  },
+  "zoom": {
+    "line": "Aynı disiplin, her seferinde bir ölçek yukarı: hasta, sağlık sistemi, şehir."
+  },
+  "city": {
+    "title": "Bir şehre dokunmadan önce onu test etmek",
+    "body": "<strong>Sanal İstanbul</strong>, trafik dijital ikizimizdir. SUMO ve OpenStreetMap üzerine kurulan ilk model, gerçek bir kentsel koridorun on dakikasını yeniden oynatır; on beş sinyalli kavşaktan geçen bir ambulans da buna dahildir.",
+    "vehicles": "Ekrandaki araçlar",
+    "ambulance": "Koridordaki ambulans",
+    "waiting": "bekliyor",
+    "enRoute": "yolda {t}",
+    "arrived": "{t} içinde vardı",
+    "moving": "Akıyor",
+    "slow": "Yavaş",
+    "stopped": "Duruyor",
+    "ambulanceLegend": "Ambulans",
+    "pause": "Simülasyonu duraklat",
+    "play": "Simülasyonu oynat",
+    "caption": "İlk koridor modeli; henüz ölçülmüş hızlarla kalibre edilmedi. Gerçek hızın sekiz katında oynatılıyor."
+  },
+  "work": {
+    "title": "Neler geliştiriyoruz",
+    "lede": "Beş çalışma alanı, tek bir alışkanlık: dağınık sağlık verisini insanların güvenebileceği kararlara dönüştürür, güvenlik açısından kritik parçaları deterministik tutarız.",
+    "a1Title": "Biyomedikal veri ve yapay zekâ",
+    "a1Body": "Tek hücre RNA dizileme hatları, ameliyat içi görüntülerin nicel analizi, klinik karar desteği ve bağlantı olmadan tablette çalışan tıbbi dil modelleri. İlaç dozları ve triyaj kuralları asla bir dil modelinden gelmez; hesaplanır.",
+    "a1Proof": "Frontiers in Immunology, The Journal of Immunology ve HPB'de yayımlandı. Bir il sağlık müdürlüğünün inovasyon yarışmasında 176 proje arasında birinci.",
+    "a2Title": "Sağlık sistemi operasyonları",
+    "a2Body": "Büyükşehir ölçeğinde bir acil sağlık hizmeti için modüler operasyon platformu: komuta merkezi panoları, hasta nakli ve yatak durumu, biyomedikal bakım, personel uyumu, kalite denetimleri ve eğitim; personele her telefondan ulaşan anlık bildirimlerle.",
+    "a2Proof": "25 modül günlük kullanımda. Filo sistemimizde 694 ambulans izleniyor.",
+    "a3Title": "Afet ve kentsel dayanıklılık",
+    "a3Body": "Tek bir koordinattan taşkın simülasyonu, senaryo testleri için trafik dijital ikizi ve kalp durması yakınındaki sertifikalı gönüllüleri uyaran gönüllü ilk müdahaleci sevki.",
+    "a3Proof": "Üç kıtada sekiz nehir havzası kalibrasyonsuz simüle edildi.",
+    "a4Title": "Öğrenme ve sağlık iş gücü",
+    "a4Body": "Bilgi çizgesi, bilgi izleme ve aralıklı tekrar üzerine kurulu uyarlanabilir tıp eğitimi, ulusal sınavlara hazırlık ve hemşireler, paramedikler ve hekimler için bir bilgi platformu.",
+    "a5Title": "Ürün mühendisliği",
+    "a5Body": "App Store ve Google Play'de yayında mobil uygulamalar, gerçek zamanlı çok oyunculu sunucular, bulut altyapısı ve dağıtım hatları. Yayımlarız ve yayımladığımızı ayakta tutarız."
+  },
+  "flow": {
+    "kicker": "İlk ürünümüz",
+    "title": "Eternity Flow",
+    "lede": "Haritada bir nokta ve bir tekerrür süresi seçin. Eternity Flow nehir havzasını bulur; arazi, arazi örtüsü, toprak ve yağış verisini getirir ve GPU üzerinde taşkın simülasyonu çalıştırır. Elle kurulum yok, kalibrasyon yok, CBS ön işleme yok.",
+    "fact1": "Üç kıtada sekiz havza, havzaya özgü kalibrasyon olmadan simüle edildi",
+    "fact2": "Su derinliği, taşkın alanı, bina hasarı ve 3B tekrar",
+    "fact3": "Canlı yağışla tahmin modu",
+    "cta": "eternityflow.world'ü ziyaret edin"
+  },
+  "team": {
+    "title": "Ekip",
+    "lede": "Klinisyenler ve mühendisler; çoğumuz on altı milyon kişiye hizmet veren bir acil sağlık hizmetinin içinden geliyoruz. Yazılımı kendimiz yazıyoruz.",
+    "p1Role": "Kurucu ortak, klinik ve biyomedikal araştırma",
+    "p1Bio": "Acil hekimi ve Koç Üniversitesi'nde lisansüstü araştırmacı. Tek hücre immünolojisi, cerrahi görüntüleme ve tıp eğitiminde yapay zekâ üzerine çalışıyor.",
+    "p2Role": "Kurucu ortak, operasyon ve ürün",
+    "p2Bio": "Paramedik ve full-stack mühendis. Operasyon platformumuzun mimarı; Sanal İstanbul dahil mobil, gerçek zamanlı ve simülasyon sistemleri geliştiriyor.",
+    "p3Role": "Kurucu ortak, teknoloji",
+    "p3Bio": "İstanbul Teknik Üniversitesi'nde afet araştırmacısı; veri mühendisliği ve yazılım sistemleri üzerine çalışıyor. Eternity Flow'a ve veri platformlarımıza liderlik ediyor.",
+    "p4Role": "Kurucu ortak, mühendislik",
+    "p4Bio": "Yazılım ve DevOps mühendisi, Lancaster Üniversitesi. Bulut altyapısı, dağıtım hatları ve arka uç sistemleri."
+  },
+  "contact": {
+    "title": "Bizimle çalışın",
+    "c1Title": "Sağlık otoriteleri ve şehirler",
+    "c1Body": "Operasyon, sevk, taşkın veya trafik sistemlerimizin çalışan bir demosunu kendi verinizle görün.",
+    "c1Cta": "Demo talep edin",
+    "c2Title": "Yatırımcılar ve fon sağlayıcılar",
+    "c2Body": "Yol haritamızı, sistemlerimizin arkasındaki kanıtları ve hangi hedefler için yatırım aradığımızı okuyun.",
+    "c2Cta": "Sunumu talep edin"
+  },
+  "footer": {
+    "credits": "NK hücresi görseli: NIAID, CC BY 2.0, kırpıldı. Boğaz videosu: Pexels. Trafik simülasyonu: OpenStreetMap verisi üzerinde Sanal İstanbul, © OpenStreetMap katkıcıları. Yazı tipi: IBM Plex, SIL Open Font License."
+  }
+}

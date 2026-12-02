@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Þar sem heilbrigði, gögn og viðnámsþróttur mætast",
+    "description": "Eternity Labs smíðar hugbúnað fyrir heilbrigðismál á öllum kvörðum, frá einni frumu til heillar borgar: líflæknisfræðileg gögn og AI, rekstur heilbrigðiskerfa, viðnámsþróttur gegn hamförum og í borgum, og námsvettvangar."
+  },
+  "nav": {
+    "skip": "Fara beint í efni",
+    "work": "Það sem við smíðum",
+    "flow": "Eternity Flow",
+    "team": "Teymið",
+    "contact": "Hafa samband",
+    "language": "Tungumál",
+    "themeToLight": "Skipta yfir í ljóst þema",
+    "themeToDark": "Skipta yfir í dökkt þema"
+  },
+  "hero": {
+    "title": "Þar sem heilbrigði, gögn og viðnámsþróttur mætast",
+    "lede": "Við smíðum hugbúnað fyrir heilbrigðismál á öllum kvörðum, frá einni frumu til heillar borgar.",
+    "ctaPrimary": "Sjá hvað við smíðum",
+    "ctaSecondary": "Hafðu samband",
+    "hint": "Skrunaðu til að þysja út"
+  },
+  "scale": {
+    "cell": "Fruma",
+    "patient": "Sjúklingur",
+    "system": "Heilbrigðiskerfi",
+    "city": "Borg",
+    "label": "Kvarði"
+  },
+  "cell": {
+    "title": "Ónæmiskerfið lesið, eina frumu í senn",
+    "body": "Í líflæknisfræðilegu starfi okkar breytum við einfrumuraðgreiningu, frumuflæðisgreiningu og myndgreiningu úr skurðaðgerðum í endurtakanlegar mælingar.",
+    "fact1Value": "2–4×",
+    "fact1Label": "lægri kostnaður við einfrumuraðgreiningu með fjölþáttunaraðferð okkar",
+    "fact2Value": "3",
+    "fact2Label": "ritrýnd fræðitímarit: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "NK-fruma (náttúruleg drápsfruma) séð í skannandi rafeindasmásjá",
+    "figcaption": "Náttúruleg drápsfruma, sú frumugerð sem við rannsökum í bólgusjúkdómum. Mynd: NIAID, CC BY 2.0.",
+    "caption": "Punktarnir á bak við þennan texta mynda táknrænt einfrumukort sem er teiknað í rauntíma í vafranum þínum."
+  },
+  "zoom": {
+    "line": "Sama nákvæmni, einum kvarða ofar í senn: sjúklingurinn, heilbrigðiskerfið, borgin."
+  },
+  "city": {
+    "title": "Borgin prófuð áður en hróflað er við henni",
+    "body": "<strong>Sanal İstanbul</strong> er stafrænn tvíburi okkar fyrir umferð. Hann byggir á SUMO og OpenStreetMap og fyrsta líkanið endurspilar tíu mínútur af raunverulegri umferðaræð í borg, þar á meðal sjúkrabíl sem fer um fimmtán ljósastýrð gatnamót.",
+    "vehicles": "Ökutæki á skjánum",
+    "ambulance": "Sjúkrabíll á umferðaræðinni",
+    "waiting": "bíður",
+    "enRoute": "á leiðinni {t}",
+    "arrived": "kominn eftir {t}",
+    "moving": "Á ferð",
+    "slow": "Hæg umferð",
+    "stopped": "Kyrrstæð",
+    "ambulanceLegend": "Sjúkrabíll",
+    "pause": "Gera hlé á hermun",
+    "play": "Spila hermun",
+    "caption": "Fyrsta líkan umferðaræðarinnar, ekki enn kvarðað miðað við mældan hraða. Spilað á áttföldum raunhraða."
+  },
+  "work": {
+    "title": "Það sem við smíðum",
+    "lede": "Fimm starfssvið, ein vinnuregla: við breytum óreiðukenndum heilbrigðisgögnum í ákvarðanir sem hægt er að treysta, og höldum öryggismikilvægum hlutum löggengum.",
+    "a1Title": "Líflæknisfræðileg gögn og AI",
+    "a1Body": "Vinnsluferlar fyrir einfrumu-RNA-raðgreiningu, magnbundin greining á myndgögnum úr skurðaðgerðum, klínískur ákvörðunarstuðningur og læknisfræðileg mállíkön sem keyra á spjaldtölvu án nettengingar. Lyfjaskammtar og forgangsflokkunarreglur koma aldrei frá mállíkani; þau eru reiknuð.",
+    "a1Proof": "Birt í Frontiers in Immunology, The Journal of Immunology og HPB. Fyrsta sæti af 176 verkefnum í nýsköpunarkeppni svæðisbundinna heilbrigðisyfirvalda.",
+    "a2Title": "Rekstur heilbrigðiskerfa",
+    "a2Body": "Einingaskiptur rekstrarvettvangur fyrir bráðaþjónustu utan sjúkrahúsa í stórborg: mælaborð fyrir neyðarstjórnstöð, sjúklingaflutningar og laus sjúkrarúm, viðhald lækningatækja, eftirfylgni með mönnunarkröfum, gæðaúttektir og þjálfun, með ýtitilkynningum sem ná til starfsfólks í hvaða síma sem er.",
+    "a2Proof": "25 einingar í daglegri notkun. 694 sjúkrabílar vaktaðir í flotakerfinu okkar.",
+    "a3Title": "Viðnámsþróttur gegn hamförum og í borgum",
+    "a3Body": "Flóðahermun út frá einum hnitpunkti, stafrænn umferðartvíburi til að prófa sviðsmyndir og boðun vottaðra sjálfboðaliða í skyndihjálp þegar hjartastopp verður í grenndinni.",
+    "a3Proof": "Átta vatnasvið í þremur heimsálfum hermd án kvörðunar.",
+    "a4Title": "Nám og mannauður í heilbrigðisþjónustu",
+    "a4Body": "Aðlögunarhæf læknisfræðimenntun byggð á þekkingarneti með þekkingarrakningu og dreifðri endurtekningu, undirbúningur fyrir landspróf og upplýsingavettvangur fyrir hjúkrunarfræðinga, sjúkraflutningamenn og lækna.",
+    "a5Title": "Vöruþróun",
+    "a5Body": "Snjallforrit í App Store og Google Play, fjölspilunarþjónar í rauntíma, skýjainnviðir og afhendingarferlar. Við gefum út, og við höldum því sem við gefum út gangandi."
+  },
+  "flow": {
+    "kicker": "Fyrsta varan okkar",
+    "title": "Eternity Flow",
+    "lede": "Veldu punkt á kortinu og endurkomutíma. Eternity Flow finnur vatnasviðið, sækir gögn um landslag, landþekju, jarðveg og úrkomu og keyrir flóðahermun á GPU. Engin handvirk uppsetning, engin kvörðun, engin GIS-forvinnsla.",
+    "fact1": "Átta vatnasvið í þremur heimsálfum, hermd án sérstakrar kvörðunar fyrir hvert svið",
+    "fact2": "Vatnsdýpi, útbreiðsla flóða, tjón á byggingum og endurspilun í 3D",
+    "fact3": "Spáhamur með úrkomu í rauntíma",
+    "cta": "Fara á eternityflow.world"
+  },
+  "team": {
+    "title": "Teymið",
+    "lede": "Heilbrigðisstarfsfólk og verkfræðingar, flest okkar úr innsta hring bráðaþjónustu sem þjónar sextán milljónum manna. Við skrifum hugbúnaðinn sjálf.",
+    "p1Role": "Meðstofnandi, klínískar og líflæknisfræðilegar rannsóknir",
+    "p1Bio": "Bráðalæknir og rannsakandi í framhaldsnámi við Koç University. Starfar við einfrumuónæmisfræði, myndgreiningu í skurðlækningum og AI í læknanámi.",
+    "p2Role": "Meðstofnandi, rekstur og vara",
+    "p2Bio": "Bráðatæknir og full-stack forritari. Arkitekt rekstrarvettvangsins okkar; smíðar farsíma-, rauntíma- og hermikerfi, þar á meðal Sanal İstanbul.",
+    "p3Role": "Meðstofnandi, tækni",
+    "p3Bio": "Hamfararannsakandi við İstanbul Technical University sem starfar við gagnaverkfræði og hugbúnaðarkerfi. Leiðir Eternity Flow og gagnavettvanga okkar.",
+    "p4Role": "Meðstofnandi, hugbúnaðarþróun",
+    "p4Bio": "Hugbúnaðar- og DevOps-verkfræðingur, Lancaster University. Skýjainnviðir, afhendingarferlar og bakendakerfi."
+  },
+  "contact": {
+    "title": "Vinnum saman",
+    "c1Title": "Heilbrigðisyfirvöld og borgir",
+    "c1Body": "Sjáið virka sýnikennslu á kerfum okkar fyrir rekstur, boðun, flóð eða umferð, keyrða á ykkar eigin gögnum.",
+    "c1Cta": "Óska eftir sýnikennslu",
+    "c2Title": "Fjárfestar og styrkveitendur",
+    "c2Body": "Kynnið ykkur vegvísi okkar, gögnin að baki kerfunum og í hvað við sækjum fjármagn.",
+    "c2Cta": "Óska eftir kynningarefni"
+  },
+  "footer": {
+    "credits": "Mynd af NK-frumu: NIAID, CC BY 2.0, skorin til. Myndband af Bospórussundi: Pexels. Umferðarhermun: Sanal İstanbul á gögnum frá OpenStreetMap, © þátttakendur í OpenStreetMap. Letur: IBM Plex, SIL Open Font License."
+  }
+}

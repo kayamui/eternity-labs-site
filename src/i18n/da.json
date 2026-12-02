@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Hvor sundhed, data og modstandskraft mødes",
+    "description": "Eternity Labs udvikler software til sundhed i alle skalaer, fra en enkelt celle til en hel by: biomedicinske data og AI, drift af sundhedsvæsenet, katastrofeberedskab og urban modstandskraft samt læringsplatforme."
+  },
+  "nav": {
+    "skip": "Spring til indhold",
+    "work": "Det bygger vi",
+    "flow": "Eternity Flow",
+    "team": "Team",
+    "contact": "Kontakt",
+    "language": "Sprog",
+    "themeToLight": "Skift til lyst tema",
+    "themeToDark": "Skift til mørkt tema"
+  },
+  "hero": {
+    "title": "Hvor sundhed, data og modstandskraft mødes",
+    "lede": "Vi udvikler software til sundhed i alle skalaer, fra en enkelt celle til en hel by.",
+    "ctaPrimary": "Se, hvad vi bygger",
+    "ctaSecondary": "Kontakt os",
+    "hint": "Scroll for at zoome ud"
+  },
+  "scale": {
+    "cell": "Celle",
+    "patient": "Patient",
+    "system": "Sundhedsvæsen",
+    "city": "By",
+    "label": "Skala"
+  },
+  "cell": {
+    "title": "Immunsystemet aflæst celle for celle",
+    "body": "Vores biomedicinske arbejde omsætter enkeltcellesekventering, flowcytometri og kirurgisk billeddannelse til reproducerbare målinger.",
+    "fact1Value": "2–4×",
+    "fact1Label": "lavere omkostninger til enkeltcellesekventering med vores multiplexingprotokol",
+    "fact2Value": "3",
+    "fact2Label": "fagfællebedømte tidsskrifter: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "En NK-celle (naturlig dræbercelle) set i scanningelektronmikroskop",
+    "figcaption": "En naturlig dræbercelle, den celletype vi studerer ved inflammatoriske sygdomme. Foto: NIAID, CC BY 2.0.",
+    "caption": "Punkterne bag denne tekst danner et illustrativt enkeltcellekort, der tegnes direkte i din browser."
+  },
+  "zoom": {
+    "line": "Samme grundighed, én skala ad gangen: patienten, sundhedsvæsenet, byen."
+  },
+  "city": {
+    "title": "Afprøv byen, før I griber ind",
+    "body": "<strong>Sanal İstanbul</strong> er vores digitale tvilling af trafikken. Den bygger på SUMO og OpenStreetMap, og den første model genafspiller ti minutter af en virkelig bykorridor, hvor en ambulance passerer femten signalregulerede kryds.",
+    "vehicles": "Køretøjer på skærmen",
+    "ambulance": "Ambulance i korridoren",
+    "waiting": "venter",
+    "enRoute": "undervejs {t}",
+    "arrived": "fremme efter {t}",
+    "moving": "I bevægelse",
+    "slow": "Langsom",
+    "stopped": "Holder stille",
+    "ambulanceLegend": "Ambulance",
+    "pause": "Sæt simuleringen på pause",
+    "play": "Afspil simuleringen",
+    "caption": "Første korridormodel, endnu ikke kalibreret mod målte hastigheder. Afspilles med otte gange virkelig hastighed."
+  },
+  "work": {
+    "title": "Det bygger vi",
+    "lede": "Fem arbejdsområder, én vane: Vi omsætter rodede sundhedsdata til beslutninger, man kan stole på, og vi holder de sikkerhedskritiske dele deterministiske.",
+    "a1Title": "Biomedicinske data og AI",
+    "a1Body": "Pipelines til enkeltcelle-RNA-sekventering, kvantitativ analyse af intraoperativ billeddannelse, klinisk beslutningsstøtte og medicinske sprogmodeller, der kører på en tablet uden forbindelse. Lægemiddeldoser og triageregler kommer aldrig fra en sprogmodel; de beregnes.",
+    "a1Proof": "Publiceret i Frontiers in Immunology, The Journal of Immunology og HPB. Nummer ét blandt 176 projekter i en regional sundhedsmyndigheds innovationskonkurrence.",
+    "a2Title": "Drift af sundhedsvæsenet",
+    "a2Body": "En modulær driftsplatform til en storbys præhospitale akutberedskab: dashboards til vagtcentralen, patientoverflytning og ledige sengepladser, vedligehold af medicoteknisk udstyr, overholdelse af bemandingskrav, kvalitetsaudits og uddannelse, med pushnotifikationer, der når personalet på enhver telefon.",
+    "a2Proof": "25 moduler i daglig brug. 694 ambulancer spores i vores flådesystem.",
+    "a3Title": "Katastrofeberedskab og urban modstandskraft",
+    "a3Body": "Oversvømmelsessimulering ud fra en enkelt koordinat, en digital trafiktvilling til scenarietest og alarmering af certificerede frivillige førstehjælpere i nærheden af et hjertestop.",
+    "a3Proof": "Otte vandløbsoplande på tre kontinenter simuleret uden kalibrering.",
+    "a4Title": "Læring og sundhedspersonale",
+    "a4Body": "Adaptiv medicinsk uddannelse bygget på en vidensgraf med vidensporing og spredt repetition, forberedelse til nationale eksamener og en informationsplatform for sygeplejersker, paramedicinere og læger.",
+    "a5Title": "Produktudvikling",
+    "a5Body": "Mobilapps i App Store og Google Play, multiplayerservere i realtid, cloudinfrastruktur og leverancepipelines. Vi leverer, og vi holder det, vi leverer, kørende."
+  },
+  "flow": {
+    "kicker": "Vores første produkt",
+    "title": "Eternity Flow",
+    "lede": "Vælg et punkt på kortet og en gentagelsesperiode. Eternity Flow finder vandløbsoplandet, henter terræn, arealdække, jordbund og nedbør og kører en GPU-baseret oversvømmelsessimulering. Ingen manuel opsætning, ingen kalibrering, ingen GIS-forbehandling.",
+    "fact1": "Otte oplande på tre kontinenter, simuleret uden kalibrering af det enkelte opland",
+    "fact2": "Vanddybde, oversvømmet areal, bygningsskader og 3D-genafspilning",
+    "fact3": "Prognosetilstand med nedbør i realtid",
+    "cta": "Besøg eternityflow.world"
+  },
+  "team": {
+    "title": "Teamet",
+    "lede": "Klinikere og ingeniører, de fleste af os fra et præhospitalt akutberedskab, der betjener seksten millioner mennesker. Vi skriver selv softwaren.",
+    "p1Role": "Medstifter, klinisk og biomedicinsk forskning",
+    "p1Bio": "Akutlæge og forsker under uddannelse ved Koç University. Arbejder med enkeltcelleimmunologi, kirurgisk billeddannelse og AI til medicinsk uddannelse.",
+    "p2Role": "Medstifter, drift og produkt",
+    "p2Bio": "Paramediciner og full stack-udvikler. Arkitekt bag vores driftsplatform; bygger mobil-, realtids- og simuleringssystemer, herunder Sanal İstanbul.",
+    "p3Role": "Medstifter, teknologi",
+    "p3Bio": "Katastrofeforsker ved İstanbul Technical University med fokus på data engineering og softwaresystemer. Leder Eternity Flow og vores dataplatforme.",
+    "p4Role": "Medstifter, softwareudvikling",
+    "p4Bio": "Software- og DevOps-ingeniør, Lancaster University. Cloudinfrastruktur, leverancepipelines og backendsystemer."
+  },
+  "contact": {
+    "title": "Arbejd med os",
+    "c1Title": "Sundhedsmyndigheder og byer",
+    "c1Body": "Se en fungerende demo af vores systemer til drift, alarmering, oversvømmelse eller trafik på jeres egne data.",
+    "c1Cta": "Book en demo",
+    "c2Title": "Investorer og finansieringspartnere",
+    "c2Body": "Læs vores roadmap, dokumentationen bag vores systemer, og hvad vi rejser kapital til.",
+    "c2Cta": "Bed om præsentationen"
+  },
+  "footer": {
+    "credits": "Billede af NK-celle: NIAID, CC BY 2.0, beskåret. Video af Bosporus: Pexels. Trafiksimulering: Sanal İstanbul på OpenStreetMap-data, © OpenStreetMap-bidragydere. Skrifttype: IBM Plex, SIL Open Font License."
+  }
+}

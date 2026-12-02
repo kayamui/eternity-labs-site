@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Tam, gdzie spotykają się zdrowie, dane i odporność",
+    "description": "Eternity Labs tworzy oprogramowanie dla zdrowia w każdej skali, od pojedynczej komórki po całe miasto: dane biomedyczne i AI, operacje systemu ochrony zdrowia, odporność na katastrofy i odporność miast oraz platformy edukacyjne."
+  },
+  "nav": {
+    "skip": "Przejdź do treści",
+    "work": "Co tworzymy",
+    "flow": "Eternity Flow",
+    "team": "Zespół",
+    "contact": "Kontakt",
+    "language": "Język",
+    "themeToLight": "Przełącz na jasny motyw",
+    "themeToDark": "Przełącz na ciemny motyw"
+  },
+  "hero": {
+    "title": "Tam, gdzie spotykają się zdrowie, dane i odporność",
+    "lede": "Tworzymy oprogramowanie dla zdrowia w każdej skali, od pojedynczej komórki po całe miasto.",
+    "ctaPrimary": "Zobacz, co tworzymy",
+    "ctaSecondary": "Porozmawiajmy",
+    "hint": "Przewiń, aby oddalić"
+  },
+  "scale": {
+    "cell": "Komórka",
+    "patient": "Pacjent",
+    "system": "System ochrony zdrowia",
+    "city": "Miasto",
+    "label": "Skala"
+  },
+  "cell": {
+    "title": "Czytamy układ odpornościowy komórka po komórce",
+    "body": "W pracy biomedycznej przekształcamy sekwencjonowanie pojedynczych komórek, cytometrię przepływową i obrazowanie chirurgiczne w powtarzalne pomiary.",
+    "fact1Value": "2–4×",
+    "fact1Label": "niższy koszt sekwencjonowania pojedynczych komórek dzięki naszemu protokołowi multipleksowania",
+    "fact2Value": "3",
+    "fact2Label": "recenzowane czasopisma: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Komórka NK (naturalny zabójca) pod skaningowym mikroskopem elektronowym",
+    "figcaption": "Komórka NK – typ komórek, które badamy w chorobach zapalnych. Źródło: NIAID, CC BY 2.0.",
+    "caption": "Punkty za tym tekstem tworzą poglądową mapę pojedynczych komórek, rysowaną na żywo w Twojej przeglądarce."
+  },
+  "zoom": {
+    "line": "Ta sama dyscyplina, skala po skali: pacjent, system ochrony zdrowia, miasto."
+  },
+  "city": {
+    "title": "Testujemy miasto, zanim cokolwiek w nim zmienimy",
+    "body": "<strong>Sanal İstanbul</strong> to nasz cyfrowy bliźniak ruchu drogowego. Zbudowany na SUMO i OpenStreetMap, w pierwszym modelu odtwarza dziesięć minut ruchu na rzeczywistym korytarzu miejskim, w tym przejazd karetki przez piętnaście skrzyżowań z sygnalizacją świetlną.",
+    "vehicles": "Pojazdy na ekranie",
+    "ambulance": "Karetka w korytarzu",
+    "waiting": "oczekuje",
+    "enRoute": "w drodze {t}",
+    "arrived": "dotarła w {t}",
+    "moving": "W ruchu",
+    "slow": "Wolno",
+    "stopped": "Stoi",
+    "ambulanceLegend": "Karetka",
+    "pause": "Wstrzymaj symulację",
+    "play": "Uruchom symulację",
+    "caption": "Pierwszy model korytarza, jeszcze nieskalibrowany względem zmierzonych prędkości. Odtwarzany ośmiokrotnie szybciej niż w rzeczywistości."
+  },
+  "work": {
+    "title": "Co tworzymy",
+    "lede": "Pięć obszarów pracy, jeden nawyk: z nieuporządkowanych danych medycznych tworzymy podstawę decyzji, którym można zaufać, a elementy krytyczne dla bezpieczeństwa pozostają deterministyczne.",
+    "a1Title": "Dane biomedyczne i AI",
+    "a1Body": "Potoki analizy sekwencjonowania RNA pojedynczych komórek, ilościowa analiza obrazowania śródoperacyjnego, wspomaganie decyzji klinicznych oraz medyczne modele językowe działające na tablecie bez połączenia z siecią. Dawki leków i reguły triażu nigdy nie pochodzą z modelu językowego – są wyliczane.",
+    "a1Proof": "Publikacje w Frontiers in Immunology, The Journal of Immunology i HPB. Pierwsze miejsce spośród 176 projektów w konkursie innowacji regionalnej dyrekcji zdrowia.",
+    "a2Title": "Operacje systemu ochrony zdrowia",
+    "a2Body": "Modułowa platforma operacyjna dla ratownictwa medycznego metropolii: pulpity centrum dyspozytorskiego, transfery pacjentów i dostępność łóżek, serwis aparatury medycznej, zgodność obsady kadrowej z normami, audyty jakości i szkolenia, a także powiadomienia push docierające do personelu na każdym telefonie.",
+    "a2Proof": "25 modułów w codziennym użyciu. 694 karetki monitorowane w naszym systemie zarządzania flotą.",
+    "a3Title": "Katastrofy i odporność miast",
+    "a3Body": "Symulacja powodzi na podstawie jednej współrzędnej, cyfrowy bliźniak ruchu drogowego do testowania scenariuszy oraz system dysponowania ratowników społecznych, który powiadamia certyfikowanych wolontariuszy w pobliżu nagłego zatrzymania krążenia.",
+    "a3Proof": "Osiem zlewni na trzech kontynentach zasymulowanych bez kalibracji.",
+    "a4Title": "Edukacja i kadry medyczne",
+    "a4Body": "Adaptacyjna edukacja medyczna oparta na grafie wiedzy, ze śledzeniem poziomu wiedzy i powtórkami w odstępach, przygotowanie do egzaminów krajowych oraz platforma informacyjna dla pielęgniarek, ratowników medycznych i lekarzy.",
+    "a5Title": "Inżynieria produktu",
+    "a5Body": "Aplikacje mobilne dostępne w App Store i Google Play, serwery wieloosobowe działające w czasie rzeczywistym, infrastruktura chmurowa i potoki wdrożeniowe. Dostarczamy oprogramowanie i dbamy o to, by dalej działało."
+  },
+  "flow": {
+    "kicker": "Nasz pierwszy produkt",
+    "title": "Eternity Flow",
+    "lede": "Wybierz punkt na mapie i okres powtarzalności. Eternity Flow wyznacza zlewnię, pobiera dane o rzeźbie terenu, pokryciu terenu, glebie i opadach, a następnie uruchamia symulację powodzi na GPU. Bez ręcznej konfiguracji, bez kalibracji, bez wstępnego przetwarzania GIS.",
+    "fact1": "Osiem zlewni na trzech kontynentach, zasymulowanych bez kalibracji dla poszczególnych zlewni",
+    "fact2": "Głębokość wody, zasięg powodzi, szkody w budynkach i odtwarzanie 3D",
+    "fact3": "Tryb prognozy z bieżącymi danymi o opadach",
+    "cta": "Odwiedź eternityflow.world"
+  },
+  "team": {
+    "title": "Zespół",
+    "lede": "Klinicyści i inżynierowie, w większości z wnętrza systemu ratownictwa medycznego, który obsługuje szesnaście milionów ludzi. Oprogramowanie piszemy sami.",
+    "p1Role": "Współzałożyciel, badania kliniczne i biomedyczne",
+    "p1Bio": "Lekarz medycyny ratunkowej i badacz na Uniwersytecie Koç. Zajmuje się immunologią pojedynczych komórek, obrazowaniem chirurgicznym i AI w edukacji medycznej.",
+    "p2Role": "Współzałożyciel, operacje i produkt",
+    "p2Bio": "Ratownik medyczny i inżynier full-stack. Architekt naszej platformy operacyjnej; tworzy systemy mobilne, czasu rzeczywistego i symulacyjne, w tym Sanal İstanbul.",
+    "p3Role": "Współzałożyciel, technologia",
+    "p3Bio": "Badacz zagrożeń katastrofami na İstanbul Technical University, zajmuje się inżynierią danych i systemami oprogramowania. Kieruje Eternity Flow i naszymi platformami danych.",
+    "p4Role": "Współzałożyciel, inżynieria",
+    "p4Bio": "Inżynier oprogramowania i DevOps, Lancaster University. Infrastruktura chmurowa, potoki wdrożeniowe i systemy backendowe."
+  },
+  "contact": {
+    "title": "Współpracuj z nami",
+    "c1Title": "Instytucje ochrony zdrowia i miasta",
+    "c1Body": "Zobacz na własnych danych, jak działają nasze systemy: zarządzania operacyjnego, dysponowania, symulacji powodzi lub ruchu drogowego.",
+    "c1Cta": "Poproś o demo",
+    "c2Title": "Inwestorzy i fundatorzy",
+    "c2Body": "Poznaj naszą mapę drogową, dowody, na których opierają się nasze systemy, i cel, na który pozyskujemy finansowanie.",
+    "c2Cta": "Poproś o prezentację"
+  },
+  "footer": {
+    "credits": "Zdjęcie komórki NK: NIAID, CC BY 2.0, przycięte. Film z Bosforu: Pexels. Symulacja ruchu: Sanal İstanbul na danych OpenStreetMap, © współtwórcy OpenStreetMap. Krój pisma: IBM Plex, SIL Open Font License."
+  }
+}

@@ -10,9 +10,9 @@ void main() { v_cls = a_cls; gl_Position = vec4(a_pos * u_scale + u_offset, 0.0,
 
 const ROAD_FS = `#version 300 es
 precision mediump float;
-in float v_cls; uniform float u_alpha; out vec4 o;
+in float v_cls; uniform float u_alpha; uniform vec3 u_c0; uniform vec3 u_c1; uniform vec3 u_c2; out vec4 o;
 void main() {
-  vec3 c = v_cls > 1.5 ? vec3(0.94, 0.65, 0.23) : (v_cls > 0.5 ? vec3(0.24, 0.33, 0.47) : vec3(0.17, 0.24, 0.35));
+  vec3 c = v_cls > 1.5 ? u_c2 : (v_cls > 0.5 ? u_c1 : u_c0);
   float a = v_cls > 1.5 ? 0.9 : (v_cls > 0.5 ? 0.85 : 0.6);
   o = vec4(c, a * u_alpha);
 }`;
@@ -84,6 +84,14 @@ export function createRenderer(canvas) {
   gl.enableVertexAttribArray(aS); gl.vertexAttribPointer(aS, 1, gl.FLOAT, false, STRIDE * F, 6 * F);
   gl.bindVertexArray(null);
 
+  // ---- theme: background, road classes, and whether points glow additively ----
+  const THEMES = {
+    dark: { clear: [13 / 255, 26 / 255, 43 / 255], roads: [[0.17, 0.24, 0.35], [0.24, 0.33, 0.47], [0.94, 0.65, 0.23]], additive: true },
+    light: { clear: [243 / 255, 246 / 255, 245 / 255], roads: [[0.74, 0.79, 0.82], [0.55, 0.63, 0.70], [0.80, 0.48, 0.07]], additive: false },
+  };
+  let theme = THEMES.dark;
+  function setTheme(name) { theme = THEMES[name] || THEMES.dark; }
+
   // ---- camera ----
   let dpr = 1, width = 1, height = 1;
   const cam = { sx: 1, sy: 1, ox: 0, oy: 0 };
@@ -111,7 +119,7 @@ export function createRenderer(canvas) {
   }
 
   function frame({ roadAlpha, points, pointCount }) {
-    gl.clearColor(13 / 255, 26 / 255, 43 / 255, 1);
+    gl.clearColor(theme.clear[0], theme.clear[1], theme.clear[2], 1);
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.enable(gl.BLEND);
 
@@ -121,12 +129,16 @@ export function createRenderer(canvas) {
       gl.uniform2f(loc(roadProg, "u_scale"), cam.sx, cam.sy);
       gl.uniform2f(loc(roadProg, "u_offset"), cam.ox, cam.oy);
       gl.uniform1f(loc(roadProg, "u_alpha"), roadAlpha);
+      gl.uniform3fv(loc(roadProg, "u_c0"), theme.roads[0]);
+      gl.uniform3fv(loc(roadProg, "u_c1"), theme.roads[1]);
+      gl.uniform3fv(loc(roadProg, "u_c2"), theme.roads[2]);
       gl.bindVertexArray(roadVao);
       gl.drawArrays(gl.LINES, 0, roadCount);
     }
 
     if (pointCount) {
-      gl.blendFunc(gl.SRC_ALPHA, gl.ONE); // additive glow on the dark ground
+      // additive glow on the dark ground; plain alpha on light paper
+      gl.blendFunc(gl.SRC_ALPHA, theme.additive ? gl.ONE : gl.ONE_MINUS_SRC_ALPHA);
       gl.useProgram(pointProg);
       gl.uniform2f(loc(pointProg, "u_scale"), cam.sx, cam.sy);
       gl.uniform2f(loc(pointProg, "u_offset"), cam.ox, cam.oy);
@@ -139,5 +151,5 @@ export function createRenderer(canvas) {
     gl.bindVertexArray(null);
   }
 
-  return { gl, resize, fit, setRoads, frame, STRIDE, get width() { return width; }, get height() { return height; } };
+  return { gl, resize, fit, setRoads, frame, setTheme, STRIDE, get width() { return width; }, get height() { return height; } };
 }

@@ -58,6 +58,16 @@ function updatePanels(p) {
 const canvas = document.getElementById("stage-canvas");
 const renderer = createRenderer(canvas);
 const toggle = document.getElementById("sim-toggle");
+const storyEl = document.getElementById("story");
+const T = storyEl.dataset;                      // translated strings: waiting, enRoute, arrived, pause, play
+const locale = document.documentElement.lang || "en";
+let theme = document.documentElement.dataset.theme === "light" ? "light" : "dark";
+
+// Vehicle colours per theme: stopped, slow, moving.
+const VEHICLE = {
+  dark: { stop: [0.9, 0.28, 0.3], slow: [0.95, 0.79, 0.3], move: [0.3, 0.86, 0.38], amb: [0.9, 0.28, 0.3] },
+  light: { stop: [0.78, 0.17, 0.2], slow: [0.8, 0.55, 0.02], move: [0.1, 0.56, 0.3], amb: [0.78, 0.13, 0.17] },
+};
 const roVehicles = document.getElementById("ro-vehicles");
 const roAmbulance = document.getElementById("ro-ambulance");
 
@@ -77,6 +87,7 @@ function fmt(sec) {
 async function init() {
   if (!renderer) { document.body.classList.add("no-webgl"); return; }
   renderer.resize();
+  renderer.setTheme(theme);
   sim = await loadSim();
   renderer.setRoads(sim.roads.xy, sim.roads.cls, sim.roads.count);
 
@@ -120,6 +131,8 @@ function tick(time, deltaMs) {
   renderer.fit(sim.view, areaFor(renderer.width), zoom);
 
   const S = renderer.STRIDE, n = sim.n, amb = sim.ambulance;
+  const V = VEHICLE[theme], light = theme === "light";
+  const cellK = light ? 0.55 : 1;                 // darker cell palette on light paper
   const breathe = reduced ? 0 : 1;
   const v = sim.view, wob = (v.x1 - v.x0) * 0.0025;
   let k = 0, active = 0;
@@ -131,22 +144,21 @@ function tick(time, deltaMs) {
     const on = buf.active[i] === 1;
     if (on && p > 0.6) active++;
 
-    let r = cells.color[3 * i], g = cells.color[3 * i + 1], b = cells.color[3 * i + 2];
-    let a = 0.85, size = 4.2, x = cxp, y = cyp;
+    let r = cells.color[3 * i] * cellK, g = cells.color[3 * i + 1] * cellK, b = cells.color[3 * i + 2] * cellK;
+    let a = light ? 0.9 : 0.85, size = 4.2, x = cxp, y = cyp;
 
     if (on) {
       x = mix(cxp, buf.x[i], m); y = mix(cyp, buf.y[i], m);
       const s = buf.speed[i];
-      const cr = s < 1.5 ? 0.9 : s < 6 ? 0.95 : 0.3;
-      const cg = s < 1.5 ? 0.28 : s < 6 ? 0.79 : 0.86;
-      const cb = s < 1.5 ? 0.3 : s < 6 ? 0.3 : 0.38;
+      const c = s < 1.5 ? V.stop : s < 6 ? V.slow : V.move;
+      const cr = c[0], cg = c[1], cb = c[2];
       r = mix(r, cr, m); g = mix(g, cg, m); b = mix(b, cb, m);
-      a = mix(0.85, s < 1.5 ? 0.7 : 0.9, m);
-      size = mix(4.2, 3.3, m);
+      a = mix(0.85, light ? 1 : (s < 1.5 ? 0.7 : 0.9), m);
+      size = mix(4.2, light ? 3.9 : 3.3, m);
     } else {
       a = 0.85 * (1 - m);                          // cells without a vehicle fade away
     }
-    if (i === amb && on) { r = mix(r, 0.9, m); g = mix(g, 0.28, m); b = mix(b, 0.3, m); a = 1; size = mix(4.2, 9, m); }
+    if (i === amb && on) { r = mix(r, V.amb[0], m); g = mix(g, V.amb[1], m); b = mix(b, V.amb[2], m); a = 1; size = mix(4.2, 9, m); }
 
     points[k++] = x; points[k++] = y; points[k++] = r; points[k++] = g; points[k++] = b; points[k++] = a; points[k++] = size;
   }
@@ -155,7 +167,7 @@ function tick(time, deltaMs) {
   if (amb != null && buf.active[amb] && morph > 0.9) {         // pulsing halo around the ambulance
     const pulse = reduced ? 0.5 : 0.5 + 0.5 * Math.sin(time * 4);
     points[k++] = buf.x[amb]; points[k++] = buf.y[amb];
-    points[k++] = 0.9; points[k++] = 0.28; points[k++] = 0.3; points[k++] = 0.18 + 0.12 * pulse; points[k++] = 26 + 8 * pulse;
+    points[k++] = V.amb[0]; points[k++] = V.amb[1]; points[k++] = V.amb[2]; points[k++] = (light ? 0.12 : 0.18) + 0.12 * pulse; points[k++] = 26 + 8 * pulse;
     count++;
   }
   if (roadAlpha > 0.05) {
@@ -171,11 +183,11 @@ function tick(time, deltaMs) {
 
   if (time - lastReadout > 0.25 && p > 0.6) {
     lastReadout = time;
-    roVehicles.textContent = active.toLocaleString("en");
+    roVehicles.textContent = active.toLocaleString(locale);
     const [a0, a1] = sim.ambulanceFrames, fs = sim.meta.frameSeconds;
-    roAmbulance.textContent = simFrame < a0 ? "waiting"
-      : simFrame <= a1 ? `en route ${fmt((simFrame - a0) * fs)}`
-      : `arrived in ${fmt((a1 - a0) * fs)}`;
+    roAmbulance.textContent = simFrame < a0 ? T.waiting
+      : simFrame <= a1 ? T.enRoute.replace("{t}", fmt((simFrame - a0) * fs))
+      : T.arrived.replace("{t}", fmt((a1 - a0) * fs));
   }
 }
 
@@ -184,8 +196,27 @@ if (reduced) toggle.hidden = true;
 toggle.addEventListener("click", () => {
   paused = !paused;
   toggle.setAttribute("aria-pressed", String(paused));
-  toggle.textContent = paused ? "Play simulation" : "Pause simulation";
+  toggle.textContent = paused ? T.play : T.pause;
 });
+
+// Theme switch: remembered per browser; the canvas re-colours on the next frame.
+const themeBtn = document.querySelector(".theme-toggle");
+function applyTheme(next) {
+  theme = next;
+  document.documentElement.dataset.theme = next;
+  renderer?.setTheme(next);
+  themeBtn.setAttribute("aria-label", next === "dark" ? themeBtn.dataset.labelLight : themeBtn.dataset.labelDark);
+}
+applyTheme(theme);
+themeBtn.addEventListener("click", () => {
+  const next = theme === "dark" ? "light" : "dark";
+  localStorage.setItem("theme", next);
+  applyTheme(next);
+});
+
+// Close the language menu when clicking elsewhere.
+const langMenu = document.querySelector(".lang");
+document.addEventListener("click", (e) => { if (langMenu.open && !langMenu.contains(e.target)) langMenu.open = false; });
 
 // Background video plays only while visible, and never for reduced motion.
 const flowVideo = document.querySelector(".flow-video");

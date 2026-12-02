@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{meta.title}}</title>
+  <meta name="description" content="{{meta.description}}" />
+  <link rel="canonical" href="{{canonical}}" />
+{{hreflangs}}
+  <meta property="og:title" content="{{meta.title}}" />
+  <meta property="og:description" content="{{meta.description}}" />
+  <meta property="og:url" content="{{canonical}}" />
+  <meta name="theme-color" content="#0D1A2B" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#F3F6F5" media="(prefers-color-scheme: light)" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script>
+    // Apply the saved or preferred theme before first paint (no flash).
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#work">{{nav.skip}}</a>
+
+  <header class="site-header">
+    <a class="brand" href="{{home}}" aria-label="Eternity Labs">
+      {{logo}}
+      <span class="brand-word">Eternity Labs</span>
+    </a>
+    <nav aria-label="Main">
+      <a class="nav-link" href="#work">{{nav.work}}</a>
+      <a class="nav-link" href="#flow">{{nav.flow}}</a>
+      <a class="nav-link" href="#team">{{nav.team}}</a>
+      <a class="nav-cta" href="#contact">{{nav.contact}}</a>
+      <details class="lang">
+        <summary aria-label="{{nav.language}}"><span class="lang-code">{{langCode}}</span></summary>
+        <ul class="lang-menu" role="list">
+{{langMenu}}
+        </ul>
+      </details>
+      <button class="theme-toggle" type="button" data-label-light="{{nav.themeToLight}}" data-label-dark="{{nav.themeToDark}}" aria-label="{{nav.themeToLight}}">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="story" id="story" aria-label="{{scale.cell}} · {{scale.city}}"
+      data-waiting="{{city.waiting}}" data-en-route="{{city.enRoute}}" data-arrived="{{city.arrived}}"
+      data-pause="{{city.pause}}" data-play="{{city.play}}">
+      <div class="stage">
+        <canvas id="stage-canvas" aria-hidden="true"></canvas>
+
+        <ol class="scale" aria-label="{{scale.label}}">
+          <li><span class="scale-value">10 µm</span><span class="scale-name">{{scale.cell}}</span></li>
+          <li><span class="scale-value">1 m</span><span class="scale-name">{{scale.patient}}</span></li>
+          <li><span class="scale-value">500 m</span><span class="scale-name">{{scale.system}}</span></li>
+          <li><span class="scale-value">5 km</span><span class="scale-name">{{scale.city}}</span></li>
+        </ol>
+
+        <div class="panel panel-hero" data-fade="-1,0,0.1,0.17">
+          <h1>{{hero.title}}</h1>
+          <p class="lede">{{hero.lede}}</p>
+          <div class="hero-actions">
+            <a class="button" href="#work">{{hero.ctaPrimary}}</a>
+            <a class="button button-ghost" href="#contact">{{hero.ctaSecondary}}</a>
+          </div>
+          <p class="scroll-hint" aria-hidden="true">{{hero.hint}}</p>
+        </div>
+
+        <article class="panel panel-card panel-cell" data-fade="0.17,0.23,0.37,0.43">
+          <p class="panel-scale"><span class="scale-dot"></span><span class="panel-scale-value">10 µm</span>{{scale.cell}}</p>
+          <h2>{{cell.title}}</h2>
+          <p class="panel-body">{{cell.body}}</p>
+          <dl class="facts">
+            <div><dt>{{cell.fact1Value}}</dt><dd>{{cell.fact1Label}}</dd></div>
+            <div><dt>{{cell.fact2Value}}</dt><dd>{{cell.fact2Label}}</dd></div>
+          </dl>
+          <figure class="inset">
+            <img src="/media/nk-cell.jpg" alt="{{cell.imageAlt}}" width="1400" height="1050" loading="lazy" />
+            <figcaption>{{cell.figcaption}}</figcaption>
+          </figure>
+          <p class="caption">{{cell.caption}}</p>
+        </article>
+
+        <div class="panel panel-zoom" data-fade="0.43,0.47,0.55,0.59">
+          <p class="zoom-line">{{zoom.line}}</p>
+        </div>
+
+        <article class="panel panel-card panel-city" data-fade="0.62,0.68,1.1,1.2">
+          <p class="panel-scale"><span class="scale-dot scale-dot-amber"></span><span class="panel-scale-value">5 km</span>{{scale.city}}</p>
+          <h2>{{city.title}}</h2>
+          <p class="panel-body">{{city.body}}</p>
+          <dl class="facts facts-live" aria-live="off">
+            <div><dt id="ro-vehicles">0</dt><dd>{{city.vehicles}}</dd></div>
+            <div><dt id="ro-ambulance">{{city.waiting}}</dt><dd>{{city.ambulance}}</dd></div>
+          </dl>
+          <div class="panel-foot">
+            <ul class="legend">
+              <li><span class="dot dot-flow"></span>{{city.moving}}</li>
+              <li><span class="dot dot-slow"></span>{{city.slow}}</li>
+              <li><span class="dot dot-stop"></span>{{city.stopped}}</li>
+              <li><span class="dot dot-amb"></span>{{city.ambulanceLegend}}</li>
+            </ul>
+            <button class="sim-toggle" id="sim-toggle" type="button" aria-pressed="false">{{city.pause}}</button>
+          </div>
+          <p class="caption">{{city.caption}}</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="work">
+      <div class="wrap">
+        <h2 class="section-title">{{work.title}}</h2>
+        <p class="section-lede">{{work.lede}}</p>
+        <dl class="areas">
+          <div class="area"><dt>{{work.a1Title}}</dt><dd><p>{{work.a1Body}}</p><p class="area-proof">{{work.a1Proof}}</p></dd></div>
+          <div class="area"><dt>{{work.a2Title}}</dt><dd><p>{{work.a2Body}}</p><p class="area-proof">{{work.a2Proof}}</p></dd></div>
+          <div class="area"><dt>{{work.a3Title}}</dt><dd><p>{{work.a3Body}}</p><p class="area-proof">{{work.a3Proof}}</p></dd></div>
+          <div class="area"><dt>{{work.a4Title}}</dt><dd><p>{{work.a4Body}}</p></dd></div>
+          <div class="area"><dt>{{work.a5Title}}</dt><dd><p>{{work.a5Body}}</p></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section flow" id="flow">
+      <video class="flow-video" src="/media/bosphorus.mp4" poster="/media/bosphorus.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>
+      <div class="wrap flow-inner">
+        <p class="flow-kicker">{{flow.kicker}}</p>
+        <h2 class="section-title">{{flow.title}}</h2>
+        <p class="section-lede">{{flow.lede}}</p>
+        <ul class="flow-facts">
+          <li>{{flow.fact1}}</li>
+          <li>{{flow.fact2}}</li>
+          <li>{{flow.fact3}}</li>
+        </ul>
+        <a class="button" href="https://eternityflow.world" rel="noopener">{{flow.cta}}</a>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="team">
+      <div class="wrap">
+        <h2 class="section-title">{{team.title}}</h2>
+        <p class="section-lede">{{team.lede}}</p>
+        <ul class="people" role="list">
+          <li><h3>Ergün Tiryaki, MD</h3><p class="role">{{team.p1Role}}</p><p>{{team.p1Bio}}</p></li>
+          <li><h3>Ahmet Aytanözü</h3><p class="role">{{team.p2Role}}</p><p>{{team.p2Bio}}</p></li>
+          <li><h3>Muhammed Kaya</h3><p class="role">{{team.p3Role}}</p><p>{{team.p3Bio}}</p></li>
+          <li><h3>Tolga Ziya Kavuncu</h3><p class="role">{{team.p4Role}}</p><p>{{team.p4Bio}}</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2 class="section-title">{{contact.title}}</h2>
+        <div class="paths">
+          <div class="path">
+            <h3>{{contact.c1Title}}</h3>
+            <p>{{contact.c1Body}}</p>
+            <a class="button" href="mailto:contact@eternity-labs.net?subject=Demo">{{contact.c1Cta}}</a>
+          </div>
+          <div class="path">
+            <h3>{{contact.c2Title}}</h3>
+            <p>{{contact.c2Body}}</p>
+            <a class="button button-ghost" href="mailto:contact@eternity-labs.net?subject=Investor%20deck">{{contact.c2Cta}}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Eternity Labs · contact@eternity-labs.net</p>
+      <p class="credits">{{footer.credits}}</p>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

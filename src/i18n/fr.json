@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Là où se rencontrent santé, données et résilience",
+    "description": "Eternity Labs conçoit des logiciels à toutes les échelles de la santé, de la cellule à la ville entière : données biomédicales et IA, fonctionnement des systèmes de santé, résilience face aux catastrophes et résilience urbaine, plateformes d’apprentissage."
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "work": "Nos réalisations",
+    "flow": "Eternity Flow",
+    "team": "Équipe",
+    "contact": "Contact",
+    "language": "Langue",
+    "themeToLight": "Passer au thème clair",
+    "themeToDark": "Passer au thème sombre"
+  },
+  "hero": {
+    "title": "Là où se rencontrent santé, données et résilience",
+    "lede": "Nous concevons des logiciels à toutes les échelles de la santé, de la cellule à la ville entière.",
+    "ctaPrimary": "Découvrir nos réalisations",
+    "ctaSecondary": "Nous contacter",
+    "hint": "Faites défiler pour dézoomer"
+  },
+  "scale": {
+    "cell": "Cellule",
+    "patient": "Patient",
+    "system": "Système de santé",
+    "city": "Ville",
+    "label": "Échelle"
+  },
+  "cell": {
+    "title": "Lire le système immunitaire cellule par cellule",
+    "body": "Notre travail biomédical transforme le séquençage sur cellule unique, la cytométrie en flux et l’imagerie chirurgicale en mesures reproductibles.",
+    "fact1Value": "2–4×",
+    "fact1Label": "de réduction du coût du séquençage sur cellule unique grâce à notre protocole de multiplexage",
+    "fact2Value": "3",
+    "fact2Label": "revues à comité de lecture : Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Une cellule tueuse naturelle au microscope électronique à balayage",
+    "figcaption": "Une cellule tueuse naturelle, du type que nous étudions dans les maladies inflammatoires. Crédit : NIAID, CC BY 2.0.",
+    "caption": "Les points derrière ce texte forment une carte illustrative de cellules uniques, dessinée en direct dans votre navigateur."
+  },
+  "zoom": {
+    "line": "La même rigueur, une échelle après l’autre : le patient, le système de santé, la ville."
+  },
+  "city": {
+    "title": "Tester une ville avant d’y toucher",
+    "body": "<strong>Sanal İstanbul</strong> est notre jumeau numérique du trafic. Construit sur SUMO et OpenStreetMap, son premier modèle rejoue dix minutes d’un véritable corridor urbain, dont le passage d’une ambulance à travers quinze carrefours à feux.",
+    "vehicles": "Véhicules à l’écran",
+    "ambulance": "Ambulance sur le corridor",
+    "waiting": "en attente",
+    "enRoute": "en route depuis {t}",
+    "arrived": "arrivée en {t}",
+    "moving": "Fluide",
+    "slow": "Ralenti",
+    "stopped": "À l’arrêt",
+    "ambulanceLegend": "Ambulance",
+    "pause": "Mettre la simulation en pause",
+    "play": "Lancer la simulation",
+    "caption": "Premier modèle de corridor, pas encore calibré sur des vitesses mesurées. Rejoué à huit fois la vitesse réelle."
+  },
+  "work": {
+    "title": "Nos réalisations",
+    "lede": "Cinq domaines, une même habitude : transformer des données de santé hétérogènes en décisions fiables, et garder déterministes les éléments critiques pour la sécurité.",
+    "a1Title": "Données biomédicales et IA",
+    "a1Body": "Pipelines de séquençage ARN sur cellule unique, analyse quantitative de l’imagerie peropératoire, aide à la décision clinique et modèles de langage médicaux fonctionnant sur tablette sans connexion. Les doses de médicaments et les règles de triage ne viennent jamais d’un modèle de langage : elles sont calculées.",
+    "a1Proof": "Publié dans Frontiers in Immunology, The Journal of Immunology et HPB. Premier sur 176 projets au concours d’innovation d’une direction provinciale de la santé.",
+    "a2Title": "Fonctionnement des systèmes de santé",
+    "a2Body": "Une plateforme opérationnelle modulaire pour le service d’aide médicale urgente d’une métropole : tableaux de bord du centre de régulation, transferts de patients et disponibilité des lits, maintenance biomédicale, conformité des effectifs, audits qualité et formation, avec des notifications push qui atteignent le personnel sur n’importe quel téléphone.",
+    "a2Proof": "25 modules utilisés au quotidien. 694 ambulances suivies dans notre système de gestion de flotte.",
+    "a3Title": "Résilience face aux catastrophes et résilience urbaine",
+    "a3Body": "Simulation d’inondation à partir d’une seule coordonnée, jumeau numérique du trafic pour tester des scénarios, et alerte de citoyens sauveteurs qui prévient les bénévoles certifiés à proximité d’un arrêt cardiaque.",
+    "a3Proof": "Huit bassins versants sur trois continents simulés sans calibration.",
+    "a4Title": "Formation et personnels de santé",
+    "a4Body": "Enseignement médical adaptatif fondé sur un graphe de connaissances, avec suivi des acquis et répétition espacée, préparation aux examens nationaux, et plateforme d’information pour infirmiers, ambulanciers paramédicaux et médecins.",
+    "a5Title": "Ingénierie produit",
+    "a5Body": "Applications mobiles disponibles sur l’App Store et Google Play, serveurs multijoueurs temps réel, infrastructure cloud et chaînes de déploiement. Nous livrons, et nous assurons le bon fonctionnement de ce que nous livrons."
+  },
+  "flow": {
+    "kicker": "Notre premier produit",
+    "title": "Eternity Flow",
+    "lede": "Choisissez un point sur la carte et une période de retour. Eternity Flow identifie le bassin versant, récupère le relief, l’occupation du sol, les sols et les précipitations, puis lance une simulation d’inondation sur GPU. Sans paramétrage manuel, sans calibration, sans prétraitement SIG.",
+    "fact1": "Huit bassins sur trois continents, simulés sans calibration propre à chaque bassin",
+    "fact2": "Hauteur d’eau, emprise de l’inondation, dommages aux bâtiments et restitution 3D",
+    "fact3": "Mode prévision avec précipitations en temps réel",
+    "cta": "Visiter eternityflow.world"
+  },
+  "team": {
+    "title": "L’équipe",
+    "lede": "Des cliniciens et des ingénieurs, pour la plupart issus d’un service médical d’urgence qui dessert seize millions de personnes. Nous écrivons nos logiciels nous-mêmes.",
+    "p1Role": "Cofondateur, recherche clinique et biomédicale",
+    "p1Bio": "Médecin urgentiste et chercheur doctorant à Koç University. Travaille en immunologie sur cellule unique, en imagerie chirurgicale et sur l’IA pour l’enseignement médical.",
+    "p2Role": "Cofondateur, opérations et produit",
+    "p2Bio": "Ambulancier paramédical et ingénieur full-stack. Architecte de notre plateforme opérationnelle ; développe des systèmes mobiles, temps réel et de simulation, dont Sanal İstanbul.",
+    "p3Role": "Cofondateur, technologie",
+    "p3Bio": "Chercheur en gestion des catastrophes à İstanbul Technical University, spécialisé en ingénierie des données et systèmes logiciels. Dirige Eternity Flow et nos plateformes de données.",
+    "p4Role": "Cofondateur, ingénierie",
+    "p4Bio": "Ingénieur logiciel et DevOps, Lancaster University. Infrastructure cloud, chaînes de déploiement et systèmes back-end."
+  },
+  "contact": {
+    "title": "Collaborer avec nous",
+    "c1Title": "Autorités sanitaires et villes",
+    "c1Body": "Découvrez une démonstration de nos systèmes d’opérations, de régulation, d’inondation ou de trafic sur vos propres données.",
+    "c1Cta": "Demander une démo",
+    "c2Title": "Investisseurs et financeurs",
+    "c2Body": "Consultez notre feuille de route, les preuves qui étayent nos systèmes et l’objet de notre levée de fonds.",
+    "c2Cta": "Demander la présentation"
+  },
+  "footer": {
+    "credits": "Image de cellule NK : NIAID, CC BY 2.0, recadrée. Vidéo du Bosphore : Pexels. Simulation du trafic : Sanal İstanbul sur des données OpenStreetMap, © contributeurs OpenStreetMap. Police : IBM Plex, SIL Open Font License."
+  }
+}

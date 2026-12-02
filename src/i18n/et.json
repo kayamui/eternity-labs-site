@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Tervise, andmete ja kerksuse ristumiskohas",
+    "description": "Eternity Labs loob tarkvara tervise igas mõõtkavas, üksikust rakust terve linnani: biomeditsiinilised andmed ja AI, tervishoiusüsteemi töökorraldus, katastroofi- ja linnakerksus ning õppeplatvormid."
+  },
+  "nav": {
+    "skip": "Liigu sisu juurde",
+    "work": "Mida me loome",
+    "flow": "Eternity Flow",
+    "team": "Meeskond",
+    "contact": "Kontakt",
+    "language": "Keel",
+    "themeToLight": "Lülitu heledale teemale",
+    "themeToDark": "Lülitu tumedale teemale"
+  },
+  "hero": {
+    "title": "Tervise, andmete ja kerksuse ristumiskohas",
+    "lede": "Loome tarkvara tervise igas mõõtkavas, üksikust rakust terve linnani.",
+    "ctaPrimary": "Vaata, mida me loome",
+    "ctaSecondary": "Võta ühendust",
+    "hint": "Keri, et vaadet vähendada"
+  },
+  "scale": {
+    "cell": "Rakk",
+    "patient": "Patsient",
+    "system": "Tervishoiusüsteem",
+    "city": "Linn",
+    "label": "Mõõtkava"
+  },
+  "cell": {
+    "title": "Immuunsüsteem rakkhaaval",
+    "body": "Meie biomeditsiiniline töö muudab üksikraku sekveneerimise, voolutsütomeetria ja kirurgilise kuvamise korratavateks mõõtmisteks.",
+    "fact1Value": "2–4×",
+    "fact1Label": "madalam üksikraku sekveneerimise kulu meie multipleksimisprotokolliga",
+    "fact2Value": "3",
+    "fact2Label": "eelretsenseeritud ajakirja: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Looduslik tapjarakk skaneerivas elektronmikroskoobis",
+    "figcaption": "Looduslik tapjarakk ehk NK-rakk, mida uurime põletikuliste haiguste puhul. Foto: NIAID, CC BY 2.0.",
+    "caption": "Selle teksti taga olevad punktid moodustavad illustratiivse üksikrakkude kaardi, mis joonistatakse reaalajas sinu brauseris."
+  },
+  "zoom": {
+    "line": "Sama põhjalikkus, üks mõõtkava korraga: patsient, tervishoiusüsteem, linn."
+  },
+  "city": {
+    "title": "Linn testitud enne sekkumist",
+    "body": "<strong>Sanal İstanbul</strong> on meie liikluse digikaksik. See on ehitatud SUMO ja OpenStreetMapi põhjal ning selle esimene mudel taasesitab kümme minutit tegelikust linnakoridorist, sealhulgas kiirabiauto läbisõitu viieteistkümnest foorjuhtimisega ristmikust.",
+    "vehicles": "Sõidukeid ekraanil",
+    "ambulance": "Kiirabi koridoris",
+    "waiting": "ootel",
+    "enRoute": "teel {t}",
+    "arrived": "kohal ajaga {t}",
+    "moving": "Liigub",
+    "slow": "Aeglane",
+    "stopped": "Seisab",
+    "ambulanceLegend": "Kiirabi",
+    "pause": "Peata simulatsioon",
+    "play": "Käivita simulatsioon",
+    "caption": "Esimene koridorimudel, mida pole veel mõõdetud kiiruste järgi kalibreeritud. Taasesitatakse kaheksakordsel kiirusel."
+  },
+  "work": {
+    "title": "Mida me loome",
+    "lede": "Viis tegevusvaldkonda, üks põhimõte: muudame segased terviseandmed otsusteks, mida saab usaldada, ja hoiame ohutuskriitilised osad deterministlikena.",
+    "a1Title": "Biomeditsiinilised andmed ja AI",
+    "a1Body": "Üksikraku RNA-sekveneerimise töövood, intraoperatiivse kuvamise kvantitatiivne analüüs, kliiniline otsusetugi ning meditsiinilised keelemudelid, mis töötavad tahvelarvutis ilma võrguühenduseta. Ravimiannused ja triaažireeglid ei tule kunagi keelemudelist; need arvutatakse.",
+    "a1Proof": "Avaldatud ajakirjades Frontiers in Immunology, The Journal of Immunology ja HPB. Esikoht 176 projekti seas piirkondliku terviseameti innovatsioonikonkursil.",
+    "a2Title": "Tervishoiusüsteemi töökorraldus",
+    "a2Body": "Moodulplatvorm suurlinna kiirabiteenistusele: häirekeskuse juhtpaneelid, patsientide üleviimine ja vabade voodikohtade ülevaade, meditsiiniseadmete hooldus, personalinõuete täitmine, kvaliteediauditid ja koolitus ning tõuketeated, mis jõuavad töötajateni igas telefonis.",
+    "a2Proof": "25 moodulit igapäevases kasutuses. Meie sõidukipargi süsteemis jälgitakse 694 kiirabiautot.",
+    "a3Title": "Katastroofi- ja linnakerksus",
+    "a3Body": "Üleujutuste simuleerimine ühe koordinaadi põhjal, liikluse digikaksik stsenaariumide testimiseks ning esmareageerijate süsteem, mis kutsub lähedal toimunud südameseiskuse korral appi sertifitseeritud vabatahtlikud.",
+    "a3Proof": "Kaheksa valgala kolmel mandril simuleeritud ilma kalibreerimiseta.",
+    "a4Title": "Õpe ja tervishoiutöötajad",
+    "a4Body": "Teadmusgraafil põhinev adaptiivne meditsiiniõpe teadmiste jälgimise ja hajutatud kordamisega, riiklikeks eksamiteks valmistumine ning infoplatvorm õdedele, kiirabitöötajatele ja arstidele.",
+    "a5Title": "Tootearendus",
+    "a5Body": "Mobiilirakendused App Store'is ja Google Plays, reaalajas mitmikmängu serverid, pilvetaristu ja tarnekonveierid. Me tarnime ja hoiame tarnitu töös."
+  },
+  "flow": {
+    "kicker": "Meie esimene toode",
+    "title": "Eternity Flow",
+    "lede": "Vali kaardilt punkt ja kordumisperiood. Eternity Flow leiab valgala, hangib reljeefi-, maakatte-, mulla- ja sademeandmed ning käivitab GPU-põhise üleujutussimulatsiooni. Ei mingit käsitsi seadistamist, kalibreerimist ega GIS-eeltöötlust.",
+    "fact1": "Kaheksa valgala kolmel mandril, simuleeritud ilma valglapõhise kalibreerimiseta",
+    "fact2": "Veesügavus, üleujutuse ulatus, hoonekahjustused ja 3D-taasesitus",
+    "fact3": "Prognoosirežiim reaalajas sademeandmetega",
+    "cta": "Ava eternityflow.world"
+  },
+  "team": {
+    "title": "Meeskond",
+    "lede": "Klinitsistid ja insenerid, enamik meist pärit seestpoolt kiirabiteenistusest, mis teenindab kuutteist miljonit inimest. Tarkvara kirjutame ise.",
+    "p1Role": "Kaasasutaja, kliiniline ja biomeditsiiniline teadustöö",
+    "p1Bio": "Erakorralise meditsiini arst ja noorteadur, Koç University. Tegeleb üksikraku immunoloogia, kirurgilise kuvamise ja AI rakendamisega meditsiiniõppes.",
+    "p2Role": "Kaasasutaja, töökorraldus ja toode",
+    "p2Bio": "Parameedik ja full-stack-arendaja. Meie töökorraldusplatvormi arhitekt; loob mobiili-, reaalaja- ja simulatsioonisüsteeme, sealhulgas mudeli Sanal İstanbul.",
+    "p3Role": "Kaasasutaja, tehnoloogia",
+    "p3Bio": "Katastroofiuurija, İstanbul Technical University; tegeleb andmetehnika ja tarkvarasüsteemidega. Juhib toodet Eternity Flow ning meie andmeplatvorme.",
+    "p4Role": "Kaasasutaja, tarkvaraarendus",
+    "p4Bio": "Tarkvara- ja DevOps-insener, Lancaster University. Pilvetaristu, tarnekonveierid ja serveripoolsed süsteemid."
+  },
+  "contact": {
+    "title": "Teeme koostööd",
+    "c1Title": "Terviseametid ja linnad",
+    "c1Body": "Vaata toimivat demot meie töökorraldus-, väljakutse-, üleujutus- või liiklussüsteemidest oma andmetel.",
+    "c1Cta": "Telli demo",
+    "c2Title": "Investorid ja rahastajad",
+    "c2Body": "Tutvu meie tegevuskavaga, meie süsteemide aluseks olevate tõenditega ja sellega, milleks kapitali kaasame.",
+    "c2Cta": "Küsi investoriesitlust"
+  },
+  "footer": {
+    "credits": "NK-raku pilt: NIAID, CC BY 2.0, kärbitud. Bosporuse video: Pexels. Liiklussimulatsioon: Sanal İstanbul OpenStreetMapi andmetel, © OpenStreetMapi kaastöötajad. Kirjatüüp: IBM Plex, SIL Open Font License."
+  }
+}

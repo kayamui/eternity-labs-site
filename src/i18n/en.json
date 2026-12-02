@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Where health, data and resilience meet",
+    "description": "Eternity Labs builds software at every scale of health, from a single cell to a whole city: biomedical data and AI, health-system operations, disaster and urban resilience, and learning platforms."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "work": "What we build",
+    "flow": "Eternity Flow",
+    "team": "Team",
+    "contact": "Contact",
+    "language": "Language",
+    "themeToLight": "Switch to light theme",
+    "themeToDark": "Switch to dark theme"
+  },
+  "hero": {
+    "title": "Where health, data and resilience meet",
+    "lede": "We build software at every scale of health, from a single cell to a whole city.",
+    "ctaPrimary": "See what we build",
+    "ctaSecondary": "Talk to us",
+    "hint": "Scroll to zoom out"
+  },
+  "scale": {
+    "cell": "Cell",
+    "patient": "Patient",
+    "system": "Health system",
+    "city": "City",
+    "label": "Scale"
+  },
+  "cell": {
+    "title": "Reading the immune system one cell at a time",
+    "body": "Our biomedical work turns single-cell sequencing, flow cytometry and surgical imaging into reproducible measurements.",
+    "fact1Value": "2–4×",
+    "fact1Label": "lower single-cell sequencing cost with our multiplexing protocol",
+    "fact2Value": "3",
+    "fact2Label": "peer-reviewed journals: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "A natural killer cell under a scanning electron microscope",
+    "figcaption": "A natural killer cell, the kind we study in inflammatory disease. Credit: NIAID, CC BY 2.0.",
+    "caption": "The points behind this text form an illustrative single-cell map, drawn live in your browser."
+  },
+  "zoom": {
+    "line": "The same discipline, one scale up at a time: the patient, the health system, the city."
+  },
+  "city": {
+    "title": "Testing a city before touching it",
+    "body": "<strong>Sanal İstanbul</strong> is our traffic digital twin. Built on SUMO and OpenStreetMap, its first model replays ten minutes of a real urban corridor, including an ambulance crossing fifteen signalised junctions.",
+    "vehicles": "Vehicles on screen",
+    "ambulance": "Ambulance on the corridor",
+    "waiting": "waiting",
+    "enRoute": "en route {t}",
+    "arrived": "arrived in {t}",
+    "moving": "Moving",
+    "slow": "Slow",
+    "stopped": "Stopped",
+    "ambulanceLegend": "Ambulance",
+    "pause": "Pause simulation",
+    "play": "Play simulation",
+    "caption": "First corridor model, not yet calibrated against measured speeds. Replayed at eight times real speed."
+  },
+  "work": {
+    "title": "What we build",
+    "lede": "Five areas of work, one habit: we turn messy health data into decisions people can trust, and we keep the safety-critical parts deterministic.",
+    "a1Title": "Biomedical data and AI",
+    "a1Body": "Single-cell RNA-sequencing pipelines, quantitative analysis of intraoperative imaging, clinical decision support, and medical language models that run on a tablet with no connection. Drug doses and triage rules never come from a language model; they are computed.",
+    "a1Proof": "Published in Frontiers in Immunology, The Journal of Immunology and HPB. First of 176 projects in a provincial health directorate's innovation competition.",
+    "a2Title": "Health-system operations",
+    "a2Body": "A modular operations platform for a metropolitan emergency medical service: dispatch-centre dashboards, patient transfer and bed availability, biomedical maintenance, staffing compliance, quality audits and training, with push notifications that reach staff on any phone.",
+    "a2Proof": "25 modules in daily use. 694 ambulances tracked in our fleet system.",
+    "a3Title": "Disaster and urban resilience",
+    "a3Body": "Flood simulation from a single coordinate, a traffic digital twin for scenario testing, and community first-responder dispatch that alerts certified volunteers near a cardiac arrest.",
+    "a3Proof": "Eight river basins on three continents simulated without calibration.",
+    "a4Title": "Learning and the health workforce",
+    "a4Body": "Adaptive medical education built on a knowledge graph with knowledge tracing and spaced repetition, national exam preparation, and an information platform for nurses, paramedics and physicians.",
+    "a5Title": "Product engineering",
+    "a5Body": "Mobile apps live on the App Store and Google Play, real-time multiplayer servers, cloud infrastructure and delivery pipelines. We ship, and we keep what we ship running."
+  },
+  "flow": {
+    "kicker": "Our first product",
+    "title": "Eternity Flow",
+    "lede": "Pick a point on the map and a return period. Eternity Flow finds the river basin, fetches terrain, land cover, soil and rainfall, and runs a GPU flood simulation. No manual setup, no calibration, no GIS preprocessing.",
+    "fact1": "Eight basins on three continents, simulated without per-basin calibration",
+    "fact2": "Water depth, flood extent, building damage and 3D replay",
+    "fact3": "Forecast mode with live rainfall",
+    "cta": "Visit eternityflow.world"
+  },
+  "team": {
+    "title": "The team",
+    "lede": "Clinicians and engineers, most of us from inside an emergency medical service that serves sixteen million people. We write the software ourselves.",
+    "p1Role": "Co-founder, clinical and biomedical research",
+    "p1Bio": "Emergency physician and graduate researcher at Koç University. Works in single-cell immunology, surgical imaging and AI for medical education.",
+    "p2Role": "Co-founder, operations and product",
+    "p2Bio": "Paramedic and full-stack engineer. Architect of our operations platform; builds mobile, real-time and simulation systems, including Sanal İstanbul.",
+    "p3Role": "Co-founder, technology",
+    "p3Bio": "Disaster researcher at İstanbul Technical University, working on data engineering and software systems. Leads Eternity Flow and our data platforms.",
+    "p4Role": "Co-founder, engineering",
+    "p4Bio": "Software and DevOps engineer, Lancaster University. Cloud infrastructure, delivery pipelines and backend systems."
+  },
+  "contact": {
+    "title": "Work with us",
+    "c1Title": "Health authorities and cities",
+    "c1Body": "See a working demo of our operations, dispatch, flood or traffic systems on your own data.",
+    "c1Cta": "Request a demo",
+    "c2Title": "Investors and funders",
+    "c2Body": "Read our roadmap, the evidence behind our systems and what we are raising for.",
+    "c2Cta": "Request the deck"
+  },
+  "footer": {
+    "credits": "NK cell image: NIAID, CC BY 2.0, cropped. Bosphorus video: Pexels. Traffic simulation: Sanal İstanbul on OpenStreetMap data, © OpenStreetMap contributors. Typeface: IBM Plex, SIL Open Font License."
+  }
+}

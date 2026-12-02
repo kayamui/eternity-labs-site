@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Fejn jiltaqgħu s-saħħa, id-data u r-reżiljenza",
+    "description": "Eternity Labs tiżviluppa software f'kull skala tas-saħħa, minn ċellula waħda sa belt sħiħa: data bijomedika u AI, operazzjonijiet tas-sistema tas-saħħa, reżiljenza għad-diżastri u reżiljenza urbana, u pjattaformi tat-tagħlim."
+  },
+  "nav": {
+    "skip": "Aqbeż għall-kontenut",
+    "work": "X'nibnu",
+    "flow": "Eternity Flow",
+    "team": "It-tim",
+    "contact": "Kuntatt",
+    "language": "Lingwa",
+    "themeToLight": "Aqleb għat-tema ċara",
+    "themeToDark": "Aqleb għat-tema skura"
+  },
+  "hero": {
+    "title": "Fejn jiltaqgħu s-saħħa, id-data u r-reżiljenza",
+    "lede": "Niżviluppaw software f'kull skala tas-saħħa, minn ċellula waħda sa belt sħiħa.",
+    "ctaPrimary": "Ara x'nibnu",
+    "ctaSecondary": "Kellimna",
+    "hint": "Skrollja biex tara l-istampa sħiħa"
+  },
+  "scale": {
+    "cell": "Ċellula",
+    "patient": "Pazjent",
+    "system": "Sistema tas-saħħa",
+    "city": "Belt",
+    "label": "Skala"
+  },
+  "cell": {
+    "title": "Naqraw is-sistema immunitarja ċellula b'ċellula",
+    "body": "Ix-xogħol bijomediku tagħna jbiddel is-single-cell sequencing, il-flow cytometry u l-immaġni kirurġika f'kejl riproduċibbli.",
+    "fact1Value": "2–4×",
+    "fact1Label": "spiża aktar baxxa għas-single-cell sequencing bil-protokoll ta' multiplexing tagħna",
+    "fact2Value": "3",
+    "fact2Label": "ġurnali xjentifiċi peer-reviewed: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Ċellula natural killer taħt mikroskopju elettroniku tal-iskannjar",
+    "figcaption": "Ċellula natural killer (NK), it-tip li nistudjaw fil-mard infjammatorju. Kreditu: NIAID, CC BY 2.0.",
+    "caption": "Il-punti wara dan it-test jiffurmaw mappa illustrattiva ta' ċelloli individwali, imfassla f'ħin reali fil-browser tiegħek."
+  },
+  "zoom": {
+    "line": "L-istess dixxiplina, skala waħda 'l fuq kull darba: il-pazjent, is-sistema tas-saħħa, il-belt."
+  },
+  "city": {
+    "title": "Nittestjaw belt qabel immissuha",
+    "body": "<strong>Sanal İstanbul</strong> huwa t-tewmi diġitali tagħna tat-traffiku. Mibni fuq SUMO u OpenStreetMap, l-ewwel mudell tiegħu jerġa' juri għaxar minuti ta' kuritur urban reali, inkluża ambulanza li taqsam ħmistax-il junction bit-traffic lights.",
+    "vehicles": "Vetturi fuq l-iskrin",
+    "ambulance": "Ambulanza fil-kuritur",
+    "waiting": "qed tistenna",
+    "enRoute": "fit-triq {t}",
+    "arrived": "waslet f'{t}",
+    "moving": "Miexi",
+    "slow": "Bil-mod",
+    "stopped": "Wieqaf",
+    "ambulanceLegend": "Ambulanza",
+    "pause": "Waqqaf is-simulazzjoni",
+    "play": "Ibda s-simulazzjoni",
+    "caption": "L-ewwel mudell tal-kuritur, għadu mhux ikkalibrat ma' veloċitajiet imkejla. Jintwera bi tmien darbiet il-veloċità reali."
+  },
+  "work": {
+    "title": "X'nibnu",
+    "lede": "Ħames oqsma ta' xogħol, drawwa waħda: nibdlu data tas-saħħa diżordnata f'deċiżjonijiet li n-nies jistgħu jafdaw, u nżommu deterministiċi l-partijiet kritiċi għas-sigurtà.",
+    "a1Title": "Data bijomedika u AI",
+    "a1Body": "Pipelines għas-single-cell RNA sequencing, analiżi kwantitattiva tal-immaġni intraoperattiva, appoġġ għad-deċiżjonijiet kliniċi, u mudelli lingwistiċi mediċi li jaħdmu fuq tablet mingħajr konnessjoni. Id-dożi tal-mediċini u r-regoli tat-triage qatt ma jiġu minn mudell lingwistiku; jiġu kkalkulati.",
+    "a1Proof": "Ippubblikat f'Frontiers in Immunology, The Journal of Immunology u HPB. L-ewwel post minn 176 proġett f'kompetizzjoni tal-innovazzjoni ta' direttorat provinċjali tas-saħħa.",
+    "a2Title": "Operazzjonijiet tas-sistema tas-saħħa",
+    "a2Body": "Pjattaforma operazzjonali modulari għal servizz metropolitan tal-emerġenza medika: dashboards għaċ-ċentru tad-dispatch, trasferiment tal-pazjenti u disponibbiltà tas-sodod, manutenzjoni bijomedika, konformità tal-istaffjar, verifiki tal-kwalità u taħriġ, b'notifiki push li jilħqu lill-istaff fuq kwalunkwe mowbajl.",
+    "a2Proof": "25 modulu f'użu kuljum. 694 ambulanza segwiti fis-sistema tal-flotta tagħna.",
+    "a3Title": "Reżiljenza għad-diżastri u urbana",
+    "a3Body": "Simulazzjoni tal-għargħar minn koordinata waħda, tewmi diġitali tat-traffiku għall-ittestjar ta' xenarji, u dispatch ta' first responders mill-komunità li javża lil voluntiera ċċertifikati qrib każ ta' arrest kardijaku.",
+    "a3Proof": "Tmien baċiri tax-xmajjar fi tliet kontinenti, simulati mingħajr kalibrazzjoni.",
+    "a4Title": "Tagħlim u l-forza tax-xogħol tas-saħħa",
+    "a4Body": "Edukazzjoni medika adattiva mibnija fuq knowledge graph, b'knowledge tracing u spaced repetition, preparazzjoni għall-eżamijiet nazzjonali, u pjattaforma ta' informazzjoni għal infermiera, paramediċi u tobba.",
+    "a5Title": "Inġinerija tal-prodott",
+    "a5Body": "Apps mobbli fuq l-App Store u Google Play, servers multiplayer f'ħin reali, infrastruttura cloud u delivery pipelines. Inwasslu, u dak li nwasslu nżommuh jaħdem."
+  },
+  "flow": {
+    "kicker": "L-ewwel prodott tagħna",
+    "title": "Eternity Flow",
+    "lede": "Agħżel punt fuq il-mappa u perjodu ta' ritorn. Eternity Flow isib il-baċir tax-xmara, jiġbor id-data tat-terren, tal-kopertura tal-art, tal-ħamrija u tax-xita, u jħaddem simulazzjoni tal-għargħar fuq GPU. L-ebda setup manwali, l-ebda kalibrazzjoni, l-ebda preprocessing GIS.",
+    "fact1": "Tmien baċiri fi tliet kontinenti, simulati mingħajr kalibrazzjoni għal kull baċir",
+    "fact2": "Fond tal-ilma, firxa tal-għargħar, ħsara lill-bini u replay 3D",
+    "fact3": "Modalità ta' tbassir b'xita f'ħin reali",
+    "cta": "Żur eternityflow.world"
+  },
+  "team": {
+    "title": "It-tim",
+    "lede": "Kliniċi u inġiniera, il-biċċa l-kbira minna ġejjin minn ġewwa servizz tal-emerġenza medika li jservi sittax-il miljun ruħ. Is-software niktbuh aħna stess.",
+    "p1Role": "Ko-fundatur, riċerka klinika u bijomedika",
+    "p1Bio": "Tabib tal-emerġenza u riċerkatur postgradwat f'Koç University. Jaħdem fl-immunoloġija single-cell, l-immaġni kirurġika u l-AI għall-edukazzjoni medika.",
+    "p2Role": "Ko-fundatur, operazzjonijiet u prodott",
+    "p2Bio": "Paramediku u inġinier full-stack. L-arkitett tal-pjattaforma operazzjonali tagħna; jibni sistemi mobbli, f'ħin reali u ta' simulazzjoni, fosthom Sanal İstanbul.",
+    "p3Role": "Ko-fundatur, teknoloġija",
+    "p3Bio": "Riċerkatur tad-diżastri f'İstanbul Technical University, jaħdem fuq data engineering u sistemi tas-software. Imexxi Eternity Flow u l-pjattaformi tad-data tagħna.",
+    "p4Role": "Ko-fundatur, inġinerija",
+    "p4Bio": "Inġinier tas-software u DevOps, Lancaster University. Infrastruttura cloud, delivery pipelines u sistemi backend."
+  },
+  "contact": {
+    "title": "Aħdem magħna",
+    "c1Title": "Awtoritajiet tas-saħħa u bliet",
+    "c1Body": "Ara demo li taħdem tas-sistemi tagħna tal-operazzjonijiet, tad-dispatch, tal-għargħar jew tat-traffiku bid-data tiegħek stess.",
+    "c1Cta": "Itlob demo",
+    "c2Title": "Investituri u finanzjaturi",
+    "c2Body": "Aqra r-roadmap tagħna, l-evidenza wara s-sistemi tagħna u għalxiex qed niġbru l-fondi.",
+    "c2Cta": "Itlob il-preżentazzjoni"
+  },
+  "footer": {
+    "credits": "Immaġni taċ-ċellula NK: NIAID, CC BY 2.0, maqtugħa. Vidjo tal-Bosforu: Pexels. Simulazzjoni tat-traffiku: Sanal İstanbul fuq data ta' OpenStreetMap, © il-kontributuri ta' OpenStreetMap. Tipa: IBM Plex, SIL Open Font License."
+  }
+}

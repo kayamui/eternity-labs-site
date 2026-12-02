@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Aty ku takohen shëndeti, të dhënat dhe rezilienca",
+    "description": "Eternity Labs ndërton softuer për shëndetin në çdo shkallë, nga një qelizë e vetme deri te një qytet i tërë: të dhëna biomjekësore dhe AI, operacionet e sistemit shëndetësor, reziliencë ndaj fatkeqësive dhe reziliencë urbane, si dhe platforma mësimi."
+  },
+  "nav": {
+    "skip": "Kalo te përmbajtja",
+    "work": "Çfarë ndërtojmë",
+    "flow": "Eternity Flow",
+    "team": "Ekipi",
+    "contact": "Kontakt",
+    "language": "Gjuha",
+    "themeToLight": "Kalo në temën e çelët",
+    "themeToDark": "Kalo në temën e errët"
+  },
+  "hero": {
+    "title": "Aty ku takohen shëndeti, të dhënat dhe rezilienca",
+    "lede": "Ndërtojmë softuer për shëndetin në çdo shkallë, nga një qelizë e vetme deri te një qytet i tërë.",
+    "ctaPrimary": "Shihni çfarë ndërtojmë",
+    "ctaSecondary": "Bisedoni me ne",
+    "hint": "Lëvizni poshtë për ta zgjeruar pamjen"
+  },
+  "scale": {
+    "cell": "Qeliza",
+    "patient": "Pacienti",
+    "system": "Sistemi shëndetësor",
+    "city": "Qyteti",
+    "label": "Shkalla"
+  },
+  "cell": {
+    "title": "Leximi i sistemit imunitar, qelizë pas qelize",
+    "body": "Puna jonë biomjekësore e shndërron sekuencimin e qelizave të vetme, citometrinë me rrjedhë dhe imazherinë kirurgjikale në matje të riprodhueshme.",
+    "fact1Value": "2–4×",
+    "fact1Label": "kosto më e ulët e sekuencimit të qelizave të vetme me protokollin tonë të multipleksimit",
+    "fact2Value": "3",
+    "fact2Label": "revista shkencore me rishikim nga kolegët: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Një qelizë vrasëse natyrore nën mikroskop elektronik skanues",
+    "figcaption": "Një qelizë vrasëse natyrore (NK), lloji që studiojmë në sëmundjet inflamatore. Burimi: NIAID, CC BY 2.0.",
+    "caption": "Pikat pas këtij teksti formojnë një hartë ilustruese të qelizave të vetme, të vizatuar drejtpërdrejt në shfletuesin tuaj."
+  },
+  "zoom": {
+    "line": "E njëjta disiplinë, një shkallë më lart çdo herë: pacienti, sistemi shëndetësor, qyteti."
+  },
+  "city": {
+    "title": "Testojmë qytetin para se ta prekim",
+    "body": "<strong>Sanal İstanbul</strong> është binjaku ynë dixhital i trafikut. I ndërtuar mbi SUMO dhe OpenStreetMap, modeli i tij i parë riprodhon dhjetë minuta të një korridori të vërtetë urban, përfshirë një ambulancë që kalon nëpër pesëmbëdhjetë kryqëzime me semaforë.",
+    "vehicles": "Automjete në ekran",
+    "ambulance": "Ambulanca në korridor",
+    "waiting": "në pritje",
+    "enRoute": "në rrugë {t}",
+    "arrived": "mbërriti për {t}",
+    "moving": "Në lëvizje",
+    "slow": "Ngadalë",
+    "stopped": "E ndalur",
+    "ambulanceLegend": "Ambulancë",
+    "pause": "Ndalo simulimin",
+    "play": "Nis simulimin",
+    "caption": "Modeli i parë i korridorit, ende i pakalibruar me shpejtësi të matura. Riprodhohet tetë herë më shpejt se në realitet."
+  },
+  "work": {
+    "title": "Çfarë ndërtojmë",
+    "lede": "Pesë fusha pune, një zakon: të dhënat e çrregullta shëndetësore i kthejmë në vendime të besueshme dhe pjesët kritike për sigurinë i mbajmë deterministe.",
+    "a1Title": "Të dhëna biomjekësore dhe AI",
+    "a1Body": "Rrjedha përpunimi për sekuencimin e ARN-së në qeliza të vetme, analizë sasiore e imazherisë intraoperative, mbështetje për vendimet klinike dhe modele gjuhësore mjekësore që punojnë në tablet pa lidhje interneti. Dozat e barnave dhe rregullat e triazhit nuk vijnë kurrë nga një model gjuhësor; ato llogariten.",
+    "a1Proof": "Botuar në Frontiers in Immunology, The Journal of Immunology dhe HPB. Vendi i parë mes 176 projekteve në konkursin e inovacionit të një drejtorie krahinore të shëndetësisë.",
+    "a2Title": "Operacionet e sistemit shëndetësor",
+    "a2Body": "Një platformë operacionale modulare për një shërbim metropolitan të urgjencës mjekësore: panele për qendrën e dispeçerisë, transferimi i pacientëve dhe disponueshmëria e shtretërve, mirëmbajtja biomjekësore, përputhshmëria e stafit, auditimet e cilësisë dhe trajnimi, me njoftime push që i mbërrijnë stafit në çdo telefon.",
+    "a2Proof": "25 module në përdorim të përditshëm. 694 ambulanca të ndjekura në sistemin tonë të flotës.",
+    "a3Title": "Reziliencë ndaj fatkeqësive dhe urbane",
+    "a3Body": "Simulim përmbytjesh nga një koordinatë e vetme, binjak dixhital i trafikut për testimin e skenarëve dhe dërgim i vullnetarëve të ndihmës së parë në komunitet, që njofton vullnetarët e certifikuar pranë një rasti arresti kardiak.",
+    "a3Proof": "Tetë pellgje lumore në tri kontinente, të simuluara pa kalibrim.",
+    "a4Title": "Mësimi dhe personeli shëndetësor",
+    "a4Body": "Edukim mjekësor adaptiv i ndërtuar mbi një graf njohurish, me ndjekje të njohurive dhe përsëritje me intervale, përgatitje për provimet kombëtare dhe një platformë informimi për infermierë, paramedikë dhe mjekë.",
+    "a5Title": "Inxhinieria e produktit",
+    "a5Body": "Aplikacione celulare në App Store dhe Google Play, serverë multiplayer në kohë reale, infrastrukturë cloud dhe rrjedha shpërndarjeje. Ne dorëzojmë dhe e mbajmë në punë atë që dorëzojmë."
+  },
+  "flow": {
+    "kicker": "Produkti ynë i parë",
+    "title": "Eternity Flow",
+    "lede": "Zgjidhni një pikë në hartë dhe një periudhë kthimi. Eternity Flow gjen pellgun lumor, merr të dhënat e relievit, mbulesës së tokës, dheut dhe reshjeve dhe ekzekuton një simulim përmbytjeje në GPU. Pa konfigurim manual, pa kalibrim, pa parapërpunim GIS.",
+    "fact1": "Tetë pellgje në tri kontinente, të simuluara pa kalibrim për secilin pellg",
+    "fact2": "Thellësia e ujit, shtrirja e përmbytjes, dëmet në ndërtesa dhe riprodhim 3D",
+    "fact3": "Modalitet parashikimi me reshje në kohë reale",
+    "cta": "Vizitoni eternityflow.world"
+  },
+  "team": {
+    "title": "Ekipi",
+    "lede": "Klinicistë dhe inxhinierë, shumica prej nesh vijmë nga brenda një shërbimi të urgjencës mjekësore që u shërben gjashtëmbëdhjetë milionë njerëzve. Softuerin e shkruajmë vetë.",
+    "p1Role": "Bashkëthemelues, kërkim klinik dhe biomjekësor",
+    "p1Bio": "Mjek urgjence dhe studiues pasuniversitar në Koç University. Punon në imunologjinë e qelizave të vetme, imazherinë kirurgjikale dhe AI për edukimin mjekësor.",
+    "p2Role": "Bashkëthemelues, operacione dhe produkt",
+    "p2Bio": "Paramedik dhe inxhinier full-stack. Arkitekt i platformës sonë operacionale; ndërton sisteme celulare, në kohë reale dhe simulimi, përfshirë Sanal İstanbul.",
+    "p3Role": "Bashkëthemelues, teknologji",
+    "p3Bio": "Studiues i fatkeqësive në İstanbul Technical University, që punon në inxhinierinë e të dhënave dhe sistemet softuerike. Drejton Eternity Flow dhe platformat tona të të dhënave.",
+    "p4Role": "Bashkëthemelues, inxhinieri",
+    "p4Bio": "Inxhinier softueri dhe DevOps, Lancaster University. Infrastrukturë cloud, rrjedha shpërndarjeje dhe sisteme backend."
+  },
+  "contact": {
+    "title": "Punoni me ne",
+    "c1Title": "Autoritetet shëndetësore dhe qytetet",
+    "c1Body": "Shihni një demonstrim funksional të sistemeve tona të operacioneve, dispeçerisë, përmbytjeve ose trafikut me të dhënat tuaja.",
+    "c1Cta": "Kërkoni një demonstrim",
+    "c2Title": "Investitorët dhe financuesit",
+    "c2Body": "Njihuni me planin tonë të zhvillimit, provat pas sistemeve tona dhe qëllimin e fondeve që po mbledhim.",
+    "c2Cta": "Kërkoni prezantimin"
+  },
+  "footer": {
+    "credits": "Imazhi i qelizës NK: NIAID, CC BY 2.0, i prerë. Videoja e Bosforit: Pexels. Simulimi i trafikut: Sanal İstanbul mbi të dhëna OpenStreetMap, © kontribuuesit e OpenStreetMap. Shkronjat: IBM Plex, SIL Open Font License."
+  }
+}

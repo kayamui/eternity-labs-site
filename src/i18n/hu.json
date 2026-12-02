@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Ahol az egészség, az adat és az ellenálló képesség találkozik",
+    "description": "Az Eternity Labs az egészség minden léptékében fejleszt szoftvert, egyetlen sejttől egy egész városig: orvosbiológiai adatok és AI, egészségügyi rendszerek működtetése, katasztrófa- és városi ellenálló képesség, valamint oktatási platformok."
+  },
+  "nav": {
+    "skip": "Ugrás a tartalomra",
+    "work": "Amit fejlesztünk",
+    "flow": "Eternity Flow",
+    "team": "Csapat",
+    "contact": "Kapcsolat",
+    "language": "Nyelv",
+    "themeToLight": "Váltás világos témára",
+    "themeToDark": "Váltás sötét témára"
+  },
+  "hero": {
+    "title": "Ahol az egészség, az adat és az ellenálló képesség találkozik",
+    "lede": "Az egészség minden léptékében fejlesztünk szoftvert, egyetlen sejttől egy egész városig.",
+    "ctaPrimary": "Nézze meg, mit fejlesztünk",
+    "ctaSecondary": "Beszéljünk",
+    "hint": "Görgessen a távolításhoz"
+  },
+  "scale": {
+    "cell": "Sejt",
+    "patient": "Beteg",
+    "system": "Egészségügyi rendszer",
+    "city": "Város",
+    "label": "Lépték"
+  },
+  "cell": {
+    "title": "Az immunrendszer feltérképezése sejtről sejtre",
+    "body": "Orvosbiológiai munkánk az egysejtes szekvenálásból, az áramlási citometriából és a sebészeti képalkotásból reprodukálható méréseket állít elő.",
+    "fact1Value": "2–4×",
+    "fact1Label": "alacsonyabb egysejtes szekvenálási költség multiplexelési protokollunkkal",
+    "fact2Value": "3",
+    "fact2Label": "lektorált folyóirat: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Természetes ölősejt pásztázó elektronmikroszkóp alatt",
+    "figcaption": "Természetes ölősejt (NK-sejt), amilyet gyulladásos betegségekben vizsgálunk. Forrás: NIAID, CC BY 2.0.",
+    "caption": "A szöveg mögötti pontok egy szemléltető egysejtes térképet alkotnak, amelyet a böngészője valós időben rajzol ki."
+  },
+  "zoom": {
+    "line": "Ugyanaz a módszeresség, léptékről léptékre: a beteg, az egészségügyi rendszer, a város."
+  },
+  "city": {
+    "title": "Kipróbálni a várost, mielőtt hozzányúlnánk",
+    "body": "A <strong>Sanal İstanbul</strong> közlekedési digitális ikrünk. A SUMO-ra és az OpenStreetMapre épülő első modellje egy valós városi útvonal tíz percét játssza vissza, köztük egy mentőautót, amely tizenöt jelzőlámpás csomóponton halad át.",
+    "vehicles": "Járművek a képernyőn",
+    "ambulance": "Mentőautó az útvonalon",
+    "waiting": "várakozik",
+    "enRoute": "úton {t}",
+    "arrived": "{t} alatt megérkezett",
+    "moving": "Halad",
+    "slow": "Lassú",
+    "stopped": "Áll",
+    "ambulanceLegend": "Mentőautó",
+    "pause": "Szimuláció szüneteltetése",
+    "play": "Szimuláció indítása",
+    "caption": "Első útvonalmodell, mért sebességekhez még nem kalibrálva. A valós sebesség nyolcszorosával lejátszva."
+  },
+  "work": {
+    "title": "Amit fejlesztünk",
+    "lede": "Öt terület, egy szokás: a rendezetlen egészségügyi adatokból megbízható döntéseket készítünk, és a biztonságkritikus részeket determinisztikusan tartjuk.",
+    "a1Title": "Orvosbiológiai adatok és AI",
+    "a1Body": "Egysejtes RNS-szekvenálási adatfeldolgozó folyamatok, az intraoperatív képalkotás kvantitatív elemzése, klinikai döntéstámogatás, valamint orvosi nyelvi modellek, amelyek internetkapcsolat nélkül, táblagépen futnak. A gyógyszeradagok és a triázsszabályok soha nem nyelvi modelltől származnak: kiszámítjuk őket.",
+    "a1Proof": "Publikációink a Frontiers in Immunology, a The Journal of Immunology és a HPB folyóiratban jelentek meg. Első hely 176 projekt közül egy tartományi egészségügyi igazgatóság innovációs versenyén.",
+    "a2Title": "Egészségügyi rendszerek működtetése",
+    "a2Body": "Moduláris üzemeltetési platform egy nagyvárosi sürgősségi mentőszolgálat számára: irányítóközponti műszerfalak, betegszállítás és ágykapacitás, orvostechnikai karbantartás, létszám-megfelelőség, minőségügyi auditok és képzés, valamint push-értesítések, amelyek bármilyen telefonon elérik a munkatársakat.",
+    "a2Proof": "25 modul napi használatban. 694 mentőautót követünk flottakezelő rendszerünkben.",
+    "a3Title": "Katasztrófa- és városi ellenálló képesség",
+    "a3Body": "Árvízszimuláció egyetlen koordinátából, közlekedési digitális iker forgatókönyvek teszteléséhez, valamint közösségi elsősegély-riasztás, amely a szívmegálláshoz közel tartózkodó képesített önkénteseket értesíti.",
+    "a3Proof": "Nyolc vízgyűjtő három kontinensen, kalibráció nélkül szimulálva.",
+    "a4Title": "Oktatás és egészségügyi szakemberek",
+    "a4Body": "Tudásgráfra épülő adaptív orvosi oktatás tudáskövetéssel és térközös ismétléssel, felkészítés országos vizsgákra, valamint információs platform ápolóknak, mentőtiszteknek és orvosoknak.",
+    "a5Title": "Termékfejlesztés",
+    "a5Body": "Az App Store-ban és a Google Playen elérhető mobilalkalmazások, valós idejű többjátékos szerverek, felhőinfrastruktúra és telepítési folyamatok. Leszállítjuk, és üzemben is tartjuk, amit leszállítottunk."
+  },
+  "flow": {
+    "kicker": "Első termékünk",
+    "title": "Eternity Flow",
+    "lede": "Válasszon egy pontot a térképen és egy visszatérési időt. Az Eternity Flow megkeresi a vízgyűjtőt, letölti a domborzati, felszínborítási, talaj- és csapadékadatokat, majd GPU-alapú árvízszimulációt futtat. Nincs kézi beállítás, kalibráció vagy GIS-előfeldolgozás.",
+    "fact1": "Nyolc vízgyűjtő három kontinensen, vízgyűjtőnkénti kalibráció nélkül szimulálva",
+    "fact2": "Vízmélység, elöntött terület, épületkárok és 3D visszajátszás",
+    "fact3": "Előrejelzési mód élő csapadékadatokkal",
+    "cta": "Tovább: eternityflow.world"
+  },
+  "team": {
+    "title": "A csapat",
+    "lede": "Klinikusok és mérnökök, többségünk egy tizenhat millió embert ellátó sürgősségi mentőszolgálat soraiból érkezett. A szoftvert magunk írjuk.",
+    "p1Role": "Társalapító, klinikai és orvosbiológiai kutatás",
+    "p1Bio": "Sürgősségi orvos, a Koç University posztgraduális kutatója. Egysejtes immunológiával, sebészeti képalkotással és az orvosképzést segítő AI-jal foglalkozik.",
+    "p2Role": "Társalapító, üzemeltetés és termék",
+    "p2Bio": "Mentőtiszt és full-stack mérnök. Üzemeltetési platformunk architektje; mobil-, valós idejű és szimulációs rendszereket fejleszt, köztük a Sanal İstanbul projektet.",
+    "p3Role": "Társalapító, technológia",
+    "p3Bio": "Az İstanbul Technical University katasztrófakutatója, adatmérnökséggel és szoftverrendszerekkel foglalkozik. Az Eternity Flow és adatplatformjaink vezetője.",
+    "p4Role": "Társalapító, fejlesztés",
+    "p4Bio": "Szoftver- és DevOps-mérnök, Lancaster University. Felhőinfrastruktúra, telepítési folyamatok és backend rendszerek."
+  },
+  "contact": {
+    "title": "Dolgozzunk együtt",
+    "c1Title": "Egészségügyi hatóságok és városok",
+    "c1Body": "Nézze meg működés közben üzemeltetési, riasztási, árvíz- vagy közlekedési rendszereinket, a saját adataival.",
+    "c1Cta": "Demó kérése",
+    "c2Title": "Befektetők és támogatók",
+    "c2Body": "Ismerje meg ütemtervünket, a rendszereink mögötti bizonyítékokat és azt, hogy mire gyűjtünk forrást.",
+    "c2Cta": "Prezentáció kérése"
+  },
+  "footer": {
+    "credits": "NK-sejt képe: NIAID, CC BY 2.0, körbevágva. Boszporusz-videó: Pexels. Közlekedési szimuláció: Sanal İstanbul, OpenStreetMap-adatok alapján, © OpenStreetMap-közreműködők. Betűtípus: IBM Plex, SIL Open Font License."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Unde se întâlnesc sănătatea, datele și reziliența",
+    "description": "Eternity Labs dezvoltă software la fiecare scară a sănătății, de la o singură celulă la un oraș întreg: date biomedicale și AI, operațiuni ale sistemului de sănătate, reziliență urbană și la dezastre, precum și platforme de învățare."
+  },
+  "nav": {
+    "skip": "Salt la conținut",
+    "work": "Ce construim",
+    "flow": "Eternity Flow",
+    "team": "Echipa",
+    "contact": "Contact",
+    "language": "Limbă",
+    "themeToLight": "Comută la tema luminoasă",
+    "themeToDark": "Comută la tema întunecată"
+  },
+  "hero": {
+    "title": "Unde se întâlnesc sănătatea, datele și reziliența",
+    "lede": "Dezvoltăm software la fiecare scară a sănătății, de la o singură celulă la un oraș întreg.",
+    "ctaPrimary": "Vedeți ce construim",
+    "ctaSecondary": "Vorbiți cu noi",
+    "hint": "Derulați pentru a lărgi perspectiva"
+  },
+  "scale": {
+    "cell": "Celulă",
+    "patient": "Pacient",
+    "system": "Sistem de sănătate",
+    "city": "Oraș",
+    "label": "Scară"
+  },
+  "cell": {
+    "title": "Sistemul imunitar, citit celulă cu celulă",
+    "body": "Activitatea noastră biomedicală transformă secvențierea unicelulară, citometria în flux și imagistica chirurgicală în măsurători reproductibile.",
+    "fact1Value": "2–4×",
+    "fact1Label": "cost mai mic al secvențierii unicelulare cu protocolul nostru de multiplexare",
+    "fact2Value": "3",
+    "fact2Label": "reviste cu evaluare inter pares: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Celulă natural killer la microscopul electronic cu baleiaj",
+    "figcaption": "O celulă natural killer (NK), tipul pe care îl studiem în bolile inflamatorii. Sursa: NIAID, CC BY 2.0.",
+    "caption": "Punctele din spatele acestui text formează o hartă unicelulară ilustrativă, desenată în timp real în browserul dumneavoastră."
+  },
+  "zoom": {
+    "line": "Aceeași rigoare, urcând câte o treaptă: pacientul, sistemul de sănătate, orașul."
+  },
+  "city": {
+    "title": "Testăm orașul înainte de a interveni în el",
+    "body": "<strong>Sanal İstanbul</strong> este geamănul nostru digital pentru trafic. Construit pe SUMO și OpenStreetMap, primul său model redă zece minute dintr-un coridor urban real, inclusiv o ambulanță care traversează cincisprezece intersecții semaforizate.",
+    "vehicles": "Vehicule pe ecran",
+    "ambulance": "Ambulanța pe coridor",
+    "waiting": "în așteptare",
+    "enRoute": "pe drum {t}",
+    "arrived": "a sosit în {t}",
+    "moving": "În mișcare",
+    "slow": "Lent",
+    "stopped": "Oprit",
+    "ambulanceLegend": "Ambulanță",
+    "pause": "Pune simularea pe pauză",
+    "play": "Pornește simularea",
+    "caption": "Primul model de coridor, încă necalibrat pe baza vitezelor măsurate. Redat de opt ori mai repede decât în realitate."
+  },
+  "work": {
+    "title": "Ce construim",
+    "lede": "Cinci domenii, un singur obicei: transformăm datele medicale dezordonate în decizii de încredere și păstrăm deterministe componentele critice pentru siguranță.",
+    "a1Title": "Date biomedicale și AI",
+    "a1Body": "Fluxuri de analiză pentru secvențierea ARN unicelulară, analiza cantitativă a imagisticii intraoperatorii, suport pentru decizia clinică și modele lingvistice medicale care rulează pe o tabletă, fără conexiune. Dozele de medicamente și regulile de triaj nu provin niciodată dintr-un model lingvistic; ele sunt calculate.",
+    "a1Proof": "Publicat în Frontiers in Immunology, The Journal of Immunology și HPB. Locul întâi din 176 de proiecte la concursul de inovare al unei direcții provinciale de sănătate.",
+    "a2Title": "Operațiuni ale sistemului de sănătate",
+    "a2Body": "O platformă operațională modulară pentru un serviciu metropolitan de urgență medicală: panouri pentru dispecerat, transferul pacienților și disponibilitatea paturilor, mentenanță biomedicală, conformitatea încadrării cu personal, audituri de calitate și instruire, cu notificări push care ajung la personal pe orice telefon.",
+    "a2Proof": "25 de module în uz zilnic. 694 de ambulanțe monitorizate în sistemul nostru de gestionare a flotei.",
+    "a3Title": "Reziliență urbană și la dezastre",
+    "a3Body": "Simularea inundațiilor pornind de la o singură coordonată, un geamăn digital de trafic pentru testarea scenariilor și dispecerizarea comunitară a primilor intervenienți, care alertează voluntarii certificați aflați în apropierea unui stop cardiac.",
+    "a3Proof": "Opt bazine hidrografice de pe trei continente, simulate fără calibrare.",
+    "a4Title": "Învățare și personal medical",
+    "a4Body": "Educație medicală adaptivă construită pe un graf de cunoștințe, cu urmărirea nivelului de cunoștințe și repetiție spațiată, pregătire pentru examene naționale și o platformă de informare pentru asistenți medicali, paramedici și medici.",
+    "a5Title": "Inginerie de produs",
+    "a5Body": "Aplicații mobile publicate în App Store și Google Play, servere multiplayer în timp real, infrastructură cloud și fluxuri de livrare. Livrăm și menținem în funcțiune ceea ce livrăm."
+  },
+  "flow": {
+    "kicker": "Primul nostru produs",
+    "title": "Eternity Flow",
+    "lede": "Alegeți un punct pe hartă și o perioadă de revenire. Eternity Flow identifică bazinul hidrografic, preia datele de relief, acoperire a terenului, sol și precipitații și rulează o simulare de inundații pe GPU. Fără configurare manuală, fără calibrare, fără preprocesare GIS.",
+    "fact1": "Opt bazine de pe trei continente, simulate fără calibrare specifică fiecărui bazin",
+    "fact2": "Adâncimea apei, extinderea inundației, pagube la clădiri și redare 3D",
+    "fact3": "Mod de prognoză cu precipitații în timp real",
+    "cta": "Vizitați eternityflow.world"
+  },
+  "team": {
+    "title": "Echipa",
+    "lede": "Clinicieni și ingineri, cei mai mulți dintre noi veniți din interiorul unui serviciu de urgență medicală care deservește șaisprezece milioane de oameni. Software-ul îl scriem noi înșine.",
+    "p1Role": "Cofondator, cercetare clinică și biomedicală",
+    "p1Bio": "Medic de urgență și cercetător în cadrul studiilor postuniversitare la Koç University. Lucrează în imunologie unicelulară, imagistică chirurgicală și AI pentru educația medicală.",
+    "p2Role": "Cofondator, operațiuni și produs",
+    "p2Bio": "Paramedic și inginer full-stack. Arhitectul platformei noastre operaționale; dezvoltă sisteme mobile, în timp real și de simulare, inclusiv Sanal İstanbul.",
+    "p3Role": "Cofondator, tehnologie",
+    "p3Bio": "Cercetător în domeniul dezastrelor la İstanbul Technical University, cu activitate în ingineria datelor și sisteme software. Conduce Eternity Flow și platformele noastre de date.",
+    "p4Role": "Cofondator, inginerie",
+    "p4Bio": "Inginer software și DevOps, Lancaster University. Infrastructură cloud, fluxuri de livrare și sisteme backend."
+  },
+  "contact": {
+    "title": "Lucrați cu noi",
+    "c1Title": "Autorități sanitare și orașe",
+    "c1Body": "Vedeți o demonstrație funcțională a sistemelor noastre operaționale, de dispecerat, de inundații sau de trafic, pe propriile dumneavoastră date.",
+    "c1Cta": "Solicitați o demonstrație",
+    "c2Title": "Investitori și finanțatori",
+    "c2Body": "Consultați foaia noastră de parcurs, dovezile din spatele sistemelor noastre și scopul pentru care atragem finanțare.",
+    "c2Cta": "Solicitați prezentarea"
+  },
+  "footer": {
+    "credits": "Imagine celulă NK: NIAID, CC BY 2.0, decupată. Videoclip Bosfor: Pexels. Simulare de trafic: Sanal İstanbul pe date OpenStreetMap, © contribuitorii OpenStreetMap. Font: IBM Plex, SIL Open Font License."
+  }
+}

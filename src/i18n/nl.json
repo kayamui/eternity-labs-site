@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Waar gezondheid, data en veerkracht samenkomen",
+    "description": "Eternity Labs ontwikkelt software op elke schaal van gezondheid, van één cel tot een hele stad: biomedische data en AI, operaties in de zorg, rampen- en stedelijke veerkracht, en leerplatforms."
+  },
+  "nav": {
+    "skip": "Naar de inhoud",
+    "work": "Wat we bouwen",
+    "flow": "Eternity Flow",
+    "team": "Team",
+    "contact": "Contact",
+    "language": "Taal",
+    "themeToLight": "Overschakelen naar licht thema",
+    "themeToDark": "Overschakelen naar donker thema"
+  },
+  "hero": {
+    "title": "Waar gezondheid, data en veerkracht samenkomen",
+    "lede": "We ontwikkelen software op elke schaal van gezondheid, van één cel tot een hele stad.",
+    "ctaPrimary": "Bekijk wat we bouwen",
+    "ctaSecondary": "Neem contact op",
+    "hint": "Scroll om uit te zoomen"
+  },
+  "scale": {
+    "cell": "Cel",
+    "patient": "Patiënt",
+    "system": "Zorgstelsel",
+    "city": "Stad",
+    "label": "Schaal"
+  },
+  "cell": {
+    "title": "Het immuunsysteem cel voor cel lezen",
+    "body": "Ons biomedische werk zet single-cell-sequencing, flowcytometrie en chirurgische beeldvorming om in reproduceerbare metingen.",
+    "fact1Value": "2–4×",
+    "fact1Label": "lagere kosten voor single-cell-sequencing dankzij ons multiplexingprotocol",
+    "fact2Value": "3",
+    "fact2Label": "peer-reviewed tijdschriften: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Een naturalkillercel onder een scanning-elektronenmicroscoop",
+    "figcaption": "Een naturalkillercel, het type dat we onderzoeken bij ontstekingsziekten. Beeld: NIAID, CC BY 2.0.",
+    "caption": "De punten achter deze tekst vormen een illustratieve single-cell-kaart, live getekend in uw browser."
+  },
+  "zoom": {
+    "line": "Dezelfde discipline, steeds een schaal hoger: de patiënt, het zorgstelsel, de stad."
+  },
+  "city": {
+    "title": "Een stad testen voordat je eraan komt",
+    "body": "<strong>Sanal İstanbul</strong> is onze digitale tweeling van het verkeer. Het eerste model, gebouwd op SUMO en OpenStreetMap, speelt tien minuten van een echte stedelijke corridor na, inclusief een ambulance die vijftien kruispunten met verkeerslichten passeert.",
+    "vehicles": "Voertuigen in beeld",
+    "ambulance": "Ambulance in de corridor",
+    "waiting": "wacht",
+    "enRoute": "onderweg {t}",
+    "arrived": "aangekomen na {t}",
+    "moving": "Rijdend",
+    "slow": "Langzaam",
+    "stopped": "Stilstaand",
+    "ambulanceLegend": "Ambulance",
+    "pause": "Simulatie pauzeren",
+    "play": "Simulatie afspelen",
+    "caption": "Eerste corridormodel, nog niet gekalibreerd op gemeten snelheden. Afgespeeld op acht keer de werkelijke snelheid."
+  },
+  "work": {
+    "title": "Wat we bouwen",
+    "lede": "Vijf werkterreinen, één gewoonte: we maken van rommelige zorgdata beslissingen waarop mensen kunnen vertrouwen, en we houden de veiligheidskritische onderdelen deterministisch.",
+    "a1Title": "Biomedische data en AI",
+    "a1Body": "Pipelines voor single-cell-RNA-sequencing, kwantitatieve analyse van intraoperatieve beelden, klinische beslissingsondersteuning en medische taalmodellen die zonder verbinding op een tablet draaien. Medicijndoseringen en triageregels komen nooit uit een taalmodel; ze worden berekend.",
+    "a1Proof": "Gepubliceerd in Frontiers in Immunology, The Journal of Immunology en HPB. Eerste van 176 projecten in de innovatiewedstrijd van een provinciaal gezondheidsdirectoraat.",
+    "a2Title": "Operaties in de zorg",
+    "a2Body": "Een modulair operationeel platform voor een grootstedelijke ambulancedienst: dashboards voor de meldkamer, patiëntoverplaatsingen en beschikbaarheid van bedden, medisch-technisch onderhoud, naleving van bezettingsnormen, kwaliteitsaudits en opleiding, met pushmeldingen die medewerkers op elke telefoon bereiken.",
+    "a2Proof": "25 modules dagelijks in gebruik. 694 ambulances gevolgd in ons wagenparksysteem.",
+    "a3Title": "Rampen- en stedelijke veerkracht",
+    "a3Body": "Overstromingssimulatie vanuit één coördinaat, een digitale tweeling van het verkeer om scenario’s te testen, en burgerhulpverlening die gecertificeerde vrijwilligers in de buurt van een hartstilstand alarmeert.",
+    "a3Proof": "Acht stroomgebieden op drie continenten gesimuleerd zonder kalibratie.",
+    "a4Title": "Leren en zorgprofessionals",
+    "a4Body": "Adaptief medisch onderwijs op basis van een kennisgraaf met knowledge tracing en gespreide herhaling, voorbereiding op nationale examens, en een informatieplatform voor verpleegkundigen, ambulanceverpleegkundigen en artsen.",
+    "a5Title": "Productontwikkeling",
+    "a5Body": "Mobiele apps live in de App Store en Google Play, realtime multiplayerservers, cloudinfrastructuur en deliverypipelines. We leveren op, en we houden draaiende wat we opleveren."
+  },
+  "flow": {
+    "kicker": "Ons eerste product",
+    "title": "Eternity Flow",
+    "lede": "Kies een punt op de kaart en een herhalingstijd. Eternity Flow bepaalt het stroomgebied, haalt terrein, landgebruik, bodem en neerslag op en draait een overstromingssimulatie op de GPU. Geen handmatige configuratie, geen kalibratie, geen GIS-voorbewerking.",
+    "fact1": "Acht stroomgebieden op drie continenten, gesimuleerd zonder kalibratie per gebied",
+    "fact2": "Waterdiepte, overstromingsomvang, gebouwschade en 3D-weergave",
+    "fact3": "Voorspellingsmodus met actuele neerslag",
+    "cta": "Bezoek eternityflow.world"
+  },
+  "team": {
+    "title": "Het team",
+    "lede": "Clinici en engineers, de meesten van ons afkomstig uit een ambulancedienst voor zestien miljoen mensen. We schrijven de software zelf.",
+    "p1Role": "Medeoprichter, klinisch en biomedisch onderzoek",
+    "p1Bio": "Spoedarts en promovendus aan Koç University. Werkt aan single-cell-immunologie, chirurgische beeldvorming en AI voor medisch onderwijs.",
+    "p2Role": "Medeoprichter, operaties en product",
+    "p2Bio": "Paramedicus en full-stack engineer. Architect van ons operationele platform; bouwt mobiele, realtime- en simulatiesystemen, waaronder Sanal İstanbul.",
+    "p3Role": "Medeoprichter, technologie",
+    "p3Bio": "Rampenonderzoeker aan İstanbul Technical University, gericht op data-engineering en softwaresystemen. Leidt Eternity Flow en onze dataplatforms.",
+    "p4Role": "Medeoprichter, engineering",
+    "p4Bio": "Software- en DevOps-engineer, Lancaster University. Cloudinfrastructuur, deliverypipelines en backendsystemen."
+  },
+  "contact": {
+    "title": "Samenwerken",
+    "c1Title": "Gezondheidsautoriteiten en steden",
+    "c1Body": "Bekijk een werkende demo van onze systemen voor operaties, meldkamer, overstromingen of verkeer met uw eigen data.",
+    "c1Cta": "Demo aanvragen",
+    "c2Title": "Investeerders en financiers",
+    "c2Body": "Lees onze roadmap, het bewijs achter onze systemen en waarvoor we kapitaal ophalen.",
+    "c2Cta": "Pitchdeck aanvragen"
+  },
+  "footer": {
+    "credits": "Afbeelding NK-cel: NIAID, CC BY 2.0, bijgesneden. Video van de Bosporus: Pexels. Verkeerssimulatie: Sanal İstanbul op basis van OpenStreetMap-data, © OpenStreetMap-bijdragers. Lettertype: IBM Plex, SIL Open Font License."
+  }
+}

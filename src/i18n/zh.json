@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · 健康、数据与韧性的交汇点",
+    "description": "Eternity Labs 为健康领域的每一个尺度开发软件，从单个细胞到整座城市：生物医学数据与 AI、卫生系统运营、灾害与城市韧性，以及学习平台。"
+  },
+  "nav": {
+    "skip": "跳至正文",
+    "work": "我们的工作",
+    "flow": "Eternity Flow",
+    "team": "团队",
+    "contact": "联系我们",
+    "language": "语言",
+    "themeToLight": "切换到浅色主题",
+    "themeToDark": "切换到深色主题"
+  },
+  "hero": {
+    "title": "健康、数据与韧性的交汇点",
+    "lede": "我们为健康领域的每一个尺度开发软件，从单个细胞到整座城市。",
+    "ctaPrimary": "了解我们的工作",
+    "ctaSecondary": "联系我们",
+    "hint": "滚动以拉远视角"
+  },
+  "scale": {
+    "cell": "细胞",
+    "patient": "患者",
+    "system": "卫生系统",
+    "city": "城市",
+    "label": "尺度"
+  },
+  "cell": {
+    "title": "逐个细胞解读免疫系统",
+    "body": "我们的生物医学工作将单细胞测序、流式细胞术和手术影像转化为可复现的测量结果。",
+    "fact1Value": "2–4×",
+    "fact1Label": "采用我们的样本多重化方案，单细胞测序成本降低",
+    "fact2Value": "3",
+    "fact2Label": "种同行评审期刊：Frontiers in Immunology、The Journal of Immunology、HPB",
+    "imageAlt": "扫描电子显微镜下的自然杀伤细胞",
+    "figcaption": "自然杀伤细胞，即我们在炎症性疾病研究中关注的细胞类型。图片来源：NIAID，CC BY 2.0。",
+    "caption": "本文字背后的点构成一幅示意性的单细胞图谱，在您的浏览器中实时绘制。"
+  },
+  "zoom": {
+    "line": "同样的方法，逐级放大尺度：患者、卫生系统、城市。"
+  },
+  "city": {
+    "title": "先测试，再改造城市",
+    "body": "<strong>Sanal İstanbul</strong> 是我们的交通数字孪生。它基于 SUMO 和 OpenStreetMap 构建，首个模型重现了伊斯坦布尔一条真实城市走廊十分钟的交通状况，包括一辆救护车穿过十五个信号控制路口。",
+    "vehicles": "画面中的车辆",
+    "ambulance": "走廊上的救护车",
+    "waiting": "等待中",
+    "enRoute": "行驶中 {t}",
+    "arrived": "用时 {t} 到达",
+    "moving": "行驶",
+    "slow": "缓行",
+    "stopped": "停止",
+    "ambulanceLegend": "救护车",
+    "pause": "暂停模拟",
+    "play": "播放模拟",
+    "caption": "首个走廊模型，尚未根据实测车速校准。以八倍实际速度回放。"
+  },
+  "work": {
+    "title": "我们的工作",
+    "lede": "五个领域，一个习惯：把杂乱的健康数据转化为值得信赖的决策，并让安全攸关的部分保持确定性。",
+    "a1Title": "生物医学数据与 AI",
+    "a1Body": "单细胞 RNA 测序流程、术中影像定量分析、临床决策支持，以及可在离线平板电脑上运行的医学语言模型。药物剂量和分诊规则从不由语言模型生成，而是通过计算得出。",
+    "a1Proof": "成果发表于 Frontiers in Immunology、The Journal of Immunology 和 HPB。在一项省级卫生局创新竞赛的 176 个项目中排名第一。",
+    "a2Title": "卫生系统运营",
+    "a2Body": "为大都市急救医疗服务打造的模块化运营平台：调度中心看板、患者转运与床位查询、生物医学设备维护、人员配置合规、质量审核与培训，推送通知可送达员工的任意手机。",
+    "a2Proof": "25 个模块每日投入使用。车队系统追踪 694 辆救护车。",
+    "a3Title": "灾害与城市韧性",
+    "a3Body": "基于单个坐标的洪水模拟、用于情景测试的交通数字孪生，以及社区急救志愿者调度系统，在发生心脏骤停时通知附近经过认证的志愿者。",
+    "a3Proof": "无需校准，已完成三大洲八个流域的模拟。",
+    "a4Title": "学习与卫生人才",
+    "a4Body": "基于知识图谱、结合知识追踪与间隔重复的自适应医学教育，国家考试备考，以及面向护士、急救员和医生的信息平台。",
+    "a5Title": "产品工程",
+    "a5Body": "已在 App Store 和 Google Play 上架的移动应用、实时多人服务器、云基础设施和交付流水线。我们交付产品，并确保其持续稳定运行。"
+  },
+  "flow": {
+    "kicker": "我们的首款产品",
+    "title": "Eternity Flow",
+    "lede": "在地图上选择一个点和重现期。Eternity Flow 自动识别流域，获取地形、土地覆盖、土壤和降雨数据，并运行 GPU 洪水模拟。无需手动设置，无需校准，无需 GIS 预处理。",
+    "fact1": "已模拟三大洲八个流域，无需逐流域校准",
+    "fact2": "水深、淹没范围、建筑损毁及 3D 回放",
+    "fact3": "接入实时降雨的预报模式",
+    "cta": "访问 eternityflow.world"
+  },
+  "team": {
+    "title": "团队",
+    "lede": "我们由临床医生和工程师组成，多数成员来自一家服务一千六百万人口的急救医疗机构。软件由我们亲手编写。",
+    "p1Role": "联合创始人，临床与生物医学研究",
+    "p1Bio": "急诊科医生，Koç University（科奇大学）研究生研究员。研究方向为单细胞免疫学、手术影像以及 AI 在医学教育中的应用。",
+    "p2Role": "联合创始人，运营与产品",
+    "p2Bio": "急救员兼全栈工程师。我们运营平台的架构师，开发移动端、实时和仿真系统，包括 Sanal İstanbul。",
+    "p3Role": "联合创始人，技术",
+    "p3Bio": "伊斯坦布尔技术大学（İstanbul Technical University）灾害研究员，从事数据工程与软件系统工作。负责 Eternity Flow 及我们的数据平台。",
+    "p4Role": "联合创始人，工程",
+    "p4Bio": "软件与 DevOps 工程师，兰卡斯特大学。负责云基础设施、交付流水线和后端系统。"
+  },
+  "contact": {
+    "title": "与我们合作",
+    "c1Title": "卫生部门与城市",
+    "c1Body": "使用您自己的数据，观看我们运营、调度、洪水或交通系统的实际演示。",
+    "c1Cta": "预约演示",
+    "c2Title": "投资方与资助方",
+    "c2Body": "了解我们的路线图、系统背后的证据，以及本轮融资的用途。",
+    "c2Cta": "索取路演材料"
+  },
+  "footer": {
+    "credits": "NK 细胞图片：NIAID，CC BY 2.0，已裁剪。博斯普鲁斯海峡视频：Pexels。交通模拟：Sanal İstanbul，基于 OpenStreetMap 数据，© OpenStreetMap 贡献者。字体：IBM Plex，SIL Open Font License。"
+  }
+}

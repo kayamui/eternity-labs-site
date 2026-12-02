@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · On es troben la salut, les dades i la resiliència",
+    "description": "Eternity Labs desenvolupa programari per a totes les escales de la salut, des d’una sola cèl·lula fins a una ciutat sencera: dades biomèdiques i IA, operacions dels sistemes sanitaris, resiliència davant desastres i resiliència urbana, i plataformes d’aprenentatge."
+  },
+  "nav": {
+    "skip": "Vés al contingut",
+    "work": "Què desenvolupem",
+    "flow": "Eternity Flow",
+    "team": "Equip",
+    "contact": "Contacte",
+    "language": "Llengua",
+    "themeToLight": "Canvia al tema clar",
+    "themeToDark": "Canvia al tema fosc"
+  },
+  "hero": {
+    "title": "On es troben la salut, les dades i la resiliència",
+    "lede": "Desenvolupem programari per a totes les escales de la salut, des d’una sola cèl·lula fins a una ciutat sencera.",
+    "ctaPrimary": "Vegeu què desenvolupem",
+    "ctaSecondary": "Parlem-ne",
+    "hint": "Desplaceu-vos per allunyar"
+  },
+  "scale": {
+    "cell": "Cèl·lula",
+    "patient": "Pacient",
+    "system": "Sistema sanitari",
+    "city": "Ciutat",
+    "label": "Escala"
+  },
+  "cell": {
+    "title": "Llegir el sistema immunitari cèl·lula a cèl·lula",
+    "body": "La nostra feina biomèdica converteix la seqüenciació de cèl·lula única, la citometria de flux i la imatge quirúrgica en mesures reproduïbles.",
+    "fact1Value": "2–4×",
+    "fact1Label": "menys cost de seqüenciació de cèl·lula única amb el nostre protocol de multiplexació",
+    "fact2Value": "3",
+    "fact2Label": "revistes amb revisió per parells: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Una cèl·lula citotòxica natural vista amb un microscopi electrònic d’escombratge",
+    "figcaption": "Una cèl·lula citotòxica natural, del tipus que estudiem en malalties inflamatòries. Crèdit: NIAID, CC BY 2.0.",
+    "caption": "Els punts darrere d’aquest text formen un mapa il·lustratiu de cèl·lules individuals, dibuixat en directe al vostre navegador."
+  },
+  "zoom": {
+    "line": "El mateix rigor, una escala més cada vegada: el pacient, el sistema sanitari, la ciutat."
+  },
+  "city": {
+    "title": "Provar una ciutat abans de tocar-la",
+    "body": "<strong>Sanal İstanbul</strong> és el nostre bessó digital del trànsit. Construït sobre SUMO i OpenStreetMap, el seu primer model reprodueix deu minuts d’un corredor urbà real, inclosa una ambulància que travessa quinze cruïlles semaforitzades.",
+    "vehicles": "Vehicles en pantalla",
+    "ambulance": "Ambulància al corredor",
+    "waiting": "en espera",
+    "enRoute": "en ruta {t}",
+    "arrived": "ha arribat en {t}",
+    "moving": "En moviment",
+    "slow": "Lent",
+    "stopped": "Aturat",
+    "ambulanceLegend": "Ambulància",
+    "pause": "Posa en pausa la simulació",
+    "play": "Reprodueix la simulació",
+    "caption": "Primer model del corredor, encara no calibrat amb velocitats mesurades. Reproduït a vuit vegades la velocitat real."
+  },
+  "work": {
+    "title": "Què desenvolupem",
+    "lede": "Cinc àmbits de treball, un mateix hàbit: convertim dades sanitàries desordenades en decisions fiables i mantenim deterministes les parts crítiques per a la seguretat.",
+    "a1Title": "Dades biomèdiques i IA",
+    "a1Body": "Fluxos de seqüenciació d’ARN de cèl·lula única, anàlisi quantitativa d’imatge intraoperatòria, suport a la decisió clínica i models de llenguatge mèdics que funcionen en una tauleta sense connexió. Les dosis de fàrmacs i les regles de triatge no surten mai d’un model de llenguatge: es calculen.",
+    "a1Proof": "Publicat a Frontiers in Immunology, The Journal of Immunology i HPB. Primer lloc entre 176 projectes al concurs d’innovació d’una direcció provincial de salut.",
+    "a2Title": "Operacions dels sistemes sanitaris",
+    "a2Body": "Una plataforma operativa modular per a un servei d’emergències mèdiques metropolità: taulers per a la central de coordinació, trasllat de pacients i disponibilitat de llits, manteniment biomèdic, compliment de dotacions de personal, auditories de qualitat i formació, amb notificacions push que arriben al personal a qualsevol telèfon.",
+    "a2Proof": "25 mòduls en ús diari. 694 ambulàncies controlades al nostre sistema de gestió de flota.",
+    "a3Title": "Resiliència davant desastres i resiliència urbana",
+    "a3Body": "Simulació d’inundacions a partir d’una sola coordenada, un bessó digital del trànsit per provar escenaris i un sistema d’activació de primers intervinents que alerta voluntaris certificats propers a una aturada cardíaca.",
+    "a3Proof": "Vuit conques fluvials en tres continents simulades sense calibratge.",
+    "a4Title": "Formació i professionals sanitaris",
+    "a4Body": "Formació mèdica adaptativa basada en un graf de coneixement amb seguiment de l’aprenentatge i repetició espaiada, preparació d’exàmens nacionals i una plataforma d’informació per a infermeres, tècnics d’emergències i metges.",
+    "a5Title": "Enginyeria de producte",
+    "a5Body": "Aplicacions mòbils publicades a l’App Store i Google Play, servidors multijugador en temps real, infraestructura al núvol i canals de desplegament. Lliurem, i mantenim en funcionament el que lliurem."
+  },
+  "flow": {
+    "kicker": "El nostre primer producte",
+    "title": "Eternity Flow",
+    "lede": "Trieu un punt al mapa i un període de retorn. Eternity Flow identifica la conca, obté el relleu, els usos del sòl, el tipus de sòl i la precipitació, i executa una simulació d’inundació amb GPU. Sense configuració manual, sense calibratge, sense preprocessament GIS.",
+    "fact1": "Vuit conques en tres continents, simulades sense calibratge específic per a cada conca",
+    "fact2": "Calat, extensió de la inundació, danys als edificis i reproducció en 3D",
+    "fact3": "Mode de predicció amb precipitació en temps real",
+    "cta": "Visiteu eternityflow.world"
+  },
+  "team": {
+    "title": "L’equip",
+    "lede": "Professionals clínics i enginyers, la majoria procedents d’un servei d’emergències mèdiques que atén setze milions de persones. Escrivim el programari nosaltres mateixos.",
+    "p1Role": "Cofundador, recerca clínica i biomèdica",
+    "p1Bio": "Metge d’urgències i investigador de postgrau a la Koç University. Treballa en immunologia de cèl·lula única, imatge quirúrgica i IA per a la formació mèdica.",
+    "p2Role": "Cofundador, operacions i producte",
+    "p2Bio": "Tècnic en emergències sanitàries i enginyer full-stack. Arquitecte de la nostra plataforma operativa; desenvolupa sistemes mòbils, en temps real i de simulació, entre els quals Sanal İstanbul.",
+    "p3Role": "Cofundador, tecnologia",
+    "p3Bio": "Investigador en desastres a la İstanbul Technical University, centrat en enginyeria de dades i sistemes de programari. Dirigeix Eternity Flow i les nostres plataformes de dades.",
+    "p4Role": "Cofundador, enginyeria",
+    "p4Bio": "Enginyer de programari i DevOps, Lancaster University. Infraestructura al núvol, canals de desplegament i sistemes de backend."
+  },
+  "contact": {
+    "title": "Col·laboreu amb nosaltres",
+    "c1Title": "Autoritats sanitàries i ciutats",
+    "c1Body": "Vegeu una demostració funcional dels nostres sistemes d’operacions, coordinació, inundacions o trànsit amb les vostres pròpies dades.",
+    "c1Cta": "Sol·liciteu una demo",
+    "c2Title": "Inversors i finançadors",
+    "c2Body": "Consulteu el nostre full de ruta, l’evidència que avala els nostres sistemes i la destinació del finançament que cerquem.",
+    "c2Cta": "Sol·liciteu la presentació"
+  },
+  "footer": {
+    "credits": "Imatge de la cèl·lula NK: NIAID, CC BY 2.0, retallada. Vídeo del Bòsfor: Pexels. Simulació de trànsit: Sanal İstanbul amb dades d’OpenStreetMap, © col·laboradors d’OpenStreetMap. Tipografia: IBM Plex, SIL Open Font License."
+  }
+}

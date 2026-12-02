@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Terveyden, datan ja kriisinkestävyyden risteyksessä",
+    "description": "Eternity Labs kehittää ohjelmistoja terveyden kaikkiin mittakaavoihin yksittäisestä solusta kokonaiseen kaupunkiin: biolääketieteellinen data ja AI, terveydenhuollon operatiivinen toiminta, katastrofi- ja kaupunkiresilienssi sekä oppimisalustat."
+  },
+  "nav": {
+    "skip": "Siirry sisältöön",
+    "work": "Mitä rakennamme",
+    "flow": "Eternity Flow",
+    "team": "Tiimi",
+    "contact": "Yhteystiedot",
+    "language": "Kieli",
+    "themeToLight": "Vaihda vaaleaan teemaan",
+    "themeToDark": "Vaihda tummaan teemaan"
+  },
+  "hero": {
+    "title": "Terveyden, datan ja kriisinkestävyyden risteyksessä",
+    "lede": "Rakennamme ohjelmistoja terveyden kaikkiin mittakaavoihin yksittäisestä solusta kokonaiseen kaupunkiin.",
+    "ctaPrimary": "Katso, mitä rakennamme",
+    "ctaSecondary": "Ota yhteyttä",
+    "hint": "Vieritä loitontaaksesi"
+  },
+  "scale": {
+    "cell": "Solu",
+    "patient": "Potilas",
+    "system": "Terveydenhuolto",
+    "city": "Kaupunki",
+    "label": "Mittakaava"
+  },
+  "cell": {
+    "title": "Immuunijärjestelmä solu kerrallaan",
+    "body": "Biolääketieteellisessä työssämme muutamme yksisolusekvensoinnin, virtaussytometrian ja kirurgisen kuvantamisen toistettaviksi mittauksiksi.",
+    "fact1Value": "2–4×",
+    "fact1Label": "pienemmät yksisolusekvensoinnin kustannukset multipleksointiprotokollallamme",
+    "fact2Value": "3",
+    "fact2Label": "vertaisarvioitua tiedelehteä: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Luonnollinen tappajasolu pyyhkäisyelektronimikroskoopissa",
+    "figcaption": "Luonnollinen tappajasolu eli NK-solu, jollaisia tutkimme tulehdussairauksissa. Kuva: NIAID, CC BY 2.0.",
+    "caption": "Tekstin taustalla olevat pisteet muodostavat havainnollistavan yksisolukartan, joka piirretään reaaliajassa selaimessasi."
+  },
+  "zoom": {
+    "line": "Sama huolellisuus, mittakaava kerrallaan ylöspäin: potilas, terveydenhuolto, kaupunki."
+  },
+  "city": {
+    "title": "Kaupunki testataan ennen kuin siihen kosketaan",
+    "body": "<strong>Sanal İstanbul</strong> on liikenteen digitaalinen kaksosemme. Sen pohjana ovat SUMO ja OpenStreetMap, ja ensimmäinen malli toistaa kymmenen minuuttia todellisesta kaupunkiväylästä, jolla ambulanssi kulkee viidentoista liikennevalo-ohjatun risteyksen läpi.",
+    "vehicles": "Ajoneuvoja näytöllä",
+    "ambulance": "Ambulanssi väylällä",
+    "waiting": "odottaa",
+    "enRoute": "matkalla {t}",
+    "arrived": "perillä ajassa {t}",
+    "moving": "Liikkuu",
+    "slow": "Hidas",
+    "stopped": "Pysähtynyt",
+    "ambulanceLegend": "Ambulanssi",
+    "pause": "Keskeytä simulaatio",
+    "play": "Käynnistä simulaatio",
+    "caption": "Ensimmäinen väylämalli, jota ei ole vielä kalibroitu mitattuihin nopeuksiin. Toistetaan kahdeksankertaisella nopeudella."
+  },
+  "work": {
+    "title": "Mitä rakennamme",
+    "lede": "Viisi osa-aluetta, yksi periaate: muutamme sekavan terveysdatan päätöksiksi, joihin voi luottaa, ja pidämme turvallisuuskriittiset osat deterministisinä.",
+    "a1Title": "Biolääketieteellinen data ja AI",
+    "a1Body": "Yksisolu-RNA-sekvensoinnin analyysiputket, leikkauksenaikaisen kuvantamisen kvantitatiivinen analyysi, kliininen päätöksenteon tuki sekä lääketieteelliset kielimallit, jotka toimivat tabletilla ilman verkkoyhteyttä. Lääkeannokset ja triage-säännöt eivät koskaan tule kielimallilta; ne lasketaan.",
+    "a1Proof": "Julkaistu lehdissä Frontiers in Immunology, The Journal of Immunology ja HPB. Ensimmäinen 176 hankkeen joukosta alueellisen terveysviranomaisen innovaatiokilpailussa.",
+    "a2Title": "Terveydenhuollon operatiivinen toiminta",
+    "a2Body": "Modulaarinen toiminnanohjausalusta suurkaupungin ensihoitopalvelulle: hätäkeskuksen tilannekuvanäkymät, potilassiirrot ja vapaat sairaansijat, lääkintälaitteiden huolto, henkilöstömitoituksen seuranta, laatuauditoinnit ja koulutus sekä push-ilmoitukset, jotka tavoittavat henkilöstön millä tahansa puhelimella.",
+    "a2Proof": "25 moduulia päivittäisessä käytössä. 694 ambulanssia seurannassa kalustojärjestelmässämme.",
+    "a3Title": "Katastrofi- ja kaupunkiresilienssi",
+    "a3Body": "Tulvasimulaatio yhdestä koordinaatista, liikenteen digitaalinen kaksonen skenaarioiden testaamiseen sekä ensiauttajajärjestelmä, joka hälyttää lähistöllä olevat sertifioidut vapaaehtoiset sydänpysähdykseen.",
+    "a3Proof": "Kahdeksan valuma-aluetta kolmella mantereella simuloitu ilman kalibrointia.",
+    "a4Title": "Oppiminen ja terveydenhuollon henkilöstö",
+    "a4Body": "Adaptiivinen lääketieteen opetus, joka perustuu tietograafiin, osaamisen seurantaan ja jaksotettuun kertaukseen, valmentautuminen kansallisiin kokeisiin sekä tietoalusta sairaanhoitajille, ensihoitajille ja lääkäreille.",
+    "a5Title": "Tuotekehitys",
+    "a5Body": "Mobiilisovelluksia App Store- ja Google Play -kaupoissa, reaaliaikaisia moninpelipalvelimia, pilvi-infrastruktuuria ja toimitusputkia. Julkaisemme, ja pidämme julkaisemamme toiminnassa."
+  },
+  "flow": {
+    "kicker": "Ensimmäinen tuotteemme",
+    "title": "Eternity Flow",
+    "lede": "Valitse kartalta piste ja toistuvuusaika. Eternity Flow tunnistaa valuma-alueen, hakee maaston, maanpeitteen, maaperän ja sadannan tiedot ja ajaa GPU-pohjaisen tulvasimulaation. Ei manuaalisia asetuksia, ei kalibrointia, ei GIS-esikäsittelyä.",
+    "fact1": "Kahdeksan valuma-aluetta kolmella mantereella, simuloitu ilman aluekohtaista kalibrointia",
+    "fact2": "Vesisyvyys, tulvan laajuus, rakennusvahingot ja 3D-toisto",
+    "fact3": "Ennustetila reaaliaikaisella sadantatiedolla",
+    "cta": "Siirry osoitteeseen eternityflow.world"
+  },
+  "team": {
+    "title": "Tiimi",
+    "lede": "Kliinikoita ja insinöörejä, joista useimmat tulevat kuuttatoista miljoonaa ihmistä palvelevan ensihoitopalvelun sisältä. Kirjoitamme ohjelmistot itse.",
+    "p1Role": "Perustaja, kliininen ja biolääketieteellinen tutkimus",
+    "p1Bio": "Akuuttilääkäri ja jatko-opiskelija, Koç University. Tutkii yksisoluimmunologiaa, kirurgista kuvantamista ja AI-sovelluksia lääketieteen opetuksessa.",
+    "p2Role": "Perustaja, operatiivinen toiminta ja tuote",
+    "p2Bio": "Ensihoitaja ja full stack -kehittäjä. Toiminnanohjausalustamme arkkitehti; rakentaa mobiili-, reaaliaika- ja simulaatiojärjestelmiä, kuten Sanal İstanbul -mallin.",
+    "p3Role": "Perustaja, teknologia",
+    "p3Bio": "Katastrofitutkija, İstanbul Technical University. Työskentelee datatekniikan ja ohjelmistojärjestelmien parissa ja johtaa Eternity Flow -kehitystä sekä data-alustojamme.",
+    "p4Role": "Perustaja, ohjelmistokehitys",
+    "p4Bio": "Ohjelmisto- ja DevOps-insinööri, Lancaster University. Pilvi-infrastruktuuri, toimitusputket ja taustajärjestelmät."
+  },
+  "contact": {
+    "title": "Tehdään yhteistyötä",
+    "c1Title": "Terveysviranomaiset ja kaupungit",
+    "c1Body": "Katso toimiva esittely toiminnanohjaus-, hälytys-, tulva- tai liikennejärjestelmistämme omalla datallanne.",
+    "c1Cta": "Pyydä esittely",
+    "c2Title": "Sijoittajat ja rahoittajat",
+    "c2Body": "Tutustu tiekarttaamme, järjestelmiemme taustalla olevaan näyttöön ja siihen, mihin haemme rahoitusta.",
+    "c2Cta": "Pyydä sijoittajaesitys"
+  },
+  "footer": {
+    "credits": "NK-solun kuva: NIAID, CC BY 2.0, rajattu. Bosporin video: Pexels. Liikennesimulaatio: Sanal İstanbul, OpenStreetMap-aineisto, © OpenStreetMap-tekijät. Kirjasin: IBM Plex, SIL Open Font License."
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Kur satiekas veselība, dati un noturība",
+    "description": "Eternity Labs veido programmatūru veselības jomā visos mērogos, no vienas šūnas līdz veselai pilsētai: biomedicīnas dati un AI, veselības sistēmas darbības nodrošināšana, katastrofu un pilsētvides noturība, kā arī mācību platformas."
+  },
+  "nav": {
+    "skip": "Pāriet uz saturu",
+    "work": "Ko mēs veidojam",
+    "flow": "Eternity Flow",
+    "team": "Komanda",
+    "contact": "Kontakti",
+    "language": "Valoda",
+    "themeToLight": "Pārslēgt uz gaišo motīvu",
+    "themeToDark": "Pārslēgt uz tumšo motīvu"
+  },
+  "hero": {
+    "title": "Kur satiekas veselība, dati un noturība",
+    "lede": "Mēs veidojam programmatūru veselības jomā visos mērogos, no vienas šūnas līdz veselai pilsētai.",
+    "ctaPrimary": "Skatīt, ko veidojam",
+    "ctaSecondary": "Sazināties ar mums",
+    "hint": "Ritiniet, lai attālinātu"
+  },
+  "scale": {
+    "cell": "Šūna",
+    "patient": "Pacients",
+    "system": "Veselības sistēma",
+    "city": "Pilsēta",
+    "label": "Mērogs"
+  },
+  "cell": {
+    "title": "Imūnsistēma, šūnu pa šūnai",
+    "body": "Mūsu biomedicīnas darbs pārvērš vienšūnas sekvencēšanu, plūsmas citometriju un ķirurģisko attēldiagnostiku atkārtojamos mērījumos.",
+    "fact1Value": "2–4×",
+    "fact1Label": "zemākas vienšūnas sekvencēšanas izmaksas ar mūsu multipleksēšanas protokolu",
+    "fact2Value": "3",
+    "fact2Label": "recenzēti zinātniskie žurnāli: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Dabiskā killeršūna skenējošā elektronmikroskopā",
+    "figcaption": "Dabiskā killeršūna (NK šūna), kādas mēs pētām iekaisuma slimību kontekstā. Avots: NIAID, CC BY 2.0.",
+    "caption": "Punkti aiz šī teksta veido ilustratīvu vienšūnu karti, kas tiek zīmēta reāllaikā jūsu pārlūkā."
+  },
+  "zoom": {
+    "line": "Tā pati rūpība, katru reizi vienu mērogu augstāk: pacients, veselības sistēma, pilsēta."
+  },
+  "city": {
+    "title": "Pārbaudīt pilsētu, pirms tai pieskarties",
+    "body": "<strong>Sanal İstanbul</strong> ir mūsu satiksmes digitālais dvīnis. Tas veidots uz SUMO un OpenStreetMap bāzes, un tā pirmais modelis atkārto desmit minūtes no reāla pilsētas koridora, tostarp neatliekamās palīdzības auto braucienu cauri piecpadsmit regulējamiem krustojumiem.",
+    "vehicles": "Transportlīdzekļi ekrānā",
+    "ambulance": "Neatliekamā palīdzība koridorā",
+    "waiting": "gaida",
+    "enRoute": "ceļā {t}",
+    "arrived": "ieradās pēc {t}",
+    "moving": "Kustas",
+    "slow": "Lēni",
+    "stopped": "Stāv",
+    "ambulanceLegend": "Neatliekamā palīdzība",
+    "pause": "Pauzēt simulāciju",
+    "play": "Atskaņot simulāciju",
+    "caption": "Pirmais koridora modelis, vēl nav kalibrēts pēc izmērītajiem ātrumiem. Atskaņots astoņas reizes ātrāk nekā reālajā laikā."
+  },
+  "work": {
+    "title": "Ko mēs veidojam",
+    "lede": "Piecas darbības jomas, viens princips: nesakārtotus veselības datus mēs pārvēršam lēmumos, kuriem var uzticēties, un drošībai kritiskās daļas saglabājam deterministiskas.",
+    "a1Title": "Biomedicīnas dati un AI",
+    "a1Body": "Vienšūnas RNS sekvencēšanas datu apstrādes plūsmas, intraoperatīvo attēlu kvantitatīvā analīze, klīniskā lēmumu atbalsta sistēmas un medicīnas valodas modeļi, kas darbojas planšetdatorā bez interneta savienojuma. Zāļu devas un šķirošanas noteikumi nekad netiek iegūti no valodas modeļa; tos aprēķina.",
+    "a1Proof": "Publicēts žurnālos Frontiers in Immunology, The Journal of Immunology un HPB. Pirmā vieta starp 176 projektiem reģionālās veselības pārvaldes inovāciju konkursā.",
+    "a2Title": "Veselības sistēmas darbība",
+    "a2Body": "Modulāra darbības platforma lielpilsētas neatliekamās medicīniskās palīdzības dienestam: dispečeru centra vadības paneļi, pacientu pārvešana un brīvo gultu pieejamība, medicīnisko iekārtu apkope, personāla prasību ievērošana, kvalitātes auditi un apmācības, kā arī push paziņojumi, kas sasniedz darbiniekus jebkurā tālrunī.",
+    "a2Proof": "25 moduļi ikdienas lietošanā. Mūsu autoparka sistēmā tiek izsekoti 694 neatliekamās palīdzības auto.",
+    "a3Title": "Katastrofu un pilsētvides noturība",
+    "a3Body": "Plūdu simulācija no vienas koordinātas, satiksmes digitālais dvīnis scenāriju testēšanai un brīvprātīgo pirmās palīdzības sniedzēju izsaukšanas sistēma, kas brīdina tuvumā esošos sertificētos brīvprātīgos par sirdsdarbības apstāšanos.",
+    "a3Proof": "Astoņi upju baseini trīs kontinentos simulēti bez kalibrēšanas.",
+    "a4Title": "Mācības un veselības aprūpes darbaspēks",
+    "a4Body": "Adaptīva medicīnas izglītība, kas balstīta zināšanu grafā ar zināšanu izsekošanu un intervālu atkārtošanu, gatavošanās valsts eksāmeniem un informācijas platforma māsām, neatliekamās palīdzības darbiniekiem un ārstiem.",
+    "a5Title": "Produktu izstrāde",
+    "a5Body": "Mobilās lietotnes App Store un Google Play, reāllaika vairāku spēlētāju serveri, mākoņinfrastruktūra un piegādes konveijeri. Mēs piegādājam un uzturam piegādāto darbībā."
+  },
+  "flow": {
+    "kicker": "Mūsu pirmais produkts",
+    "title": "Eternity Flow",
+    "lede": "Izvēlieties punktu kartē un atkārtošanās periodu. Eternity Flow nosaka upes baseinu, iegūst reljefa, zemes seguma, augsnes un nokrišņu datus un palaiž plūdu simulāciju uz GPU. Bez manuālas iestatīšanas, bez kalibrēšanas, bez GIS priekšapstrādes.",
+    "fact1": "Astoņi baseini trīs kontinentos, simulēti bez atsevišķas katra baseina kalibrēšanas",
+    "fact2": "Ūdens dziļums, applūduma apjoms, ēku bojājumi un 3D atskaņojums",
+    "fact3": "Prognozēšanas režīms ar reāllaika nokrišņu datiem",
+    "cta": "Apmeklēt eternityflow.world"
+  },
+  "team": {
+    "title": "Komanda",
+    "lede": "Klīnicisti un inženieri, lielākā daļa no mums nāk no neatliekamās medicīniskās palīdzības dienesta, kas apkalpo sešpadsmit miljonus cilvēku. Programmatūru rakstām paši.",
+    "p1Role": "Līdzdibinātājs, klīniskie un biomedicīnas pētījumi",
+    "p1Bio": "Neatliekamās medicīnas ārsts un pētnieks Koç University. Pēta vienšūnas imunoloģiju, ķirurģisko attēldiagnostiku un AI medicīnas izglītībā.",
+    "p2Role": "Līdzdibinātājs, darbība un produkts",
+    "p2Bio": "Paramediķis un full-stack izstrādātājs. Mūsu darbības platformas arhitekts; veido mobilās, reāllaika un simulācijas sistēmas, tostarp Sanal İstanbul.",
+    "p3Role": "Līdzdibinātājs, tehnoloģijas",
+    "p3Bio": "Katastrofu pētnieks İstanbul Technical University, strādā ar datu inženieriju un programmatūras sistēmām. Vada Eternity Flow un mūsu datu platformas.",
+    "p4Role": "Līdzdibinātājs, inženierija",
+    "p4Bio": "Programmatūras un DevOps inženieris, Lancaster University. Mākoņinfrastruktūra, piegādes konveijeri un servera puses sistēmas."
+  },
+  "contact": {
+    "title": "Sadarbojieties ar mums",
+    "c1Title": "Veselības iestādes un pilsētas",
+    "c1Body": "Apskatiet mūsu darbības, izsaukumu, plūdu vai satiksmes sistēmu demonstrāciju ar jūsu pašu datiem.",
+    "c1Cta": "Pieteikt demonstrāciju",
+    "c2Title": "Investori un finansētāji",
+    "c2Body": "Iepazīstieties ar mūsu ceļa karti, pierādījumiem, uz kuriem balstās mūsu sistēmas, un to, kam piesaistām finansējumu.",
+    "c2Cta": "Pieprasīt prezentāciju"
+  },
+  "footer": {
+    "credits": "NK šūnas attēls: NIAID, CC BY 2.0, apgriezts. Bosfora video: Pexels. Satiksmes simulācija: Sanal İstanbul uz OpenStreetMap datiem, © OpenStreetMap dalībnieki. Burtveidols: IBM Plex, SIL Open Font License."
+  }
+}

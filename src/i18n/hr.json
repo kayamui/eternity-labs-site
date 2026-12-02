@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Gdje se susreću zdravlje, podaci i otpornost",
+    "description": "Eternity Labs razvija softver za zdravlje na svim razinama, od jedne stanice do cijelog grada: biomedicinski podaci i AI, operacije zdravstvenog sustava, otpornost na katastrofe i otpornost gradova te platforme za učenje."
+  },
+  "nav": {
+    "skip": "Preskoči na sadržaj",
+    "work": "Što razvijamo",
+    "flow": "Eternity Flow",
+    "team": "Tim",
+    "contact": "Kontakt",
+    "language": "Jezik",
+    "themeToLight": "Prebaci na svijetlu temu",
+    "themeToDark": "Prebaci na tamnu temu"
+  },
+  "hero": {
+    "title": "Gdje se susreću zdravlje, podaci i otpornost",
+    "lede": "Razvijamo softver za zdravlje na svim razinama, od jedne stanice do cijelog grada.",
+    "ctaPrimary": "Pogledajte što razvijamo",
+    "ctaSecondary": "Razgovarajmo",
+    "hint": "Pomaknite se za udaljavanje"
+  },
+  "scale": {
+    "cell": "Stanica",
+    "patient": "Pacijent",
+    "system": "Zdravstveni sustav",
+    "city": "Grad",
+    "label": "Mjerilo"
+  },
+  "cell": {
+    "title": "Čitamo imunosni sustav stanicu po stanicu",
+    "body": "Naš biomedicinski rad pretvara sekvenciranje pojedinačnih stanica, protočnu citometriju i kirurško snimanje u ponovljiva mjerenja.",
+    "fact1Value": "2–4×",
+    "fact1Label": "niži trošak sekvenciranja pojedinačnih stanica uz naš protokol multipleksiranja",
+    "fact2Value": "3",
+    "fact2Label": "recenzirani časopisi: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "NK-stanica (prirodnoubilačka stanica) pod pretražnim elektronskim mikroskopom",
+    "figcaption": "NK-stanica, vrsta stanica koje proučavamo kod upalnih bolesti. Izvor: NIAID, CC BY 2.0.",
+    "caption": "Točke iza ovog teksta tvore ilustrativnu kartu pojedinačnih stanica, koju vaš preglednik iscrtava uživo."
+  },
+  "zoom": {
+    "line": "Ista disciplina, razinu po razinu: pacijent, zdravstveni sustav, grad."
+  },
+  "city": {
+    "title": "Testiramo grad prije nego što ga dotaknemo",
+    "body": "<strong>Sanal İstanbul</strong> naš je digitalni blizanac prometa. Izgrađen na platformama SUMO i OpenStreetMap, njegov prvi model reproducira deset minuta prometa na stvarnom gradskom koridoru, uključujući vozilo hitne pomoći koje prolazi kroz petnaest semaforiziranih raskrižja.",
+    "vehicles": "Vozila na zaslonu",
+    "ambulance": "Vozilo hitne pomoći na koridoru",
+    "waiting": "čeka",
+    "enRoute": "na putu {t}",
+    "arrived": "stiglo za {t}",
+    "moving": "U pokretu",
+    "slow": "Sporo",
+    "stopped": "Stoji",
+    "ambulanceLegend": "Hitna pomoć",
+    "pause": "Pauziraj simulaciju",
+    "play": "Pokreni simulaciju",
+    "caption": "Prvi model koridora, još nije kalibriran prema izmjerenim brzinama. Reproducira se osam puta brže od stvarnog vremena."
+  },
+  "work": {
+    "title": "Što razvijamo",
+    "lede": "Pet područja rada, jedna navika: neuredne zdravstvene podatke pretvaramo u odluke kojima se može vjerovati, a dijelove ključne za sigurnost držimo determinističkima.",
+    "a1Title": "Biomedicinski podaci i AI",
+    "a1Body": "Sustavi za obradu podataka sekvenciranja RNA pojedinačnih stanica, kvantitativna analiza intraoperacijskog snimanja, podrška kliničkom odlučivanju i medicinski jezični modeli koji rade na tabletu bez veze s mrežom. Doze lijekova i pravila trijaže nikad ne dolaze iz jezičnog modela; izračunavaju se.",
+    "a1Proof": "Objavljeno u časopisima Frontiers in Immunology, The Journal of Immunology i HPB. Prvo mjesto od 176 projekata na inovacijskom natjecanju regionalne zdravstvene uprave.",
+    "a2Title": "Operacije zdravstvenog sustava",
+    "a2Body": "Modularna operativna platforma za hitnu medicinsku službu velegrada: nadzorne ploče dispečerskog centra, premještaj pacijenata i raspoloživost kreveta, održavanje medicinske opreme, usklađenost kadrovskih rasporeda, revizije kvalitete i edukacija, uz push obavijesti koje dosežu osoblje na bilo kojem telefonu.",
+    "a2Proof": "25 modula u svakodnevnoj uporabi. 694 vozila hitne pomoći praćena u našem sustavu za upravljanje voznim parkom.",
+    "a3Title": "Katastrofe i otpornost gradova",
+    "a3Body": "Simulacija poplava iz jedne koordinate, digitalni blizanac prometa za testiranje scenarija i sustav koji certificirane volontere iz zajednice upućuje do osobe sa srčanim zastojem u njihovoj blizini.",
+    "a3Proof": "Osam riječnih slivova na tri kontinenta simulirano bez kalibracije.",
+    "a4Title": "Edukacija zdravstvenih djelatnika",
+    "a4Body": "Adaptivno medicinsko obrazovanje temeljeno na grafu znanja, s praćenjem znanja i razmaknutim ponavljanjem, priprema za državne ispite te informacijska platforma za medicinske sestre, paramedike i liječnike.",
+    "a5Title": "Razvoj proizvoda",
+    "a5Body": "Mobilne aplikacije dostupne u trgovinama App Store i Google Play, višekorisnički poslužitelji u stvarnom vremenu, infrastruktura u oblaku i cjevovodi za isporuku. Isporučujemo i brinemo se da ono što isporučimo nastavi raditi."
+  },
+  "flow": {
+    "kicker": "Naš prvi proizvod",
+    "title": "Eternity Flow",
+    "lede": "Odaberite točku na karti i povratni period. Eternity Flow pronalazi riječni sliv, preuzima podatke o terenu, pokrovu zemljišta, tlu i oborinama te pokreće simulaciju poplave na GPU-u. Bez ručnog postavljanja, bez kalibracije, bez GIS predobrade.",
+    "fact1": "Osam slivova na tri kontinenta, simulirano bez kalibracije za pojedini sliv",
+    "fact2": "Dubina vode, obuhvat poplave, šteta na zgradama i 3D prikaz",
+    "fact3": "Način prognoze s oborinama u stvarnom vremenu",
+    "cta": "Posjetite eternityflow.world"
+  },
+  "team": {
+    "title": "Tim",
+    "lede": "Kliničari i inženjeri, većinom iz hitne medicinske službe koja skrbi o šesnaest milijuna ljudi. Softver pišemo sami.",
+    "p1Role": "Suosnivač, kliničko i biomedicinsko istraživanje",
+    "p1Bio": "Liječnik hitne medicine i istraživač na Sveučilištu Koç. Bavi se imunologijom pojedinačnih stanica, kirurškim snimanjem i primjenom AI u medicinskoj edukaciji.",
+    "p2Role": "Suosnivač, operacije i proizvod",
+    "p2Bio": "Paramedik i full-stack inženjer. Arhitekt naše operativne platforme; razvija mobilne, simulacijske i sustave u stvarnom vremenu, uključujući Sanal İstanbul.",
+    "p3Role": "Suosnivač, tehnologija",
+    "p3Bio": "Istraživač katastrofa na İstanbul Technical University, bavi se podatkovnim inženjerstvom i softverskim sustavima. Vodi Eternity Flow i naše podatkovne platforme.",
+    "p4Role": "Suosnivač, razvoj",
+    "p4Bio": "Softverski i DevOps inženjer, Lancaster University. Infrastruktura u oblaku, cjevovodi za isporuku i pozadinski sustavi."
+  },
+  "contact": {
+    "title": "Surađujte s nama",
+    "c1Title": "Zdravstvene vlasti i gradovi",
+    "c1Body": "Pogledajte kako naši sustavi za upravljanje operacijama, dispečiranje, poplave ili promet rade na vašim podacima.",
+    "c1Cta": "Zatražite demo",
+    "c2Title": "Ulagači i financijeri",
+    "c2Body": "Upoznajte naš plan razvoja, dokaze na kojima počivaju naši sustavi i za što prikupljamo sredstva.",
+    "c2Cta": "Zatražite prezentaciju"
+  },
+  "footer": {
+    "credits": "Slika NK-stanice: NIAID, CC BY 2.0, obrezano. Video Bospora: Pexels. Simulacija prometa: Sanal İstanbul na podacima OpenStreetMap, © suradnici projekta OpenStreetMap. Pismo: IBM Plex, SIL Open Font License."
+  }
+}

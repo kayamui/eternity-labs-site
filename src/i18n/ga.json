@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Áit a dtagann sláinte, sonraí agus athléimneacht le chéile",
+    "description": "Tógann Eternity Labs bogearraí ag gach scála den tsláinte, ó chill aonair go cathair iomlán: sonraí bithleighis agus AI, oibríochtaí an chórais sláinte, athléimneacht i gcoinne tubaistí agus sa chathair, agus ardáin foghlama."
+  },
+  "nav": {
+    "skip": "Téigh chuig an ábhar",
+    "work": "Cad a thógaimid",
+    "flow": "Eternity Flow",
+    "team": "An fhoireann",
+    "contact": "Teagmháil",
+    "language": "Teanga",
+    "themeToLight": "Athraigh go téama geal",
+    "themeToDark": "Athraigh go téama dorcha"
+  },
+  "hero": {
+    "title": "Áit a dtagann sláinte, sonraí agus athléimneacht le chéile",
+    "lede": "Tógaimid bogearraí ag gach scála den tsláinte, ó chill aonair go cathair iomlán.",
+    "ctaPrimary": "Féach cad a thógaimid",
+    "ctaSecondary": "Labhair linn",
+    "hint": "Scrollaigh chun súmáil amach"
+  },
+  "scale": {
+    "cell": "Cill",
+    "patient": "Othar",
+    "system": "Córas sláinte",
+    "city": "Cathair",
+    "label": "Scála"
+  },
+  "cell": {
+    "title": "An córas imdhíonachta a léamh cill ar chill",
+    "body": "Iompaíonn ár gcuid oibre bithleighis seicheamhú aonchille, citiméadracht sreafa agus íomháú máinliachta ina dtomhais in-atáirgthe.",
+    "fact1Value": "2–4×",
+    "fact1Label": "costas níos ísle ar sheicheamhú aonchille lenár bprótacal ilphléacsála",
+    "fact2Value": "3",
+    "fact2Label": "iris phiarmheasúnaithe: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Cill mharfach nádúrtha faoi mhicreascóp leictreoin scanta",
+    "figcaption": "Cill mharfach nádúrtha, an cineál cille a ndéanaimid staidéar uirthi i ngalair athlastacha. Creidiúint: NIAID, CC BY 2.0.",
+    "caption": "Is léarscáil aonchille léiritheach iad na poncanna taobh thiar den téacs seo, tarraingthe beo i do bhrabhsálaí."
+  },
+  "zoom": {
+    "line": "An disciplín céanna, scála amháin níos airde gach uair: an t-othar, an córas sláinte, an chathair."
+  },
+  "city": {
+    "title": "Cathair a thástáil sula mbaintear léi",
+    "body": "Is é <strong>Sanal İstanbul</strong> ár gcúpla digiteach tráchta. Tógtha ar SUMO agus OpenStreetMap, athsheinneann a chéad mhúnla deich nóiméad de chonair uirbeach fhíor, otharcharr ag trasnú cúig acomhal déag faoi sholais tráchta san áireamh.",
+    "vehicles": "Feithiclí ar an scáileán",
+    "ambulance": "Otharcharr ar an gconair",
+    "waiting": "ag fanacht",
+    "enRoute": "ar an mbealach {t}",
+    "arrived": "tháinig i gceann {t}",
+    "moving": "Ag gluaiseacht",
+    "slow": "Mall",
+    "stopped": "Stoptha",
+    "ambulanceLegend": "Otharcharr",
+    "pause": "Cuir an t-insamhladh ar sos",
+    "play": "Seinn an t-insamhladh",
+    "caption": "An chéad mhúnla conaire, gan calabrú fós in aghaidh luasanna tomhaiste. Á athsheinm ag ocht n-uaire an fhíorluais."
+  },
+  "work": {
+    "title": "Cad a thógaimid",
+    "lede": "Cúig réimse oibre, nós amháin: déanaimid cinntí iontaofa as sonraí sláinte míshlachtmhara, agus coinnímid na codanna atá criticiúil don tsábháilteacht cinntitheach.",
+    "a1Title": "Sonraí bithleighis agus AI",
+    "a1Body": "Píblínte seicheamhaithe RNA aonchille, anailís chainníochtúil ar íomháú le linn máinliachta, tacaíocht do chinntí cliniciúla, agus múnlaí teanga leighis a ritheann ar thaibléad gan nasc. Ní thagann dáileoga drugaí ná rialacha tosaíochtaithe (triage) ó mhúnla teanga riamh; ríomhtar iad.",
+    "a1Proof": "Foilsithe in Frontiers in Immunology, The Journal of Immunology agus HPB. An chéad áit as 176 tionscadal i gcomórtas nuálaíochta de chuid stiúrthóireacht sláinte cúige.",
+    "a2Title": "Oibríochtaí an chórais sláinte",
+    "a2Body": "Ardán oibríochtaí modúlach do sheirbhís leighis éigeandála cathrach: deaiseanna an ionaid seolta, aistriú othar agus leapacha ar fáil, cothabháil trealaimh bhithleighis, comhlíonadh foirne, iniúchtaí cáilíochta agus oiliúint, le fógraí brú a shroicheann an fhoireann ar aon fhón.",
+    "a2Proof": "25 modúl in úsáid gach lá. 694 otharcharr á rianú inár gcóras cabhlaigh.",
+    "a3Title": "Athléimneacht i gcoinne tubaistí agus sa chathair",
+    "a3Body": "Insamhladh tuilte ó chomhordanáid amháin, cúpla digiteach tráchta chun cásanna a thástáil, agus córas seolta do chéadfhreagróirí pobail a chuireann oibrithe deonacha deimhnithe in aice láimhe ar an eolas faoi ghabháil chroí.",
+    "a3Proof": "Ocht n-abhantrach ar thrí mhór-roinn, insamhlaithe gan calabrú.",
+    "a4Title": "Foghlaim agus an lucht saothair sláinte",
+    "a4Body": "Oideachas leighis oiriúnaitheach bunaithe ar ghraf eolais le rianú eolais agus athrá spásáilte, ullmhúchán do scrúduithe náisiúnta, agus ardán faisnéise d'altraí, do pharaimhíochaineoirí agus do dhochtúirí.",
+    "a5Title": "Innealtóireacht táirgí",
+    "a5Body": "Aipeanna móibíleacha beo ar an App Store agus ar Google Play, freastalaithe ilimreora fíor-ama, bonneagar néil agus píblínte seachadta. Seolaimid táirgí, agus coinnímid ag obair iad."
+  },
+  "flow": {
+    "kicker": "Ár gcéad táirge",
+    "title": "Eternity Flow",
+    "lede": "Roghnaigh pointe ar an léarscáil agus tréimhse fillidh. Aimsíonn Eternity Flow an abhantrach, faigheann sé sonraí faoin tír-raon, faoin gclúdach talún, faoin ithir agus faoin mbáisteach, agus ritheann sé insamhladh tuilte ar GPU. Gan socrú de láimh, gan calabrú, gan réamhphróiseáil GIS.",
+    "fact1": "Ocht n-abhantrach ar thrí mhór-roinn, insamhlaithe gan calabrú ar leith do gach abhantrach",
+    "fact2": "Doimhneacht uisce, fairsinge tuilte, damáiste d'fhoirgnimh agus athsheinm 3D",
+    "fact3": "Mód réamhaisnéise le báisteach bheo",
+    "cta": "Tabhair cuairt ar eternityflow.world"
+  },
+  "team": {
+    "title": "An fhoireann",
+    "lede": "Cliniceoirí agus innealtóirí, an chuid is mó againn ó sheirbhís leighis éigeandála a fhreastalaíonn ar shé mhilliún déag duine. Scríobhaimid na bogearraí muid féin.",
+    "p1Role": "Comhbhunaitheoir, taighde cliniciúil agus bithleighis",
+    "p1Bio": "Dochtúir éigeandála agus taighdeoir iarchéime in Koç University. Ag obair ar imdhíoneolaíocht aonchille, íomháú máinliachta agus AI don oideachas leighis.",
+    "p2Role": "Comhbhunaitheoir, oibríochtaí agus táirge",
+    "p2Bio": "Paraimhíochaineoir agus innealtóir lánstaca. Ailtire ár n-ardáin oibríochtaí; tógann córais mhóibíleacha, fíor-ama agus insamhalta, Sanal İstanbul ina measc.",
+    "p3Role": "Comhbhunaitheoir, teicneolaíocht",
+    "p3Bio": "Taighdeoir tubaistí in İstanbul Technical University, ag obair ar innealtóireacht sonraí agus ar chórais bhogearraí. I gceannas ar Eternity Flow agus ar ár n-ardáin sonraí.",
+    "p4Role": "Comhbhunaitheoir, innealtóireacht",
+    "p4Bio": "Innealtóir bogearraí agus DevOps, Lancaster University. Bonneagar néil, píblínte seachadta agus córais chúlchríche."
+  },
+  "contact": {
+    "title": "Oibrigh linn",
+    "c1Title": "Údaráis sláinte agus cathracha",
+    "c1Body": "Féach taispeántas oibre dár gcórais oibríochtaí, seolta, tuilte nó tráchta ar do chuid sonraí féin.",
+    "c1Cta": "Iarr taispeántas",
+    "c2Title": "Infheisteoirí agus maoinitheoirí",
+    "c2Body": "Léigh ár dtreochlár, an fhianaise taobh thiar dár gcórais agus cad chuige a bhfuilimid ag lorg maoinithe.",
+    "c2Cta": "Iarr an cur i láthair"
+  },
+  "footer": {
+    "credits": "Íomhá den chill NK: NIAID, CC BY 2.0, bearrtha. Físeán den Bhosphorus: Pexels. Insamhladh tráchta: Sanal İstanbul ar shonraí OpenStreetMap, © rannpháirtithe OpenStreetMap. Cló: IBM Plex, SIL Open Font License."
+  }
+}

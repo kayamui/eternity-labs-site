@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Ten, kur susitinka sveikata, duomenys ir atsparumas",
+    "description": "Eternity Labs kuria programinę įrangą visais sveikatos mastais – nuo vienos ląstelės iki viso miesto: biomedicininiai duomenys ir AI, sveikatos sistemos veiklos valdymas, atsparumas nelaimėms ir miestų atsparumas, mokymosi platformos."
+  },
+  "nav": {
+    "skip": "Pereiti prie turinio",
+    "work": "Ką kuriame",
+    "flow": "Eternity Flow",
+    "team": "Komanda",
+    "contact": "Kontaktai",
+    "language": "Kalba",
+    "themeToLight": "Įjungti šviesią temą",
+    "themeToDark": "Įjungti tamsią temą"
+  },
+  "hero": {
+    "title": "Ten, kur susitinka sveikata, duomenys ir atsparumas",
+    "lede": "Kuriame programinę įrangą visais sveikatos mastais – nuo vienos ląstelės iki viso miesto.",
+    "ctaPrimary": "Ką kuriame",
+    "ctaSecondary": "Susisiekite",
+    "hint": "Slinkite, kad nutoltumėte"
+  },
+  "scale": {
+    "cell": "Ląstelė",
+    "patient": "Pacientas",
+    "system": "Sveikatos sistema",
+    "city": "Miestas",
+    "label": "Mastas"
+  },
+  "cell": {
+    "title": "Imuninę sistemą skaitome ląstelė po ląstelės",
+    "body": "Mūsų biomedicininiai tyrimai vienos ląstelės sekoskaitos, tėkmės citometrijos ir chirurginių vaizdų duomenis paverčia atkuriamais matavimais.",
+    "fact1Value": "2–4×",
+    "fact1Label": "mažesnės vienos ląstelės sekoskaitos sąnaudos taikant mūsų multipleksavimo protokolą",
+    "fact2Value": "3",
+    "fact2Label": "recenzuojami žurnalai: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Natūralioji ląstelė žudikė skenuojančiu elektroniniu mikroskopu",
+    "figcaption": "Natūralioji ląstelė žudikė – tokias ląsteles tiriame sergant uždegiminėmis ligomis. Šaltinis: NIAID, CC BY 2.0.",
+    "caption": "Taškai už šio teksto sudaro iliustracinį vienos ląstelės žemėlapį, piešiamą tiesiogiai jūsų naršyklėje."
+  },
+  "zoom": {
+    "line": "Ta pati disciplina, kaskart vienu mastu aukščiau: pacientas, sveikatos sistema, miestas."
+  },
+  "city": {
+    "title": "Išbandyti miestą prieš jį keičiant",
+    "body": "<strong>Sanal İstanbul</strong> – mūsų eismo skaitmeninis dvynys. Pirmasis jo modelis, sukurtas SUMO ir OpenStreetMap pagrindu, atkuria dešimt minučių realaus miesto koridoriaus eismo, įskaitant greitosios pagalbos automobilį, kertantį penkiolika šviesoforais reguliuojamų sankryžų.",
+    "vehicles": "Transporto priemonės ekrane",
+    "ambulance": "Greitoji pagalba koridoriuje",
+    "waiting": "laukia",
+    "enRoute": "kelyje {t}",
+    "arrived": "atvyko per {t}",
+    "moving": "Juda",
+    "slow": "Lėtai",
+    "stopped": "Stovi",
+    "ambulanceLegend": "Greitoji pagalba",
+    "pause": "Pristabdyti simuliaciją",
+    "play": "Paleisti simuliaciją",
+    "caption": "Pirmasis koridoriaus modelis, dar nekalibruotas pagal išmatuotus greičius. Rodomas aštuonis kartus greičiau nei realiu laiku."
+  },
+  "work": {
+    "title": "Ką kuriame",
+    "lede": "Penkios veiklos sritys, vienas įprotis: netvarkingus sveikatos duomenis paverčiame sprendimais, kuriais galima pasitikėti, o saugai kritines dalis išlaikome deterministines.",
+    "a1Title": "Biomedicininiai duomenys ir AI",
+    "a1Body": "Vienos ląstelės RNR sekoskaitos duomenų apdorojimo grandinės, kiekybinė intraoperacinių vaizdų analizė, klinikinių sprendimų palaikymas ir medicininiai kalbos modeliai, veikiantys planšetėje be ryšio. Vaistų dozių ir triažo taisyklių niekada nepateikia kalbos modelis – jos apskaičiuojamos.",
+    "a1Proof": "Publikuota žurnaluose Frontiers in Immunology, The Journal of Immunology ir HPB. Pirmoji vieta tarp 176 projektų provincijos sveikatos direkcijos inovacijų konkurse.",
+    "a2Title": "Sveikatos sistemos veiklos valdymas",
+    "a2Body": "Modulinė veiklos valdymo platforma didmiesčio greitosios medicinos pagalbos tarnybai: dispečerinės skydeliai, pacientų pervežimas ir laisvų lovų apskaita, biomedicininės įrangos priežiūra, personalo reikalavimų laikymasis, kokybės auditai ir mokymai, o tiesioginiai pranešimai pasiekia darbuotojus bet kuriame telefone.",
+    "a2Proof": "25 moduliai naudojami kasdien. Mūsų autoparko sistema stebi 694 greitosios pagalbos automobilius.",
+    "a3Title": "Atsparumas nelaimėms ir miestų atsparumas",
+    "a3Body": "Potvynių simuliacija pagal vieną koordinatę, eismo skaitmeninis dvynys scenarijams išbandyti ir bendruomenės pirmųjų reaguotojų iškvietimo sistema, perspėjanti netoliese esančius sertifikuotus savanorius apie širdies sustojimą.",
+    "a3Proof": "Aštuoni upių baseinai trijuose žemynuose sumodeliuoti be kalibravimo.",
+    "a4Title": "Mokymasis ir sveikatos priežiūros specialistai",
+    "a4Body": "Adaptyvus medicinos mokymas, grindžiamas žinių grafu su žinių sekimu ir intervaliniu kartojimu, pasirengimas nacionaliniams egzaminams ir informacinė platforma slaugytojams, paramedikams ir gydytojams.",
+    "a5Title": "Produktų inžinerija",
+    "a5Body": "Mobiliosios programėlės App Store ir Google Play parduotuvėse, realaus laiko daugelio žaidėjų serveriai, debesijos infrastruktūra ir diegimo grandinės. Produktus išleidžiame ir rūpinamės, kad jie veiktų."
+  },
+  "flow": {
+    "kicker": "Mūsų pirmasis produktas",
+    "title": "Eternity Flow",
+    "lede": "Pasirinkite tašką žemėlapyje ir pasikartojimo periodą. Eternity Flow nustato upės baseiną, gauna reljefo, žemės dangos, dirvožemio ir kritulių duomenis ir paleidžia potvynio simuliaciją GPU. Jokio rankinio parengimo, jokio kalibravimo, jokio GIS išankstinio apdorojimo.",
+    "fact1": "Aštuoni baseinai trijuose žemynuose, sumodeliuoti be atskiro kiekvieno baseino kalibravimo",
+    "fact2": "Vandens gylis, užlietas plotas, pastatų pažeidimai ir 3D atkūrimas",
+    "fact3": "Prognozės režimas su realaus laiko kritulių duomenimis",
+    "cta": "Apsilankykite eternityflow.world"
+  },
+  "team": {
+    "title": "Komanda",
+    "lede": "Klinicistai ir inžinieriai; dauguma mūsų atėjome iš greitosios medicinos pagalbos tarnybos, aptarnaujančios šešiolika milijonų žmonių. Programinę įrangą rašome patys.",
+    "p1Role": "Bendraįkūrėjis, klinikiniai ir biomedicininiai tyrimai",
+    "p1Bio": "Skubiosios medicinos gydytojas ir Koç University podiplominių studijų tyrėjas. Dirba vienos ląstelės imunologijos, chirurginių vaizdų ir AI medicinos mokymui srityse.",
+    "p2Role": "Bendraįkūrėjis, veikla ir produktas",
+    "p2Bio": "Paramedikas ir full-stack inžinierius. Mūsų veiklos valdymo platformos architektas; kuria mobiliąsias, realaus laiko ir simuliacijų sistemas, įskaitant Sanal İstanbul.",
+    "p3Role": "Bendraįkūrėjis, technologijos",
+    "p3Bio": "Nelaimių tyrėjas İstanbul Technical University, dirbantis duomenų inžinerijos ir programinės įrangos sistemų srityje. Vadovauja Eternity Flow ir mūsų duomenų platformoms.",
+    "p4Role": "Bendraįkūrėjis, inžinerija",
+    "p4Bio": "Programinės įrangos ir DevOps inžinierius, Lancaster University. Debesijos infrastruktūra, diegimo grandinės ir serverio pusės sistemos."
+  },
+  "contact": {
+    "title": "Dirbkime kartu",
+    "c1Title": "Sveikatos institucijoms ir miestams",
+    "c1Body": "Pamatykite veikiančią mūsų veiklos valdymo, dispečerinės, potvynių ar eismo sistemų demonstraciją su jūsų pačių duomenimis.",
+    "c1Cta": "Užsakyti demonstraciją",
+    "c2Title": "Investuotojams ir finansuotojams",
+    "c2Body": "Susipažinkite su mūsų veiklos planu, mūsų sistemas pagrindžiančiais įrodymais ir tuo, kam pritraukiame lėšų.",
+    "c2Cta": "Gauti pristatymą"
+  },
+  "footer": {
+    "credits": "NK ląstelės vaizdas: NIAID, CC BY 2.0, apkarpytas. Bosforo vaizdo įrašas: Pexels. Eismo simuliacija: Sanal İstanbul pagal OpenStreetMap duomenis, © OpenStreetMap bendraautoriai. Šriftas: IBM Plex, SIL Open Font License."
+  }
+}

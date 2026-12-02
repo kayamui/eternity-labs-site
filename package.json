@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "data": "python tools/convert_sim.py"
+    "data": "python tools/convert_sim.py",
+    "i18n": "node tools/i18n.mjs",
+    "predev": "node tools/i18n.mjs",
+    "prebuild": "node tools/i18n.mjs"
   },
   "devDependencies": {
     "vite": "^6.4.6"

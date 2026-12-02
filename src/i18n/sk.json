@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Eternity Labs · Kde sa stretáva zdravie, dáta a odolnosť",
+    "description": "Eternity Labs vyvíja softvér pre zdravie v každej mierke, od jedinej bunky po celé mesto: biomedicínske dáta a AI, prevádzka zdravotníckeho systému, odolnosť voči katastrofám a odolnosť miest a vzdelávacie platformy."
+  },
+  "nav": {
+    "skip": "Preskočiť na obsah",
+    "work": "Čo vyvíjame",
+    "flow": "Eternity Flow",
+    "team": "Tím",
+    "contact": "Kontakt",
+    "language": "Jazyk",
+    "themeToLight": "Prepnúť na svetlý motív",
+    "themeToDark": "Prepnúť na tmavý motív"
+  },
+  "hero": {
+    "title": "Kde sa stretáva zdravie, dáta a odolnosť",
+    "lede": "Vyvíjame softvér pre zdravie v každej mierke, od jedinej bunky po celé mesto.",
+    "ctaPrimary": "Čo vyvíjame",
+    "ctaSecondary": "Ozvite sa nám",
+    "hint": "Posúvaním oddialite"
+  },
+  "scale": {
+    "cell": "Bunka",
+    "patient": "Pacient",
+    "system": "Zdravotnícky systém",
+    "city": "Mesto",
+    "label": "Mierka"
+  },
+  "cell": {
+    "title": "Čítame imunitný systém bunku po bunke",
+    "body": "Naša biomedicínska práca premieňa jednobunkové sekvenovanie, prietokovú cytometriu a chirurgické zobrazovanie na reprodukovateľné merania.",
+    "fact1Value": "2–4×",
+    "fact1Label": "nižšie náklady na jednobunkové sekvenovanie vďaka nášmu multiplexnému protokolu",
+    "fact2Value": "3",
+    "fact2Label": "recenzované časopisy: Frontiers in Immunology, The Journal of Immunology, HPB",
+    "imageAlt": "Bunka NK (prirodzený zabíjač) pod rastrovacím elektrónovým mikroskopom",
+    "figcaption": "Bunka NK, typ buniek, ktorý skúmame pri zápalových ochoreniach. Zdroj: NIAID, CC BY 2.0.",
+    "caption": "Body za týmto textom tvoria ilustračnú jednobunkovú mapu, ktorú váš prehliadač vykresľuje v reálnom čase."
+  },
+  "zoom": {
+    "line": "Rovnaká disciplína, vždy o jednu mierku vyššie: pacient, zdravotnícky systém, mesto."
+  },
+  "city": {
+    "title": "Mesto testujeme skôr, než doň zasiahneme",
+    "body": "<strong>Sanal İstanbul</strong> je náš digitálny dvojník dopravy. Stojí na SUMO a OpenStreetMap a jeho prvý model prehráva desať minút premávky na skutočnom mestskom koridore vrátane sanitky, ktorá prechádza pätnástimi svetelne riadenými križovatkami.",
+    "vehicles": "Vozidlá na obrazovke",
+    "ambulance": "Sanitka na koridore",
+    "waiting": "čaká",
+    "enRoute": "na ceste {t}",
+    "arrived": "na mieste za {t}",
+    "moving": "V pohybe",
+    "slow": "Pomaly",
+    "stopped": "Stojí",
+    "ambulanceLegend": "Sanitka",
+    "pause": "Pozastaviť simuláciu",
+    "play": "Spustiť simuláciu",
+    "caption": "Prvý model koridoru, zatiaľ nekalibrovaný podľa nameraných rýchlostí. Prehrávané osemkrát rýchlejšie než v skutočnosti."
+  },
+  "work": {
+    "title": "Čo vyvíjame",
+    "lede": "Päť oblastí, jeden návyk: z neusporiadaných zdravotníckych dát robíme podklady pre rozhodnutia, ktorým sa dá dôverovať, a časti kritické pre bezpečnosť ponechávame deterministické.",
+    "a1Title": "Biomedicínske dáta a AI",
+    "a1Body": "Pipeline pre jednobunkové sekvenovanie RNA, kvantitatívna analýza intraoperačného zobrazovania, podpora klinického rozhodovania a medicínske jazykové modely, ktoré bežia na tablete bez pripojenia. Dávky liekov a pravidlá triáže nikdy nepochádzajú z jazykového modelu; počítajú sa.",
+    "a1Proof": "Publikované vo Frontiers in Immunology, The Journal of Immunology a HPB. Prvé miesto zo 176 projektov v inovačnej súťaži krajského riaditeľstva zdravotníctva.",
+    "a2Title": "Prevádzka zdravotníckeho systému",
+    "a2Body": "Modulárna prevádzková platforma pre záchrannú zdravotnú službu metropoly: prehľady pre operačné stredisko, prevozy pacientov a dostupnosť lôžok, údržba zdravotníckej techniky, dodržiavanie personálnych noriem, audity kvality a školenia, s push notifikáciami, ktoré zastihnú personál na akomkoľvek telefóne.",
+    "a2Proof": "25 modulov v každodennej prevádzke. 694 sanitiek sledovaných v našom systéme správy vozového parku.",
+    "a3Title": "Katastrofy a odolnosť miest",
+    "a3Body": "Simulácia povodní z jedinej súradnice, digitálny dvojník dopravy na testovanie scenárov a systém na vysielanie komunitných first responderov, ktorý upozorní certifikovaných dobrovoľníkov v blízkosti náhlej zástavy srdca.",
+    "a3Proof": "Osem povodí na troch kontinentoch simulovaných bez kalibrácie.",
+    "a4Title": "Vzdelávanie zdravotníckych pracovníkov",
+    "a4Body": "Adaptívne medicínske vzdelávanie postavené na znalostnom grafe so sledovaním vedomostí a opakovaním v rozostupoch, príprava na celoštátne skúšky a informačná platforma pre sestry, záchranárov a lekárov.",
+    "a5Title": "Produktový vývoj",
+    "a5Body": "Mobilné aplikácie v App Store a Google Play, multiplayerové servery v reálnom čase, cloudová infraštruktúra a pipeline na nasadzovanie. Dodávame a to, čo dodáme, udržiavame v chode."
+  },
+  "flow": {
+    "kicker": "Náš prvý produkt",
+    "title": "Eternity Flow",
+    "lede": "Vyberte bod na mape a dobu opakovania. Eternity Flow určí povodie, stiahne údaje o teréne, krajinnej pokrývke, pôde a zrážkach a spustí simuláciu povodne na GPU. Bez ručného nastavovania, bez kalibrácie, bez predspracovania v GIS.",
+    "fact1": "Osem povodí na troch kontinentoch, simulovaných bez kalibrácie pre jednotlivé povodia",
+    "fact2": "Hĺbka vody, rozsah povodne, škody na budovách a 3D prehrávanie",
+    "fact3": "Predpovedný režim s aktuálnymi zrážkami",
+    "cta": "Navštívte eternityflow.world"
+  },
+  "team": {
+    "title": "Tím",
+    "lede": "Klinici a inžinieri, väčšina z nás priamo zo záchrannej zdravotnej služby, ktorá slúži šestnástim miliónom ľudí. Softvér si píšeme sami.",
+    "p1Role": "Spoluzakladateľ, klinický a biomedicínsky výskum",
+    "p1Bio": "Lekár urgentnej medicíny a výskumník na Univerzite Koç. Venuje sa jednobunkovej imunológii, chirurgickému zobrazovaniu a AI vo výučbe medicíny.",
+    "p2Role": "Spoluzakladateľ, prevádzka a produkt",
+    "p2Bio": "Záchranár a full-stack inžinier. Architekt našej prevádzkovej platformy; vyvíja mobilné, real-time a simulačné systémy vrátane Sanal İstanbul.",
+    "p3Role": "Spoluzakladateľ, technológie",
+    "p3Bio": "Výskumník v oblasti katastrof na İstanbul Technical University, zameraný na dátové inžinierstvo a softvérové systémy. Vedie Eternity Flow a naše dátové platformy.",
+    "p4Role": "Spoluzakladateľ, vývoj",
+    "p4Bio": "Softvérový a DevOps inžinier, Lancaster University. Cloudová infraštruktúra, pipeline na nasadzovanie a backendové systémy."
+  },
+  "contact": {
+    "title": "Spolupracujte s nami",
+    "c1Title": "Zdravotnícke úrady a mestá",
+    "c1Body": "Pozrite sa, ako naše systémy na riadenie prevádzky, dispečing, povodne alebo dopravu fungujú na vašich vlastných dátach.",
+    "c1Cta": "Vyžiadať ukážku",
+    "c2Title": "Investori a poskytovatelia financovania",
+    "c2Body": "Spoznajte našu roadmapu, podklady, o ktoré sa naše systémy opierajú, a to, na čo získavame financovanie.",
+    "c2Cta": "Vyžiadať prezentáciu"
+  },
+  "footer": {
+    "credits": "Snímka bunky NK: NIAID, CC BY 2.0, orezané. Video Bosporu: Pexels. Simulácia dopravy: Sanal İstanbul nad dátami OpenStreetMap, © prispievatelia OpenStreetMap. Písmo: IBM Plex, SIL Open Font License."
+  }
+}
