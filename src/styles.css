@@ -89,7 +89,7 @@ p { margin: 0; text-wrap: pretty; }
 .site-header { position: fixed; inset: 0 0 auto 0; z-index: 50; height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0 var(--gutter);
   background: color-mix(in srgb, var(--bg) 78%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--fg); }
-.brand-mark { width: 1.7rem; height: 1.7rem; flex: none; }
+.brand-mark { width: 2.15rem; height: 2.15rem; flex: none; }
 .brand-word { font-family: var(--display); font-weight: 600; font-size: 1.2rem; letter-spacing: 0.005em; }
 .site-header nav { display: flex; gap: clamp(0.6rem, 1.8vw, 1.6rem); align-items: center; }
 .nav-link { text-decoration: none; font-size: var(--step--1); color: var(--muted); transition: color 0.2s; }
