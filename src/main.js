@@ -75,8 +75,18 @@ let sim = null, cells = null, buf = null, points = null, delays = null;
 let simFrame = 0, simLo = 0, simHi = 0, paused = reduced, stageVisible = true;
 const SPEEDUP = 8;
 
-function areaFor(w) {
-  return w > 860 ? { l: 0.38, t: 0.1, r: 0.9, b: 0.95 } : { l: 0.04, t: 0.16, r: 0.96, b: 0.58 };
+// Where on screen the scene is drawn (fractions of the viewport).
+// Desktop: right-hand side. Phone: below the hero text at first, then the top half
+// once the bottom-anchored cards take over, so text and particles never overlap.
+const DESKTOP_AREA = { l: 0.38, t: 0.1, r: 0.9, b: 0.95 };
+const PHONE_HERO = { l: 0.12, t: 0.68, r: 0.88, b: 0.97 };
+const PHONE_STORY = { l: 0.04, t: 0.13, r: 0.96, b: 0.5 };
+function areaFor(w, p) {
+  if (w > 860) return DESKTOP_AREA;
+  const k = easeInOut(rise(p, 0.08, 0.2));
+  const a = {};
+  for (const side of ["l", "t", "r", "b"]) a[side] = mix(PHONE_HERO[side], PHONE_STORY[side], k);
+  return a;
 }
 
 function fmt(sec) {
@@ -128,7 +138,7 @@ function tick(time, deltaMs) {
   const roadAlpha = ease(rise(p, 0.5, 0.66));
   const zoom = mix(1.18, 1.0, easeInOut(morph));
 
-  renderer.fit(sim.view, areaFor(renderer.width), zoom);
+  renderer.fit(sim.view, areaFor(renderer.width, p), zoom);
 
   const S = renderer.STRIDE, n = sim.n, amb = sim.ambulance;
   const V = VEHICLE[theme], light = theme === "light";

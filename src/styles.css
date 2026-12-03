@@ -176,14 +176,49 @@ p { margin: 0; text-wrap: pretty; }
 .scale-value { display: block; font-family: var(--display); font-weight: 600; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
 .scale-name { display: block; font-size: 0.8rem; }
 @media (max-width: 860px) {
-  .scale { top: calc(var(--header-h) + 1rem); transform: none; display: flex; gap: 1rem; border-left: 0; padding: 0; }
+  .scale { top: calc(var(--header-h) + 0.9rem); transform: none; display: flex; gap: 1rem; border-left: 0; padding: 0; }
   .scale li::before, .scale-name { display: none; }
   .scale-value { font-size: 0.85rem; }
-  .stage::after { background: linear-gradient(0deg, var(--bg) 0%, color-mix(in srgb, var(--bg) 75%, transparent) 40%, transparent 62%); }
-  .panel { bottom: 1rem; }
-  .panel-card { padding: 1.1rem 1.15rem; }
+  .stage::after { display: none; }   /* cards carry their own surface; the scene stays clear above them */
+
+  /* Phone layout: scene in the top half, text in the bottom half — never stacked on each other. */
+  .panel { bottom: 0.75rem; }
+  .panel-hero { top: calc(var(--header-h) + 3.2rem); }
+  .panel-hero h1 { font-size: clamp(2.3rem, 1.2rem + 6.4vw, 3.4rem); max-width: none; }
+  .panel-hero .lede { font-size: 1.0625rem; margin-top: 1rem; }
+  .hero-actions { margin-top: 1.4rem; gap: 0.6rem; }
+  .hero-actions .button { padding: 0.65rem 1.1rem; font-size: 0.9375rem; }
+  .scroll-hint { display: none; }
+
+  .panel-card { padding: 1rem 1.1rem 0.95rem; border-radius: 16px; max-height: calc(50svh - 1rem); overflow: hidden; }
   .panel-card .inset, .panel-card .caption { display: none; }
+  .panel-scale { margin-bottom: 0.5rem; }
+  .panel-card h2 { font-size: 1.35rem; }
+  .panel-body { font-size: 0.9375rem; line-height: 1.5; margin-top: 0.5rem;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
+  .facts { margin-top: 0.8rem; }
+  .facts > div { padding-top: 0.7rem; }
+  .facts dt, .facts-live dt { font-size: 1.45rem; }
+  .facts dd { font-size: 0.75rem; }
+  .panel-foot { margin-top: 0.7rem; gap: 0.5rem; }
+  .legend { font-size: 0.75rem; gap: 0.2rem 0.7rem; }
+  .sim-toggle { font-size: 0.75rem; padding: 0.25rem 0.7rem; }
+
+  .panel-zoom { top: auto; bottom: 18svh; transform: none; }
+  .zoom-line { font-size: 1.6rem; }
 }
+
+/* Small phones: keep the header on one line. Contact stays reachable from the hero button. */
+@media (max-width: 440px) {
+  .nav-cta { display: none; }
+  .brand-word { font-size: 1.1rem; }
+  .site-header nav { gap: 0.5rem; }
+}
+.brand-word { white-space: nowrap; }
+
+/* Long compound words (German, Finnish, Hungarian…) must break instead of overflowing. */
+h1, h2, h3, .zoom-line { overflow-wrap: break-word; }
+@media (max-width: 860px) { h1, h2, h3, .zoom-line { hyphens: auto; -webkit-hyphens: auto; } }
 
 /* ===================== Sections ===================== */
 .section { padding: clamp(5rem, 12vh, 9rem) 0; }
