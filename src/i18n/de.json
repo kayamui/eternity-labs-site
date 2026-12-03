@@ -102,7 +102,22 @@
     "c1Cta": "Demo anfragen",
     "c2Title": "Investoren und Förderer",
     "c2Body": "Lesen Sie unsere Roadmap, die Belege hinter unseren Systemen und wofür wir Kapital aufnehmen.",
-    "c2Cta": "Pitch-Deck anfordern"
+    "c2Cta": "Pitch-Deck anfordern",
+    "formTitle": "Schreiben Sie uns",
+    "formLede": "Sagen Sie uns, wer Sie sind und was Sie brauchen. Ihre Nachricht geht direkt an die Gründer.",
+    "formName": "Name",
+    "formOrg": "Organisation",
+    "formEmail": "E-Mail",
+    "formTopic": "Thema",
+    "topicDemo": "Eine Demo für meine Organisation",
+    "topicInvestment": "Investition oder Förderung",
+    "topicResearch": "Forschungskooperation",
+    "topicOther": "Etwas anderes",
+    "formMessage": "Nachricht",
+    "formSend": "Nachricht senden",
+    "formSending": "Wird gesendet…",
+    "formSent": "Vielen Dank. Ihre Nachricht ist bei uns angekommen, wir antworten per E-Mail.",
+    "formError": "Die Nachricht konnte nicht gesendet werden. Bitte schreiben Sie an contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Bild der NK-Zelle: NIAID, CC BY 2.0, zugeschnitten. Bosporus-Video: Pexels. Verkehrssimulation: Sanal İstanbul auf Basis von OpenStreetMap-Daten, © OpenStreetMap-Mitwirkende. Schrift: IBM Plex, SIL Open Font License."

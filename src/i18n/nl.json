@@ -102,7 +102,22 @@
     "c1Cta": "Demo aanvragen",
     "c2Title": "Investeerders en financiers",
     "c2Body": "Lees onze roadmap, het bewijs achter onze systemen en waarvoor we kapitaal ophalen.",
-    "c2Cta": "Pitchdeck aanvragen"
+    "c2Cta": "Pitchdeck aanvragen",
+    "formTitle": "Schrijf ons",
+    "formLede": "Vertel ons wie u bent en wat u nodig hebt. Uw bericht gaat rechtstreeks naar de oprichters.",
+    "formName": "Naam",
+    "formOrg": "Organisatie",
+    "formEmail": "E-mail",
+    "formTopic": "Onderwerp",
+    "topicDemo": "Een demo voor mijn organisatie",
+    "topicInvestment": "Investering of financiering",
+    "topicResearch": "Onderzoekssamenwerking",
+    "topicOther": "Iets anders",
+    "formMessage": "Bericht",
+    "formSend": "Bericht versturen",
+    "formSending": "Wordt verstuurd…",
+    "formSent": "Dank u. Uw bericht is bij ons aangekomen; we antwoorden per e-mail.",
+    "formError": "Het bericht kon niet worden verstuurd. Schrijf ons op contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Afbeelding NK-cel: NIAID, CC BY 2.0, bijgesneden. Video van de Bosporus: Pexels. Verkeerssimulatie: Sanal İstanbul op basis van OpenStreetMap-data, © OpenStreetMap-bijdragers. Lettertype: IBM Plex, SIL Open Font License."

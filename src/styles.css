@@ -263,6 +263,23 @@ h1, h2, h3, .zoom-line { overflow-wrap: break-word; }
 .path h3 { font-size: var(--step-2); }
 .path p { margin: 0.8rem 0 1.4rem; color: var(--fg-2); max-width: 28rem; }
 
+.contact-form { margin-top: clamp(3rem, 8vh, 4.5rem); padding-top: clamp(2.5rem, 6vh, 3.5rem); border-top: 1px solid var(--line); max-width: 44rem; scroll-margin-top: calc(var(--header-h) + 1rem); }
+.contact-form h3 { font-size: var(--step-2); }
+.contact-form .form-lede { margin: 0.6rem 0 1.8rem; color: var(--fg-2); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.25rem; }
+@media (max-width: 640px) { .form-row { grid-template-columns: 1fr; } }
+.contact-form label { display: block; margin-bottom: 1.1rem; font-size: var(--step--1); font-weight: 500; color: var(--muted); }
+.contact-form input, .contact-form select, .contact-form textarea {
+  display: block; width: 100%; margin-top: 0.4rem; padding: 0.7rem 0.85rem; font: inherit; font-size: 1rem; font-weight: 400;
+  color: var(--fg); background: var(--bg); border: 1px solid var(--surface-line); border-radius: 10px; transition: border-color 0.2s, box-shadow 0.2s; }
+.contact-form textarea { resize: vertical; min-height: 8rem; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent); }
+.contact-form .button { border: 0; cursor: pointer; font: inherit; font-weight: 500; margin-top: 0.4rem; }
+.contact-form .button:disabled { opacity: 0.6; cursor: progress; }
+.contact-form .botcheck { display: none; }
+.form-status { margin-top: 1.2rem; padding: 0.85rem 1rem; border-radius: 10px; border: 1px solid var(--flow); color: var(--fg); background: color-mix(in srgb, var(--flow) 12%, transparent); }
+.form-status.is-error { border-color: var(--signal); background: color-mix(in srgb, var(--signal) 12%, transparent); }
+
 .site-footer { background: var(--bg); color: var(--muted); font-size: var(--step--1); padding: 2.5rem 0; border-top: 1px solid var(--line); }
 .site-footer .credits { margin-top: 0.5rem; max-width: 52rem; }
 

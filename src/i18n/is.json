@@ -102,7 +102,22 @@
     "c1Cta": "Óska eftir sýnikennslu",
     "c2Title": "Fjárfestar og styrkveitendur",
     "c2Body": "Kynnið ykkur vegvísi okkar, gögnin að baki kerfunum og í hvað við sækjum fjármagn.",
-    "c2Cta": "Óska eftir kynningarefni"
+    "c2Cta": "Óska eftir kynningarefni",
+    "formTitle": "Skrifaðu okkur",
+    "formLede": "Segðu okkur hver þú ert og hvað þú þarft. Skilaboðin fara beint til stofnendanna.",
+    "formName": "Nafn",
+    "formOrg": "Stofnun",
+    "formEmail": "Netfang",
+    "formTopic": "Efni",
+    "topicDemo": "Kynning fyrir stofnunina mína",
+    "topicInvestment": "Fjárfesting eða fjármögnun",
+    "topicResearch": "Rannsóknasamstarf",
+    "topicOther": "Annað",
+    "formMessage": "Skilaboð",
+    "formSend": "Senda skilaboð",
+    "formSending": "Sendi…",
+    "formSent": "Takk. Skilaboðin þín bárust okkur og við svörum með tölvupósti.",
+    "formError": "Ekki tókst að senda skilaboðin. Skrifaðu okkur á contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Mynd af NK-frumu: NIAID, CC BY 2.0, skorin til. Myndband af Bospórussundi: Pexels. Umferðarhermun: Sanal İstanbul á gögnum frá OpenStreetMap, © þátttakendur í OpenStreetMap. Letur: IBM Plex, SIL Open Font License."

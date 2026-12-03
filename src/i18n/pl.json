@@ -102,7 +102,22 @@
     "c1Cta": "Poproś o demo",
     "c2Title": "Inwestorzy i fundatorzy",
     "c2Body": "Poznaj naszą mapę drogową, dowody, na których opierają się nasze systemy, i cel, na który pozyskujemy finansowanie.",
-    "c2Cta": "Poproś o prezentację"
+    "c2Cta": "Poproś o prezentację",
+    "formTitle": "Napisz do nas",
+    "formLede": "Powiedz nam, kim jesteś i czego potrzebujesz. Wiadomość trafia bezpośrednio do założycieli.",
+    "formName": "Imię i nazwisko",
+    "formOrg": "Organizacja",
+    "formEmail": "E-mail",
+    "formTopic": "Temat",
+    "topicDemo": "Demo dla mojej organizacji",
+    "topicInvestment": "Inwestycja lub finansowanie",
+    "topicResearch": "Współpraca badawcza",
+    "topicOther": "Inna sprawa",
+    "formMessage": "Wiadomość",
+    "formSend": "Wyślij wiadomość",
+    "formSending": "Wysyłanie…",
+    "formSent": "Dziękujemy. Twoja wiadomość do nas dotarła, odpowiemy e-mailem.",
+    "formError": "Nie udało się wysłać wiadomości. Napisz na adres contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Zdjęcie komórki NK: NIAID, CC BY 2.0, przycięte. Film z Bosforu: Pexels. Symulacja ruchu: Sanal İstanbul na danych OpenStreetMap, © współtwórcy OpenStreetMap. Krój pisma: IBM Plex, SIL Open Font License."

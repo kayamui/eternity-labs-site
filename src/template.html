@@ -171,14 +171,46 @@
           <div class="path">
             <h3>{{contact.c1Title}}</h3>
             <p>{{contact.c1Body}}</p>
-            <a class="button" href="mailto:contact@eternity-labs.net?subject=Demo">{{contact.c1Cta}}</a>
+            <a class="button" href="#contact-form" data-topic="demo">{{contact.c1Cta}}</a>
           </div>
           <div class="path">
             <h3>{{contact.c2Title}}</h3>
             <p>{{contact.c2Body}}</p>
-            <a class="button button-ghost" href="mailto:contact@eternity-labs.net?subject=Investor%20deck">{{contact.c2Cta}}</a>
+            <a class="button button-ghost" href="#contact-form" data-topic="investment">{{contact.c2Cta}}</a>
           </div>
         </div>
+
+        <!-- Web3Forms (same account as eternityflow.world): mail goes to the founders' inbox.
+             Without JavaScript the browser posts normally and Web3Forms redirects back with ?sent=1. -->
+        <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST"
+          data-sending="{{contact.formSending}}" data-sent="{{contact.formSent}}" data-error="{{contact.formError}}">
+          <h3>{{contact.formTitle}}</h3>
+          <p class="form-lede">{{contact.formLede}}</p>
+          <input type="hidden" name="access_key" value="00e804bc-a9e1-413d-8cbc-2565acc773d1" />
+          <input type="hidden" name="subject" value="Eternity Labs: website message" />
+          <input type="hidden" name="from_name" value="eternity-labs.net" />
+          <input type="hidden" name="language" value="{{lang}}" />
+          <input type="hidden" name="redirect" value="{{canonical}}?sent=1#contact" />
+          <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="form-row">
+            <label>{{contact.formName}}<input type="text" name="name" required autocomplete="name" /></label>
+            <label>{{contact.formOrg}}<input type="text" name="organization" autocomplete="organization" /></label>
+          </div>
+          <div class="form-row">
+            <label>{{contact.formEmail}}<input type="email" name="email" required autocomplete="email" /></label>
+            <label>{{contact.formTopic}}
+              <select name="topic">
+                <option value="demo">{{contact.topicDemo}}</option>
+                <option value="investment">{{contact.topicInvestment}}</option>
+                <option value="research">{{contact.topicResearch}}</option>
+                <option value="other">{{contact.topicOther}}</option>
+              </select>
+            </label>
+          </div>
+          <label>{{contact.formMessage}}<textarea name="message" rows="5" required></textarea></label>
+          <button class="button" type="submit">{{contact.formSend}}</button>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
       </div>
     </section>
   </main>
@@ -191,5 +223,9 @@
   </footer>
 
   <script type="module" src="/src/main.js"></script>
+  <!-- GoatCounter (same account as eternityflow.world). Paths are prefixed with the host
+       so this site's pages stay separate from eternityflow.world's in the shared dashboard. -->
+  <script>window.goatcounter = { path: function (p) { return location.host + p; } };</script>
+  <script data-goatcounter="https://kayandroll.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

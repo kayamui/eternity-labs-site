@@ -102,7 +102,22 @@
     "c1Cta": "Kërkoni një demonstrim",
     "c2Title": "Investitorët dhe financuesit",
     "c2Body": "Njihuni me planin tonë të zhvillimit, provat pas sistemeve tona dhe qëllimin e fondeve që po mbledhim.",
-    "c2Cta": "Kërkoni prezantimin"
+    "c2Cta": "Kërkoni prezantimin",
+    "formTitle": "Na shkruani",
+    "formLede": "Na tregoni kush jeni dhe çfarë ju nevojitet. Mesazhi juaj shkon drejtpërdrejt te themeluesit.",
+    "formName": "Emri",
+    "formOrg": "Organizata",
+    "formEmail": "Email",
+    "formTopic": "Tema",
+    "topicDemo": "Një demonstrim për organizatën time",
+    "topicInvestment": "Investim ose financim",
+    "topicResearch": "Bashkëpunim kërkimor",
+    "topicOther": "Diçka tjetër",
+    "formMessage": "Mesazhi",
+    "formSend": "Dërgo mesazhin",
+    "formSending": "Po dërgohet…",
+    "formSent": "Faleminderit. Mesazhi juaj na ka arritur dhe do t’ju përgjigjemi me email.",
+    "formError": "Mesazhi nuk mund të dërgohej. Na shkruani në contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Imazhi i qelizës NK: NIAID, CC BY 2.0, i prerë. Videoja e Bosforit: Pexels. Simulimi i trafikut: Sanal İstanbul mbi të dhëna OpenStreetMap, © kontribuuesit e OpenStreetMap. Shkronjat: IBM Plex, SIL Open Font License."

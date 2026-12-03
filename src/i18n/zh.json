@@ -102,7 +102,22 @@
     "c1Cta": "预约演示",
     "c2Title": "投资方与资助方",
     "c2Body": "了解我们的路线图、系统背后的证据，以及本轮融资的用途。",
-    "c2Cta": "索取路演材料"
+    "c2Cta": "索取路演材料",
+    "formTitle": "给我们留言",
+    "formLede": "请告诉我们您是谁、需要什么。您的留言将直接送达创始团队。",
+    "formName": "姓名",
+    "formOrg": "机构",
+    "formEmail": "电子邮箱",
+    "formTopic": "主题",
+    "topicDemo": "为我的机构安排演示",
+    "topicInvestment": "投资或资助",
+    "topicResearch": "科研合作",
+    "topicOther": "其他",
+    "formMessage": "留言",
+    "formSend": "发送留言",
+    "formSending": "正在发送…",
+    "formSent": "谢谢。我们已收到您的留言，将通过电子邮件回复。",
+    "formError": "留言发送失败。请发送邮件至 contact@eternity-labs.net。"
   },
   "footer": {
     "credits": "NK 细胞图片：NIAID，CC BY 2.0，已裁剪。博斯普鲁斯海峡视频：Pexels。交通模拟：Sanal İstanbul，基于 OpenStreetMap 数据，© OpenStreetMap 贡献者。字体：IBM Plex，SIL Open Font License。"

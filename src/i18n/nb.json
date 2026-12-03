@@ -102,7 +102,22 @@
     "c1Cta": "Be om en demo",
     "c2Title": "Investorer og finansieringskilder",
     "c2Body": "Les veikartet vårt, dokumentasjonen bak systemene våre og hva vi henter kapital til.",
-    "c2Cta": "Be om presentasjonen"
+    "c2Cta": "Be om presentasjonen",
+    "formTitle": "Skriv til oss",
+    "formLede": "Fortell oss hvem du er og hva du trenger. Meldingen går rett til grunnleggerne.",
+    "formName": "Navn",
+    "formOrg": "Organisasjon",
+    "formEmail": "E-post",
+    "formTopic": "Emne",
+    "topicDemo": "En demo for min organisasjon",
+    "topicInvestment": "Investering eller finansiering",
+    "topicResearch": "Forskningssamarbeid",
+    "topicOther": "Noe annet",
+    "formMessage": "Melding",
+    "formSend": "Send melding",
+    "formSending": "Sender…",
+    "formSent": "Takk. Meldingen din har kommet fram, og vi svarer på e-post.",
+    "formError": "Meldingen kunne ikke sendes. Skriv til oss på contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Bilde av NK-celle: NIAID, CC BY 2.0, beskåret. Video av Bosporos: Pexels. Trafikksimulering: Sanal İstanbul på data fra OpenStreetMap, © OpenStreetMap-bidragsytere. Skrift: IBM Plex, SIL Open Font License."

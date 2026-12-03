@@ -102,7 +102,22 @@
     "c1Cta": "Zatražite demo",
     "c2Title": "Investitori i finansijeri",
     "c2Body": "Upoznajte naš plan razvoja, dokaze na kojima počivaju naši sistemi i za šta prikupljamo sredstva.",
-    "c2Cta": "Zatražite prezentaciju"
+    "c2Cta": "Zatražite prezentaciju",
+    "formTitle": "Pišite nam",
+    "formLede": "Recite nam ko ste i šta vam treba. Poruka ide direktno osnivačima.",
+    "formName": "Ime",
+    "formOrg": "Organizacija",
+    "formEmail": "E-pošta",
+    "formTopic": "Tema",
+    "topicDemo": "Demo za moju organizaciju",
+    "topicInvestment": "Ulaganje ili finansiranje",
+    "topicResearch": "Istraživačka saradnja",
+    "topicOther": "Nešto drugo",
+    "formMessage": "Poruka",
+    "formSend": "Pošalji poruku",
+    "formSending": "Slanje…",
+    "formSent": "Hvala. Vaša poruka je stigla do nas, odgovorit ćemo e-poštom.",
+    "formError": "Poruku nije bilo moguće poslati. Pišite nam na contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Slika NK-ćelije: NIAID, CC BY 2.0, izrezano. Video Bosfora: Pexels. Simulacija saobraćaja: Sanal İstanbul na podacima OpenStreetMap, © saradnici projekta OpenStreetMap. Font: IBM Plex, SIL Open Font License."

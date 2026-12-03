@@ -102,7 +102,22 @@
     "c1Cta": "Pieteikt demonstrāciju",
     "c2Title": "Investori un finansētāji",
     "c2Body": "Iepazīstieties ar mūsu ceļa karti, pierādījumiem, uz kuriem balstās mūsu sistēmas, un to, kam piesaistām finansējumu.",
-    "c2Cta": "Pieprasīt prezentāciju"
+    "c2Cta": "Pieprasīt prezentāciju",
+    "formTitle": "Rakstiet mums",
+    "formLede": "Pastāstiet, kas jūs esat un kas jums vajadzīgs. Ziņa nonāk tieši pie dibinātājiem.",
+    "formName": "Vārds",
+    "formOrg": "Organizācija",
+    "formEmail": "E-pasts",
+    "formTopic": "Tēma",
+    "topicDemo": "Demonstrācija manai organizācijai",
+    "topicInvestment": "Investīcijas vai finansējums",
+    "topicResearch": "Pētniecības sadarbība",
+    "topicOther": "Kas cits",
+    "formMessage": "Ziņa",
+    "formSend": "Sūtīt ziņu",
+    "formSending": "Sūta…",
+    "formSent": "Paldies. Jūsu ziņa ir saņemta, un mēs atbildēsim pa e-pastu.",
+    "formError": "Ziņu neizdevās nosūtīt. Rakstiet mums uz contact@eternity-labs.net."
   },
   "footer": {
     "credits": "NK šūnas attēls: NIAID, CC BY 2.0, apgriezts. Bosfora video: Pexels. Satiksmes simulācija: Sanal İstanbul uz OpenStreetMap datiem, © OpenStreetMap dalībnieki. Burtveidols: IBM Plex, SIL Open Font License."

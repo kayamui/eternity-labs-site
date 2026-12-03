@@ -102,7 +102,22 @@
     "c1Cta": "Pyydä esittely",
     "c2Title": "Sijoittajat ja rahoittajat",
     "c2Body": "Tutustu tiekarttaamme, järjestelmiemme taustalla olevaan näyttöön ja siihen, mihin haemme rahoitusta.",
-    "c2Cta": "Pyydä sijoittajaesitys"
+    "c2Cta": "Pyydä sijoittajaesitys",
+    "formTitle": "Kirjoita meille",
+    "formLede": "Kerro, kuka olet ja mitä tarvitset. Viesti menee suoraan perustajille.",
+    "formName": "Nimi",
+    "formOrg": "Organisaatio",
+    "formEmail": "Sähköposti",
+    "formTopic": "Aihe",
+    "topicDemo": "Esittely organisaatiolleni",
+    "topicInvestment": "Sijoitus tai rahoitus",
+    "topicResearch": "Tutkimusyhteistyö",
+    "topicOther": "Jokin muu",
+    "formMessage": "Viesti",
+    "formSend": "Lähetä viesti",
+    "formSending": "Lähetetään…",
+    "formSent": "Kiitos. Viestisi on vastaanotettu, ja vastaamme sähköpostitse.",
+    "formError": "Viestiä ei voitu lähettää. Kirjoita meille osoitteeseen contact@eternity-labs.net."
   },
   "footer": {
     "credits": "NK-solun kuva: NIAID, CC BY 2.0, rajattu. Bosporin video: Pexels. Liikennesimulaatio: Sanal İstanbul, OpenStreetMap-aineisto, © OpenStreetMap-tekijät. Kirjasin: IBM Plex, SIL Open Font License."

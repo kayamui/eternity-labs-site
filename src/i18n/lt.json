@@ -102,7 +102,22 @@
     "c1Cta": "Užsakyti demonstraciją",
     "c2Title": "Investuotojams ir finansuotojams",
     "c2Body": "Susipažinkite su mūsų veiklos planu, mūsų sistemas pagrindžiančiais įrodymais ir tuo, kam pritraukiame lėšų.",
-    "c2Cta": "Gauti pristatymą"
+    "c2Cta": "Gauti pristatymą",
+    "formTitle": "Parašykite mums",
+    "formLede": "Papasakokite, kas esate ir ko jums reikia. Žinutė keliauja tiesiai įkūrėjams.",
+    "formName": "Vardas",
+    "formOrg": "Organizacija",
+    "formEmail": "El. paštas",
+    "formTopic": "Tema",
+    "topicDemo": "Demonstracija mano organizacijai",
+    "topicInvestment": "Investicijos ar finansavimas",
+    "topicResearch": "Mokslinis bendradarbiavimas",
+    "topicOther": "Kita",
+    "formMessage": "Žinutė",
+    "formSend": "Siųsti žinutę",
+    "formSending": "Siunčiama…",
+    "formSent": "Ačiū. Jūsų žinutę gavome ir atsakysime el. paštu.",
+    "formError": "Žinutės išsiųsti nepavyko. Parašykite mums adresu contact@eternity-labs.net."
   },
   "footer": {
     "credits": "NK ląstelės vaizdas: NIAID, CC BY 2.0, apkarpytas. Bosforo vaizdo įrašas: Pexels. Eismo simuliacija: Sanal İstanbul pagal OpenStreetMap duomenis, © OpenStreetMap bendraautoriai. Šriftas: IBM Plex, SIL Open Font License."

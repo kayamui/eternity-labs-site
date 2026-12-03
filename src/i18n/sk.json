@@ -102,7 +102,22 @@
     "c1Cta": "Vyžiadať ukážku",
     "c2Title": "Investori a poskytovatelia financovania",
     "c2Body": "Spoznajte našu roadmapu, podklady, o ktoré sa naše systémy opierajú, a to, na čo získavame financovanie.",
-    "c2Cta": "Vyžiadať prezentáciu"
+    "c2Cta": "Vyžiadať prezentáciu",
+    "formTitle": "Napíšte nám",
+    "formLede": "Povedzte nám, kto ste a čo potrebujete. Správa ide priamo zakladateľom.",
+    "formName": "Meno",
+    "formOrg": "Organizácia",
+    "formEmail": "E-mail",
+    "formTopic": "Téma",
+    "topicDemo": "Ukážka pre moju organizáciu",
+    "topicInvestment": "Investícia alebo financovanie",
+    "topicResearch": "Výskumná spolupráca",
+    "topicOther": "Niečo iné",
+    "formMessage": "Správa",
+    "formSend": "Odoslať správu",
+    "formSending": "Odosiela sa…",
+    "formSent": "Ďakujeme. Vaša správa k nám dorazila, odpovieme e-mailom.",
+    "formError": "Správu sa nepodarilo odoslať. Napíšte nám na contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Snímka bunky NK: NIAID, CC BY 2.0, orezané. Video Bosporu: Pexels. Simulácia dopravy: Sanal İstanbul nad dátami OpenStreetMap, © prispievatelia OpenStreetMap. Písmo: IBM Plex, SIL Open Font License."

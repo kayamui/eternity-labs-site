@@ -102,7 +102,22 @@
     "c1Cta": "Iarr taispeántas",
     "c2Title": "Infheisteoirí agus maoinitheoirí",
     "c2Body": "Léigh ár dtreochlár, an fhianaise taobh thiar dár gcórais agus cad chuige a bhfuilimid ag lorg maoinithe.",
-    "c2Cta": "Iarr an cur i láthair"
+    "c2Cta": "Iarr an cur i láthair",
+    "formTitle": "Scríobh chugainn",
+    "formLede": "Inis dúinn cé thú féin agus cad atá uait. Téann do theachtaireacht díreach chuig na bunaitheoirí.",
+    "formName": "Ainm",
+    "formOrg": "Eagraíocht",
+    "formEmail": "Ríomhphost",
+    "formTopic": "Ábhar",
+    "topicDemo": "Taispeántas do m’eagraíocht",
+    "topicInvestment": "Infheistíocht nó maoiniú",
+    "topicResearch": "Comhoibriú taighde",
+    "topicOther": "Rud éigin eile",
+    "formMessage": "Teachtaireacht",
+    "formSend": "Seol an teachtaireacht",
+    "formSending": "Á sheoladh…",
+    "formSent": "Go raibh maith agat. Fuaireamar do theachtaireacht agus freagróimid trí ríomhphost.",
+    "formError": "Níorbh fhéidir an teachtaireacht a sheoladh. Scríobh chugainn ag contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Íomhá den chill NK: NIAID, CC BY 2.0, bearrtha. Físeán den Bhosphorus: Pexels. Insamhladh tráchta: Sanal İstanbul ar shonraí OpenStreetMap, © rannpháirtithe OpenStreetMap. Cló: IBM Plex, SIL Open Font License."

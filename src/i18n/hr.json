@@ -102,7 +102,22 @@
     "c1Cta": "Zatražite demo",
     "c2Title": "Ulagači i financijeri",
     "c2Body": "Upoznajte naš plan razvoja, dokaze na kojima počivaju naši sustavi i za što prikupljamo sredstva.",
-    "c2Cta": "Zatražite prezentaciju"
+    "c2Cta": "Zatražite prezentaciju",
+    "formTitle": "Pišite nam",
+    "formLede": "Recite nam tko ste i što vam treba. Poruka ide izravno osnivačima.",
+    "formName": "Ime",
+    "formOrg": "Organizacija",
+    "formEmail": "E-pošta",
+    "formTopic": "Tema",
+    "topicDemo": "Demo za moju organizaciju",
+    "topicInvestment": "Ulaganje ili financiranje",
+    "topicResearch": "Istraživačka suradnja",
+    "topicOther": "Nešto drugo",
+    "formMessage": "Poruka",
+    "formSend": "Pošalji poruku",
+    "formSending": "Slanje…",
+    "formSent": "Hvala. Vaša je poruka stigla do nas, odgovorit ćemo e-poštom.",
+    "formError": "Poruku nije bilo moguće poslati. Pišite nam na contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Slika NK-stanice: NIAID, CC BY 2.0, obrezano. Video Bospora: Pexels. Simulacija prometa: Sanal İstanbul na podacima OpenStreetMap, © suradnici projekta OpenStreetMap. Pismo: IBM Plex, SIL Open Font License."

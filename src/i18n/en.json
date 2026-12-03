@@ -102,7 +102,22 @@
     "c1Cta": "Request a demo",
     "c2Title": "Investors and funders",
     "c2Body": "Read our roadmap, the evidence behind our systems and what we are raising for.",
-    "c2Cta": "Request the deck"
+    "c2Cta": "Request the deck",
+    "formTitle": "Write to us",
+    "formLede": "Tell us who you are and what you need. Your message goes straight to the founders.",
+    "formName": "Name",
+    "formOrg": "Organization",
+    "formEmail": "Email",
+    "formTopic": "Topic",
+    "topicDemo": "A demo for my organization",
+    "topicInvestment": "Investment or funding",
+    "topicResearch": "Research collaboration",
+    "topicOther": "Something else",
+    "formMessage": "Message",
+    "formSend": "Send message",
+    "formSending": "Sending…",
+    "formSent": "Thank you. Your message has reached us, and we will reply by email.",
+    "formError": "The message could not be sent. Please write to contact@eternity-labs.net."
   },
   "footer": {
     "credits": "NK cell image: NIAID, CC BY 2.0, cropped. Bosphorus video: Pexels. Traffic simulation: Sanal İstanbul on OpenStreetMap data, © OpenStreetMap contributors. Typeface: IBM Plex, SIL Open Font License."

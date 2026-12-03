@@ -102,7 +102,22 @@
     "c1Cta": "Itlob demo",
     "c2Title": "Investituri u finanzjaturi",
     "c2Body": "Aqra r-roadmap tagħna, l-evidenza wara s-sistemi tagħna u għalxiex qed niġbru l-fondi.",
-    "c2Cta": "Itlob il-preżentazzjoni"
+    "c2Cta": "Itlob il-preżentazzjoni",
+    "formTitle": "Iktbilna",
+    "formLede": "Għidilna min int u x’għandek bżonn. Il-messaġġ tiegħek jasal dirett għand il-fundaturi.",
+    "formName": "Isem",
+    "formOrg": "Organizzazzjoni",
+    "formEmail": "Email",
+    "formTopic": "Suġġett",
+    "topicDemo": "Demo għall-organizzazzjoni tiegħi",
+    "topicInvestment": "Investiment jew finanzjament",
+    "topicResearch": "Kollaborazzjoni fir-riċerka",
+    "topicOther": "Xi ħaġa oħra",
+    "formMessage": "Messaġġ",
+    "formSend": "Ibgħat il-messaġġ",
+    "formSending": "Qed jintbagħat…",
+    "formSent": "Grazzi. Il-messaġġ tiegħek wasal għandna u se nwieġbuk bl-email.",
+    "formError": "Il-messaġġ ma setax jintbagħat. Iktbilna fuq contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Immaġni taċ-ċellula NK: NIAID, CC BY 2.0, maqtugħa. Vidjo tal-Bosforu: Pexels. Simulazzjoni tat-traffiku: Sanal İstanbul fuq data ta' OpenStreetMap, © il-kontributuri ta' OpenStreetMap. Tipa: IBM Plex, SIL Open Font License."

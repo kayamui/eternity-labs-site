@@ -102,7 +102,22 @@
     "c1Cta": "Demo talep edin",
     "c2Title": "Yatırımcılar ve fon sağlayıcılar",
     "c2Body": "Yol haritamızı, sistemlerimizin arkasındaki kanıtları ve hangi hedefler için yatırım aradığımızı okuyun.",
-    "c2Cta": "Sunumu talep edin"
+    "c2Cta": "Sunumu talep edin",
+    "formTitle": "Bize yazın",
+    "formLede": "Kim olduğunuzu ve neye ihtiyaç duyduğunuzu anlatın. Mesajınız doğrudan kuruculara ulaşır.",
+    "formName": "Ad soyad",
+    "formOrg": "Kurum",
+    "formEmail": "E-posta",
+    "formTopic": "Konu",
+    "topicDemo": "Kurumum için bir demo",
+    "topicInvestment": "Yatırım veya fon",
+    "topicResearch": "Araştırma iş birliği",
+    "topicOther": "Diğer",
+    "formMessage": "Mesaj",
+    "formSend": "Mesajı gönder",
+    "formSending": "Gönderiliyor…",
+    "formSent": "Teşekkürler. Mesajınız bize ulaştı; e-posta ile yanıt vereceğiz.",
+    "formError": "Mesaj gönderilemedi. Lütfen contact@eternity-labs.net adresine yazın."
   },
   "footer": {
     "credits": "NK hücresi görseli: NIAID, CC BY 2.0, kırpıldı. Boğaz videosu: Pexels. Trafik simülasyonu: OpenStreetMap verisi üzerinde Sanal İstanbul, © OpenStreetMap katkıcıları. Yazı tipi: IBM Plex, SIL Open Font License."

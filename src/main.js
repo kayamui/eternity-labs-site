@@ -246,4 +246,55 @@ if (flowVideo && !reduced) {
   }, { threshold: 0.15 }).observe(flowVideo);
 }
 
+// ---------------------------------------------------------------- contact form
+// Submitted with fetch so the visitor keeps their place in the scroll story. Without
+// JavaScript the form still posts normally and Web3Forms redirects back with ?sent=1.
+const form = document.getElementById("contact-form");
+const formStatus = form.querySelector(".form-status");
+const formButton = form.querySelector('button[type="submit"]');
+const formLabel = formButton.textContent;
+
+function showStatus(message, isError) {
+  formStatus.textContent = message;
+  formStatus.classList.toggle("is-error", isError);
+  formStatus.hidden = false;
+}
+
+// "Request a demo" / "Request the deck" open the form with the matching topic chosen.
+document.querySelectorAll("a[data-topic]").forEach((a) =>
+  a.addEventListener("click", () => { form.elements.topic.value = a.dataset.topic; }));
+
+// Back from the no-JavaScript fallback: confirm, then drop ?sent=1 so a reload doesn't repeat it.
+if (new URLSearchParams(location.search).has("sent")) {
+  showStatus(form.dataset.sent, false);
+  history.replaceState(null, "", location.pathname + location.hash);
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  formButton.disabled = true;
+  formButton.textContent = form.dataset.sending;
+  formStatus.hidden = true;
+  try {
+    const res = await fetch(form.action, {
+      method: "POST", headers: { Accept: "application/json" }, body: new FormData(form),
+    });
+    const data = await res.json().catch(() => ({}));
+    // Web3Forms can answer 200 with success:false (spam check, rate limit), so require both.
+    if (res.ok && data.success) {
+      const topic = form.elements.topic.value;
+      form.reset();                                 // clear fields, prevent a double send
+      form.elements.topic.value = topic;            // but keep the chosen topic
+      showStatus(form.dataset.sent, false);
+    } else {
+      showStatus(form.dataset.error, true);         // keep what they typed so they can copy it
+    }
+  } catch {
+    showStatus(form.dataset.error, true);
+  } finally {
+    formButton.disabled = false;
+    formButton.textContent = formLabel;
+  }
+});
+
 init();

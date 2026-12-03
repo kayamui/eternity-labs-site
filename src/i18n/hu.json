@@ -102,7 +102,22 @@
     "c1Cta": "Demó kérése",
     "c2Title": "Befektetők és támogatók",
     "c2Body": "Ismerje meg ütemtervünket, a rendszereink mögötti bizonyítékokat és azt, hogy mire gyűjtünk forrást.",
-    "c2Cta": "Prezentáció kérése"
+    "c2Cta": "Prezentáció kérése",
+    "formTitle": "Írjon nekünk",
+    "formLede": "Mondja el, kicsoda és mire van szüksége. Üzenete közvetlenül az alapítókhoz jut.",
+    "formName": "Név",
+    "formOrg": "Szervezet",
+    "formEmail": "E-mail",
+    "formTopic": "Téma",
+    "topicDemo": "Bemutató a szervezetem számára",
+    "topicInvestment": "Befektetés vagy finanszírozás",
+    "topicResearch": "Kutatási együttműködés",
+    "topicOther": "Egyéb",
+    "formMessage": "Üzenet",
+    "formSend": "Üzenet küldése",
+    "formSending": "Küldés…",
+    "formSent": "Köszönjük. Üzenete megérkezett, e-mailben válaszolunk.",
+    "formError": "Az üzenetet nem sikerült elküldeni. Kérjük, írjon a contact@eternity-labs.net címre."
   },
   "footer": {
     "credits": "NK-sejt képe: NIAID, CC BY 2.0, körbevágva. Boszporusz-videó: Pexels. Közlekedési szimuláció: Sanal İstanbul, OpenStreetMap-adatok alapján, © OpenStreetMap-közreműködők. Betűtípus: IBM Plex, SIL Open Font License."

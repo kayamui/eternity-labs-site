@@ -102,7 +102,22 @@
     "c1Cta": "Solicitați o demonstrație",
     "c2Title": "Investitori și finanțatori",
     "c2Body": "Consultați foaia noastră de parcurs, dovezile din spatele sistemelor noastre și scopul pentru care atragem finanțare.",
-    "c2Cta": "Solicitați prezentarea"
+    "c2Cta": "Solicitați prezentarea",
+    "formTitle": "Scrieți-ne",
+    "formLede": "Spuneți-ne cine sunteți și de ce aveți nevoie. Mesajul ajunge direct la fondatori.",
+    "formName": "Nume",
+    "formOrg": "Organizație",
+    "formEmail": "E-mail",
+    "formTopic": "Subiect",
+    "topicDemo": "O demonstrație pentru organizația mea",
+    "topicInvestment": "Investiție sau finanțare",
+    "topicResearch": "Colaborare în cercetare",
+    "topicOther": "Altceva",
+    "formMessage": "Mesaj",
+    "formSend": "Trimiteți mesajul",
+    "formSending": "Se trimite…",
+    "formSent": "Vă mulțumim. Mesajul dumneavoastră a ajuns la noi și vă vom răspunde prin e-mail.",
+    "formError": "Mesajul nu a putut fi trimis. Scrieți-ne la contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Imagine celulă NK: NIAID, CC BY 2.0, decupată. Videoclip Bosfor: Pexels. Simulare de trafic: Sanal İstanbul pe date OpenStreetMap, © contribuitorii OpenStreetMap. Font: IBM Plex, SIL Open Font License."

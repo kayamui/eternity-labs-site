@@ -102,7 +102,22 @@
     "c1Cta": "Demander une démo",
     "c2Title": "Investisseurs et financeurs",
     "c2Body": "Consultez notre feuille de route, les preuves qui étayent nos systèmes et l’objet de notre levée de fonds.",
-    "c2Cta": "Demander la présentation"
+    "c2Cta": "Demander la présentation",
+    "formTitle": "Écrivez-nous",
+    "formLede": "Dites-nous qui vous êtes et ce dont vous avez besoin. Votre message arrive directement aux fondateurs.",
+    "formName": "Nom",
+    "formOrg": "Organisation",
+    "formEmail": "E-mail",
+    "formTopic": "Sujet",
+    "topicDemo": "Une démo pour mon organisation",
+    "topicInvestment": "Investissement ou financement",
+    "topicResearch": "Collaboration de recherche",
+    "topicOther": "Autre chose",
+    "formMessage": "Message",
+    "formSend": "Envoyer le message",
+    "formSending": "Envoi en cours…",
+    "formSent": "Merci. Votre message nous est bien parvenu, nous vous répondrons par e-mail.",
+    "formError": "Le message n’a pas pu être envoyé. Écrivez-nous à contact@eternity-labs.net."
   },
   "footer": {
     "credits": "Image de cellule NK : NIAID, CC BY 2.0, recadrée. Vidéo du Bosphore : Pexels. Simulation du trafic : Sanal İstanbul sur des données OpenStreetMap, © contributeurs OpenStreetMap. Police : IBM Plex, SIL Open Font License."

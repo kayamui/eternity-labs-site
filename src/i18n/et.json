@@ -102,7 +102,22 @@
     "c1Cta": "Telli demo",
     "c2Title": "Investorid ja rahastajad",
     "c2Body": "Tutvu meie tegevuskavaga, meie süsteemide aluseks olevate tõenditega ja sellega, milleks kapitali kaasame.",
-    "c2Cta": "Küsi investoriesitlust"
+    "c2Cta": "Küsi investoriesitlust",
+    "formTitle": "Kirjutage meile",
+    "formLede": "Öelge meile, kes te olete ja mida vajate. Sõnum jõuab otse asutajateni.",
+    "formName": "Nimi",
+    "formOrg": "Organisatsioon",
+    "formEmail": "E-post",
+    "formTopic": "Teema",
+    "topicDemo": "Demo minu organisatsioonile",
+    "topicInvestment": "Investeering või rahastus",
+    "topicResearch": "Teaduskoostöö",
+    "topicOther": "Midagi muud",
+    "formMessage": "Sõnum",
+    "formSend": "Saada sõnum",
+    "formSending": "Saatmine…",
+    "formSent": "Aitäh. Teie sõnum jõudis meieni ja vastame e-posti teel.",
+    "formError": "Sõnumit ei õnnestunud saata. Kirjutage meile aadressil contact@eternity-labs.net."
   },
   "footer": {
     "credits": "NK-raku pilt: NIAID, CC BY 2.0, kärbitud. Bosporuse video: Pexels. Liiklussimulatsioon: Sanal İstanbul OpenStreetMapi andmetel, © OpenStreetMapi kaastöötajad. Kirjatüüp: IBM Plex, SIL Open Font License."
