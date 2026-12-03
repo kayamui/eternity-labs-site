@@ -81,9 +81,17 @@ const SPEEDUP = 8;
 const DESKTOP_AREA = { l: 0.38, t: 0.1, r: 0.9, b: 0.95 };
 const PHONE_HERO = { l: 0.12, t: 0.68, r: 0.88, b: 0.97 };
 const PHONE_STORY = { l: 0.04, t: 0.13, r: 0.96, b: 0.5 };
+// The hero's height depends on the language (German headlines run to five lines),
+// so the cloud starts just below wherever the hero buttons actually end.
+function measureHero() {
+  const panel = document.querySelector(".panel-hero"), actions = panel?.querySelector(".hero-actions");
+  if (!actions) return;
+  const bottom = panel.offsetTop + actions.offsetTop + actions.offsetHeight;
+  PHONE_HERO.t = Math.min(0.82, bottom / window.innerHeight + 0.04);
+}
 function areaFor(w, p) {
   if (w > 860) return DESKTOP_AREA;
-  const k = easeInOut(rise(p, 0.08, 0.2));
+  const k = easeInOut(rise(p, 0.14, 0.22));        // move up only once the hero has faded
   const a = {};
   for (const side of ["l", "t", "r", "b"]) a[side] = mix(PHONE_HERO[side], PHONE_STORY[side], k);
   return a;
@@ -114,7 +122,9 @@ async function init() {
   simLo = Math.max(0, a0 - 3); simHi = Math.min(sim.meta.frames - 1, a1 + 15);
   simFrame = reduced ? a0 + (a1 - a0) * 0.5 : simLo;
 
-  window.addEventListener("resize", () => renderer.resize());
+  measureHero();
+  document.fonts?.ready.then(measureHero);          // headline height changes once web fonts load
+  window.addEventListener("resize", () => { renderer.resize(); measureHero(); });
   new IntersectionObserver(([e]) => { stageVisible = e.isIntersecting; }).observe(document.getElementById("story"));
   gsap.ticker.add(tick);
 }
